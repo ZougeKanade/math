@@ -1,0 +1,25 @@
+# Zouge Mathematics
+
+[中文版](README.zh-CN.md) · [Research catalogue](CONTENTS.md) · [Revision history](HISTORY.md)
+
+We study open mathematical problems with AI assistance. Each entry groups a manuscript with the precise statements proved, its mathematical sources, and the evidence available for checking the proofs.
+
+## How closely can reciprocal subsums approach one?
+
+Take a finite collection of unit fractions, allowing repetitions. If their total exceeds $K$, how small a gap below one can we guarantee by choosing some of them?
+
+Our first manuscript improves the exponent in Korsky’s bound by a factor of order $\sqrt{\log K}$. It also reduces the full exponential bound in Erdős problem 312 to a question about a restricted family of prime denominators. The full bound remains open in this work.
+
+[Read the manuscript](preprints/001-reciprocal-subsums/Manuscript.md) · [Inspect the Lean statements](preprints/001-reciprocal-subsums/lean/P312/Manuscript.lean) · [Reproduce the checks](preprints/001-reciprocal-subsums/lean/README.md)
+
+| Research status | Evidence |
+|---|---|
+| Partial result by ZougeKanade, manuscript revision 6 | [Statements and citation](preprints/001-reciprocal-subsums/README.md) |
+| Both main theorems formalized in Lean | [Verification scope and internal rebuild](preprints/001-reciprocal-subsums/lean/Verification.md) |
+| Internal verification and an external AI reading of earlier material. Human peer review pending | [Evidence and scope](preprints/001-reciprocal-subsums/Evidence.md) |
+
+## Using the collection
+
+For discussion or citation, identify the result number, manuscript revision and exact Git commit. Each entry records the scope of verification. Corrections should identify the affected statement and version.
+
+ZougeKanade releases the original text under CC BY 4.0 and original code under Apache 2.0. See [licenses](LICENSE.md) and [contributions](ATTRIBUTION.md).

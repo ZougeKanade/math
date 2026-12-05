@@ -1,0 +1,83 @@
+@[expose] def P312.mass : Multiset ℕ → ℝ :=
+fun s => (Multiset.map (fun n => (↑n)⁻¹) s).sum
+@[expose] def P312.Good : ℝ → Multiset ℕ → Prop :=
+fun x s => ∃ t ≤ s, 1 - Real.exp (-x) < mass t ∧ mass t ≤ 1
+@[expose] def P312.Bad : ℝ → Multiset ℕ → Prop :=
+fun x s => ¬Good x s
+@[expose] def P312.Restricted : ℝ → Multiset ℕ → Prop :=
+fun x s =>
+  ∀ p ∈ s,
+    Nat.Prime p ∧
+      x * Real.log x < ↑p ∧
+        ↑p < Real.exp √x ∧ Real.log x / x < ↑(Multiset.count p s) / ↑p ∧ ↑(Multiset.count p s) / ↑p < 1
+@[expose] def P312.LinearBound : (ℝ → Multiset ℕ → Prop) → Prop :=
+fun P => ∃ C, 0 < C ∧ ∃ X, ∀ (x : ℝ), X ≤ x → ∀ (s : Multiset ℕ), Bad x s → P x s → mass s ≤ C * x
+@[expose] def P312.Frozen : Prop :=
+∃ c,
+  0 < c ∧
+    ∀ (K : ℝ),
+      1 < K →
+        ∃ N₀,
+          ∀ (n : ℕ) (a : Fin n → ℕ),
+            n ≥ N₀ ∧ ∑ i, (↑(a i))⁻¹ > K → ∃ S, 1 - Real.exp (-(c * K)) < ∑ i ∈ S, (↑(a i))⁻¹ ∧ ∑ i ∈ S, (↑(a i))⁻¹ ≤ 1
+@[expose] def P312.IndexedGeneral : Prop :=
+∃ c,
+  0 < c ∧
+    ∀ (K : ℝ),
+      1 < K →
+        ∀ (n : ℕ) (a : Fin n → ℕ),
+          ∑ i, (↑(a i))⁻¹ > K →
+            ∃ S, 1 - Real.exp (-(c * √K * Real.log K)) < ∑ i ∈ S, (↑(a i))⁻¹ ∧ ∑ i ∈ S, (↑(a i))⁻¹ ≤ 1
+@[expose] def P312.PositiveLength : Prop :=
+∃ c, 0 < c ∧ ∀ (K : ℝ), 1 < K → ∃ N, ∀ (s : Multiset ℕ), N ≤ s.card → (∀ n ∈ s, 0 < n) → K < mass s → Good (c * K) s
+@[expose] def P312.deficit : Multiset ℕ → ℝ :=
+fun s => 1 - mass (Classical.choose ⋯)
+@[expose] def P312.Exponential : Prop :=
+∃ c,
+  0 < c ∧
+    ∀ (K : ℝ),
+      1 < K → ∀ (s : Multiset ℕ), (∀ n ∈ s, 0 < n) → K < mass s → 0 ≤ deficit s ∧ deficit s < Real.exp (-(c * K))
+@[expose] def P312.PrimeEstimate : Prop :=
+∃ C X, 0 < C ∧ 0 < X ∧ ∀ (x : ℝ), X ≤ x → ∀ (s : Multiset ℕ), Bad x s → Restricted x s → mass s ≤ C * x
+@[expose] def P312.Escaping : Prop :=
+∃ x s,
+  Filter.Tendsto x Filter.atTop Filter.atTop ∧
+    Filter.Tendsto (fun j => mass (s j) / x j) Filter.atTop Filter.atTop ∧
+      ∀ (j : ℕ), 0 < x j ∧ Bad (x j) (s j) ∧ Restricted (x j) (s j)
+P312.theoremA :
+  ∃ c,
+    0 < c ∧
+      ∀ (K : ℝ),
+        1 < K →
+          ∀ (s : Multiset ℕ),
+            (∀ n ∈ s, 0 < n) → K < mass s → 0 ≤ deficit s ∧ deficit s < Real.exp (-(c * √K * Real.log K))
+'P312.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.theoremB : Exponential ↔ PrimeEstimate
+'P312.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.theoremB_failure : ¬Exponential ↔ Escaping
+'P312.theoremB_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.general_indexed : IndexedGeneral
+'P312.general_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.reduction : Frozen ↔ LinearBound Restricted
+'P312.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.frozen_failure : ¬Frozen ↔ Escaping
+'P312.frozen_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.general_positive : PositiveGeneral
+'P312.general_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.reduction_positive : PositiveLinear ↔ LinearBound Restricted
+'P312.reduction_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.reduction_with_length : PositiveLength ↔ LinearBound Restricted
+'P312.reduction_with_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.deficit_spec (s : Multiset ℕ) :
+  (∃ t ≤ s, mass t ≤ 1 ∧ deficit s = 1 - mass t) ∧ ∀ u ≤ s, mass u ≤ 1 → deficit s ≤ 1 - mass u
+'P312.deficit_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.prime_estimate_iff : PrimeEstimate ↔ LinearBound Restricted
+'P312.prime_estimate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.common_interval : CommonInterval
+'P312.common_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.composite_bound : Estimate id CompositeBand
+'P312.composite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.fourierCriterion : FourierCriterion
+'P312.fourierCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+P312.frequency_cover : FrequencyCover
+'P312.frequency_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

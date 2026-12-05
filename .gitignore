@@ -1,0 +1,8 @@
+.lake/
+__pycache__/
+*.olean
+*.ilean
+*.log
+.env
+.DS_Store
+Thumbs.db
