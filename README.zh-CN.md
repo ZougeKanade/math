@@ -6,6 +6,14 @@
 
 我们借助 AI 研究开放数学问题，记录证明、反例、部分定理和仍然存在的困难。每组成果尽量附上可独立检查的数学陈述、文献出处和复现材料。
 
+## 论文下载
+
+| 论文 | 阅读与下载 |
+|---|---|
+| [001 · 单位分数子集和](preprints/001-reciprocal-subsums/README.md) | [PDF](preprints/001-reciprocal-subsums/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/Manuscript.md) |
+| [002 · 陈氏表示](preprints/002-chen-windows/README.md) | [PDF](preprints/002-chen-windows/Manuscript.pdf) · [LaTeX](preprints/002-chen-windows/Manuscript.tex) · [网页版](preprints/002-chen-windows/Manuscript.md) |
+| [003 · 素数改权](preprints/003-fixed-layers/README.md) | [PDF](preprints/003-fixed-layers/Manuscript.pdf) · [LaTeX](preprints/003-fixed-layers/Manuscript.tex) · [网页版](preprints/003-fixed-layers/Manuscript.md) |
+
 ## 新增两篇哥德巴赫相关预印本
 
 两篇均为第 1 版，提供纸面证明、中文摘要及可复算的 Python 程序。完整 Lean 形式化待补。两篇都没有解决二元哥德巴赫猜想。

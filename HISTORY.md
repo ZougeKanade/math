@@ -1,5 +1,11 @@
 # Revision history
 
+## 2026-12-06 · v1.2.0
+
+All three papers now have typeset PDFs and LaTeX sources. See the [catalogue](CONTENTS.md) for the web editions and individual files. The mathematical revisions and the Lean verification status are unchanged.
+
+The PDF for 002 includes all four supplements. In 002 and 003 the web editions use local vector images for displayed equations, including those in the Chinese summaries. The image descriptions preserve the original TeX. Each directory has build instructions and updated checksums. The hashes in earlier entries apply to the linked historical editions.
+
 ## 2026-12-06 · v1.1.0
 
 First paper editions of families 002 and 003, both revision 1. Each includes the English manuscript, Chinese summary, a guide to the claims and evidence, and runnable Python checks. Family 001 and its formal verification snapshot are unchanged.

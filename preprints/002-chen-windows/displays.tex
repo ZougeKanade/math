@@ -1,0 +1,600 @@
+\documentclass[11pt]{article}\usepackage{amsmath,amssymb}\usepackage[paperwidth=370mm,paperheight=120mm,margin=8mm]{geometry}\pagestyle{empty}\begin{document}
+\[
+C_2=\prod_{r>2}\left(1-\frac1{(r-1)^2}\right),\qquad
+ H=2C_2\prod_{\substack{r\mid N\\r>2}}\frac{r-1}{r-2}\,\frac N{X^2},
+ \qquad W=(B-A)H .
+\]\clearpage
+\[
+S-T_3-T_2(\beta)-O(1+N^{3/4}).
+ \qquad\text{(1)}
+\]\clearpage
+\[
+\liminf S/W\ge 0.85213539
+ \quad\text{and}\quad
+ \limsup (T_3+T_2(\beta))/W\le U_\beta,
+ \qquad\text{(2)}
+\]\clearpage
+\[
+E_q(n)={\bf1}_{n\equiv N\bmod q}-{\bf1}_{(n,q)=1}/\varphi(q).
+\]\clearpage
+\[
+\Delta(q)=\sum_{n\sim U,\ m\sim V}\alpha_n\beta_m E_q(nm).
+\]\clearpage
+\[
+\left|\sum_{\substack{n\sim U\\(n,d)=1}}\alpha_n
+ \left({\bf1}_{n\equiv a\bmod q}
+ -\frac{{\bf1}_{(n,q)=1}}{\varphi(q)}\right)\right|
+ \ll_J \frac{U\,\tau_0(d)^{C}}{(\log U)^J}
+\]\clearpage
+\[
+Q_1<Ux^{-\epsilon},\quad U^2Q_2Q_3^2<x^{1-8\epsilon},
+\]\clearpage
+\[
+N^\tau UQ_1Q_2^5Q_3^2<x^{2-15\epsilon},\qquad
+ (UQ_3/Q_2)^{2\tau}UQ_1Q_2^5Q_3^2<x^{2-15\epsilon},
+ \qquad\text{(3)}
+\]\clearpage
+\[
+a\le s,\quad 2s+b+2c\le1,\quad
+ \tau+s+a+5b+2c\le2,\quad
+ (1+2\tau)s+a+(5-2\tau)b+(2+2\tau)c\le2 .
+ \qquad\text{(4)}
+\]\clearpage
+\[
+\sum_{p\in I} E_q(p)
+\]\clearpage
+\[
+V(y):=\prod_{\substack{r<N^y\\r\nmid N}}(1-g(r))
+ =(1+o(1))\frac{e^{-\gamma}\mathfrak S(N)}{yX}.
+ \qquad\text{(5)}
+\]\clearpage
+\[
+sF(s)=2e^\gamma\quad(1\le s\le3),\qquad
+ sf(s)=0\quad(1\le s\le2).
+\]\clearpage
+\[
+(s-1)g(s)=\int_{s-1}^s g(t)\,dt\qquad(s\ge2),
+\]\clearpage
+\[
+B_+(D,y)=e^{-\gamma}F(D/y)/y,\quad
+ B_-(D,y)=e^{-\gamma}f(D/y)/y.
+\]\clearpage
+\[
+\frac{\partial}{\partial y}B_\pm(D,y)
+   =-B_\mp(D-y,y)/y,
+ \qquad\text{(6)}
+\]\clearpage
+\[
+\frac{M\mathfrak S(N)}X
+ \int B_\pm(T-\textstyle\sum t_i,y)
+                  \prod_i\frac{dt_i}{t_i}.
+ \qquad\text{(7)}
+\]\clearpage
+\[
+S^+=\prod_j U_j,\qquad
+ S^-=S^+-\sum_j (U_j-L_j)\prod_{i\ne j}U_i.
+\]\clearpage
+\[
+p_1\cdots p_{i-1}p_i^3<N^D
+\]\clearpage
+\[
+R^+ S^+,\qquad R^- S^+ + R^+ S^- - R^+ S^+.
+\]\clearpage
+\[
+M_+\le \nu F(D/y)/y+o(1),\qquad
+ M_-\ge \nu f(D/y)/y-o(1).
+\]\clearpage
+\[
+M_\pm(D,y)=1-\sum_{N^\nu<r<N^y,\ r\nmid N}
+                   g(r) M_\mp(D-t,t),\qquad t=\log_N r .
+\]\clearpage
+\[
+t_1+\cdots+t_{i-1}+2t_i\le T-40\delta .
+ \qquad\text{(8)}
+\]\clearpage
+\[
+a_0=\log_x U-\delta,\quad D_*=T-30\delta,\quad
+ v_T=2T-1,\quad
+ u_T=\min\left\{\frac{1-(1+\tau)T}{3/2-2\tau},
+                    \frac{2-2T-\tau}{3}\right\}.
+\]\clearpage
+\[
+2D_*-b,\quad \tau+2D_*+3b,\quad
+ 2(1+\tau)D_*+(3-4\tau)b.
+\]\clearpage
+\[
+T=L(t)=\min\{(1+t)/2,\ 57/64-3t/2\}.
+\]\clearpage
+\[
+T_*=571/1000,\quad z=v_{T_*}=0.142,\quad
+ u_*=u_{T_*}=(2-\tau-2T_*)/3,\qquad d=u_*-z .
+\]\clearpage
+\[
+S(z)=S(d)-\sum_t S_t(d)+\sum_{t>p}S_{tp}(d)
+                         -\sum_{t>p>q}S_{tpq}(q).
+ \qquad\text{(9)}
+\]\clearpage
+\[
+E=\iiint_{\substack{d<q<p<t<z\\p+q>u_*}}
+ \big[B_+(L(t)-a,q)-B_+(T_*-a,q)\big]\,
+                  \frac{dt\,dp\,dq}{tpq},\qquad a=t+p+q .
+ \qquad\text{(10)}
+\]\clearpage
+\[
+\liminf S/W\ \ge\
+ B_-(T_*,z)-\int_z^{1/4}B_+(L(t)-t,t)\,\frac{dt}{t}-E .
+ \qquad\text{(11)}
+\]\clearpage
+\[
+D(s)=\min(1-s,57/160+3s/5),\qquad
+ \eta(k)=\min((1+k)/2,57/64-3k/2).
+\]\clearpage
+\[
+\begin{array}{c|ccc|c}
+  &a&b&c&\text{total level } T\\ \hline
+  1&s&T-s-k&k&T\le D(s+k)\\
+  2&s&k&T-s-k&T\le\eta(k).
+ \end{array}
+ \qquad\text{(12)}
+\]\clearpage
+\[
+81/160\le D_0\le153/256.
+\]\clearpage
+\[
+R(l)=\max\{D_0,\eta(l),D(u+l)\}.
+\]\clearpage
+\[
+K_1=\frac{2}{D_0}+
+ \int_h^{c_0}
+ \left[\bar f(D_0/l-1)-\bar f(R(l)/l-1)\right]\frac{dl}{l^2}.
+ \qquad\text{(13)}
+\]\clearpage
+\[
+B_-(R-l,l)=B_-(R-l,h)
+       -\int_h^l B_+(R-l-k,k)\frac{dk}{k}.
+\]\clearpage
+\[
+G=\iint_{\rm selected}
+ \frac{2(P-R)}{lk(R-l-k)(P-l-k)}\,dl\,dk .
+ \qquad\text{(14)}
+\]\clearpage
+\[
+\frac{dm}{\log m}\frac{dt_1\cdots dt_{j-1}}{t_1\cdots t_j},
+ \qquad t_j=1-\sum_{i<j}t_i .
+\]\clearpage
+\[
+\int_{1/4}^{\beta}\frac{K_1-G}{u(1-u)}\,du+
+ \int_{\substack{1/4\le u\le v\le w\\w=1-u-v}}
+          \frac{K_1-G}{uvw}\,du\,dv .
+ \qquad\text{(15)}
+\]\clearpage
+\[
+1\le F_0(s)\le C(s):=1+\max(s-3,0)^2/4.
+\]\clearpage
+\[
+4\log\frac{c(1-z)}{z(1-c)}+
+ \frac2b\log\frac{(b-5c/2)/4}{c(b-5/8)}.
+\]\clearpage
+\[
+4\log\frac{1-z}{6z}\,[C((1-z)/(2z))-1].
+\]\clearpage
+\[
+\frac{2C(1+(T-2u)/d)(T-L(t))}
+ {(L(t)-a)(T-a)}.
+\]\clearpage
+\[
+t=z-hx,\qquad p=t-hy,\qquad q=p-2hw .
+\]\clearpage
+\[
+E\le 2Gh^4\int\frac{x\,dx\,dy\,dw}{D},\qquad
+ D=tpq\,[K+h(5x/2+2y+2w)] [K+h(3x+2y+2w)] .
+\]\clearpage
+\[
+10^{-6}(1856,\ 1754,\ 1973,\ 2190)
+\]\clearpage
+\[
+[J_f(a/l_1+b-1)-J_f(a/l_2+b-1)]/a.
+\]\clearpage
+\[
+\bar f(s)=J_F(s-1)/s,\qquad \bar F(s)=(2+J_f(s-1))/s,\qquad s\ge1.
+\]\clearpage
+\[
+\frac{2(p-b)}{LK(b-l-k)(p-l-k)}.
+\]\clearpage
+\[
+u=1/4+i/(12n),\qquad v=u+j/(8n),\qquad w=1-u-v,
+ \qquad n=100 .
+\]\clearpage
+\[
+Q<Ux^{-\epsilon},\qquad U^2Q_2Q_3^2<x^{1-8\epsilon},\qquad
+ \max\{a^\vartheta,(UQ_3/Q_2)^{2\vartheta}\}
+ UQQ_2^5Q_3^2<x^{2-15\epsilon}.
+ \qquad\text{(D1)}
+\]\clearpage
+\[
+\left|\sum_{\substack{n\sim U\\(n,d)=1}}\alpha_n
+ \left({\bf1}_{n\equiv b\bmod t}
+       -\frac{{\bf1}_{(n,t)=1}}{\varphi(t)}\right)\right|
+ \ll_A U\tau(d)^{O(1)}(\log U)^{-A}
+\]\clearpage
+\[
+\Delta(v)=\sum_{n\sim U,m\sim V}\alpha_n\beta_m
+  \left({\bf1}_{nm\equiv a\bmod v}
+        -\frac{{\bf1}_{(nm,v)=1}}{\varphi(v)}\right).
+\]\clearpage
+\[
+\left|\sum_{\substack{q_i\sim Q_i\\(q_1q_2q_3,a)=1}}
+       g_1(q_1)g_2(q_2)g_3(q_3)\Delta(q_1q_2q_3)\right|
+ \ll_A x(\log x)^{-A}.
+ \qquad\text{(D2)}
+\]\clearpage
+\[
+\ll_B (x/v)(\log x)^{O_{B,\kappa}(1)}
+\]\clearpage
+\[
+\tau(t)^B\ll_{B,\kappa}
+ \sum_{\substack{e\mid t\\e\le x^{\kappa/2}}}\tau(e)^{C(B,\kappa)}.
+\]\clearpage
+\[
+\sum_{n\asymp U,m\asymp V,\ nm\ne a}
+        \tau(|nm-a|)^B \ll x(\log x)^{O_B(1)}.
+ \qquad\text{(D3)}
+\]\clearpage
+\[
+\begin{gathered}
+D=x^{o(1)},\quad L=QD,\\[3pt]
+R\asymp\text{scale of the rough part of }q_3,\\[3pt]
+S\asymp\text{scale of the rough part of }q_2,\\[3pt]
+T\asymp RS,\quad DT\asymp Q_2Q_3 .
+\end{gathered}
+\]\clearpage
+\[
+L\ll Ux^{-\epsilon+o(1)},\qquad
+ U L T\ll U Q Q_2 Q_3 \ll x^{1-9\epsilon}.
+ \qquad\text{(D4)}
+\]\clearpage
+\[
+V_\ell=\sum_{b\bmod\ell}^{*}
+   |A_\ell(b)-A_\ell/\varphi(\ell)|^2 .
+\]\clearpage
+\[
+\sum_{\ell\asymp L}\tau(\ell)^B V_\ell
+       \ll_{B,J} U^2(\log x)^{-J}.
+ \qquad\text{(D5)}
+\]\clearpage
+\[
+\sum_{f\asymp F}\sum_{\chi\bmod f}^{\rm prim}
+       \left|\sum_j\alpha_{kj}\chi(j)\right|^2
+ \ll (U/k+F^2)U/k ,
+\]\clearpage
+\[
+\sum_{k\ll L}\frac1k\sum_{\substack{F\gg(\log x)^P\\ F\ll L/k}}^{\rm dyadic}
+       \frac{(U/k+F^2)U}{Fk}
+ \ll \frac{U^2}{(\log x)^P}+LU .
+\]\clearpage
+\[
+\frac{{\bf1}_{(nm,\ell)=1}}{\varphi(\ell)t}.
+\]\clearpage
+\[
+\begin{gathered}
+P_{\ell,t}(m)=\sum_{n\sim U}\alpha_n{\bf1}_{mn\equiv a\bmod\ell t},\qquad  P(m)=\sum_{t\sim T}\lambda_{d,t}P_{\ell,t}(m),\\[3pt]
+Z_d=\sum_{t\sim T}\lambda_{d,t}/t,\qquad  C(m)={\bf1}_{(m,\ell)=1}A_\ell Z_d/\varphi(\ell).
+\end{gathered}
+\]\clearpage
+\[
+\sum_{q,d}\sum_m w(m/V)|P(m)-C(m)|^2
+ \ll_J \frac{U^2 V}{L(\log x)^J}
+ \qquad\text{(D6)}
+\]\clearpage
+\[
+\frac{VW_0}{\ell}\frac{|A_\ell|^2}{\varphi(\ell)} |Z_d|^2
+\]\clearpage
+\[
+(t_1,t_2)=(t_2,\ell)=(n_1,n_2)=1,\qquad
+ |n_1-n_2|\ge U/(\log x)^E ,
+ \qquad\text{(D7)}
+\]\clearpage
+\[
+VW_0\sum_{q,d}\frac{|Z_d|^2}{\ell} V_\ell .
+\]\clearpage
+\[
+H=x^\delta LT^2/V,\qquad F=U/Q,\qquad B=UR,\qquad C=URS .
+\]\clearpage
+\[
+H=x^{\delta+o(1)}QR^2S^2/V,\qquad
+ H/S\ll x^{-9\epsilon+\delta+o(1)}
+ \qquad\text{(D8)}
+\]\clearpage
+\[
+b=n_2r_1,\qquad c=n_1t_2 .
+\]\clearpage
+\[
+e\left(\frac{ahf\,\overline{bs_1}}{c}\right)
+ e\left(\frac{ah}{\ell t_1t_2 n_1}\right).
+ \qquad\text{(D9)}
+\]\clearpage
+\[
+\begin{gathered}
+x^{2\epsilon+2\delta+o(1)}  \frac V{LT^2}\,UR\sqrt{S}\sqrt W,\\[3pt]
+W=\sum_{0<|f|\ll F}\sum_{\substack{b\ {\rm odd},c\\(b,c)=1}}g(b,c)  \left|\sum_{\substack{s\sim S\ {\rm odd}\\(s,ac)=1}}  \lambda_s\sum_{0<|h|\le H}\nu_h  e(afh\,\overline{bs}/c)\right|^2 .
+\end{gathered}\qquad\text{(D10)}
+\]\clearpage
+\[
+\sum_{y,z}|b_{vy,z}|^2\ll x^{o(1)} (HS)^2 F/v . \qquad\text{(D11)}
+\]\clearpage
+\[
+\begin{aligned}
+ J^2={}&\sum_{\substack{v\mid(2a)^\infty\\v\le2Y}}
+ (2av)^\sigma
+ [C(Y/v+Z)(C+BZ)+aYZ]\|b(v)\|_2^2\\
+ &+\left[C(CB\sqrt Z)^{2\sigma}(Y+Z)^{1-\sigma}
+ (C+BZ)^{1-2\sigma}+B^2YZ\right]\|b(1)\|_2^2 .
+\end{aligned}
+\]\clearpage
+\[
+Y/Z\ll x^{-8\epsilon+\delta+o(1)},\qquad
+ C\le BZ\ \text{up to constants},\qquad
+ xY=x^{\delta+o(1)}CBZ,\qquad B^2Y\ll CBZ.
+\]\clearpage
+\[
+J^2\ll x^{o(1)}
+ [a^\sigma(CBZ+aY)+(C/Z)^{2\sigma}CBZ+B^2Y] Z(HS)^2F.
+\]\clearpage
+\[
+\frac{(CBZ) Z(HS)^2 F}{D_*^2}
+ = x^{2\delta+o(1)}\frac{U Q R^2 S^5}{x^2}.
+\]\clearpage
+\[
+\sum_{y,z} b_{y,z}\sum_{(c,z)=1}
+ \sum_{(b,c)=1}g(b,c)e(\pm ay\,\overline{bz}/c).
+\]\clearpage
+\[
+\frac Bc\sum_{m\in\mathbb Z}
+ \widehat G(mB/c,c/C) S(m\bar z,\pm ay;c).
+\]\clearpage
+\[
+\frac Cc\widehat G(\pm mB/c,c/C)
+\]\clearpage
+\[
+\begin{aligned}
+ \frac{x^{\epsilon/2} B^2D}{1+P/Z}
+ \bigg[&
+ \sum_{\substack{v\mid a^\infty\\v\ll E}}
+ (av)^\sigma(E/v+Z+P)(D+Z+P)\|b(v)\|_2^2\\
+ &+(C\sqrt Z)^{2\sigma}(E+Z)^{1-\sigma}
+ (D^{1-\sigma}+Z^{1-2\sigma})\|b(1)\|_2^2\bigg].
+\end{aligned}\qquad\text{(D12)}
+\]\clearpage
+\[
+D^{1-\sigma}/Z^{1-2\sigma}
+ \le x^{\delta(1-\sigma)} S^{-1+3\sigma}\ll1 .
+\]\clearpage
+\[
+P\ll \frac{x^{1+\epsilon+\delta}Y}{BC}
+ \ll x^{\epsilon+2\delta+o(1)}Z.
+\]\clearpage
+\[
+x^{3\epsilon/2+3\delta+o(1)}M BC Z^2\mathcal B .
+\]\clearpage
+\[
+D_0=x^\delta C/B,\qquad T_0^2=\frac{aD_0Y}{C^2 Z}
+   =x^{2\delta+o(1)}.
+\]\clearpage
+\[
+\sum_{z,\,y\sim E}|b_{y,z}|^2\ll x^{o(1)} EHS . \qquad\text{(C1)}
+\]\clearpage
+\[
+w_z=\begin{pmatrix}0&-1/\sqrt z\\ \sqrt z&0\end{pmatrix}.
+\]\clearpage
+\[
+\int_{|j|\le K}\Big|\sum_{n\sim L}u_n\rho_j(n)\Big|^2d\omega(j)
+ \ll_\eta x^\eta (K^2+L/z)\|u\|_2^2,\qquad K\ge1. \qquad\text{(C2)}
+\]\clearpage
+\[
+\lambda_j(l)\rho_j(n)=\sum_{d\mid(l,n)}\rho_j(ln/d^2),
+ \qquad
+ |\lambda_j(l)|\le\tau(l)l^{\vartheta/2},\qquad \vartheta=7/32.
+\]\clearpage
+\[
+\int_{|j|\le K}\Big|\sum_{n\sim E}u_n\rho_j(an)\Big|^2d\omega(j)
+ \ll_\eta x^\eta a^\vartheta K^2\|u\|_2^2. \qquad\text{(C3)}
+\]\clearpage
+\[
+\rho_j(an)=\sum_{d\mid(a,n)}\mu(d)\lambda_j(a/d)\rho_j(n/d).
+\]\clearpage
+\[
+S(m,\pm ay\bar z;c)=S(m\bar z,\pm ay;c).
+\]\clearpage
+\[
+\frac{1}{\gamma} f\left(\frac{4\pi\sqrt{may}}{\gamma}\right).
+\]\clearpage
+\[
+\ll_\eta x^\eta a^{\vartheta/2}K^2\sqrt D\,\|b_{\cdot,z}\|_2 .
+\]\clearpage
+\[
+(1+|\log T|)(1+T+T^{-1/2}).
+\]\clearpage
+\[
+J_{k-1}(v),\qquad
+ \frac{J_{2it}(v)-J_{-2it}(v)}{\sinh(\pi t)},\qquad
+ \cosh(\pi t)K_{2it}(v).
+\]\clearpage
+\[
+\sum_{K\gg1+T} K^2(K^{-5/2}+T K^{-3})\ll 1.
+\]\clearpage
+\[
+\ll_\eta x^\eta B^2 Z^2 a^\vartheta\, D E H S
+ \left(1+T^2+T^{-1}\right). \qquad\text{(C4)}
+\]\clearpage
+\[
+\ll_\eta x^{\eta+3\delta+o(1)}
+    a^\vartheta BC Z^2(HS)^2 F .
+\]\clearpage
+\[
+\ll x^{-15\epsilon+6\delta+o(1)}.
+\]\clearpage
+\[
+x^{o(1)}B^2YZ(HS)^2 F
+ \ll x^{o(1)}BC Z^2(HS)^2 F,
+\]\clearpage
+\[
+z=\left\lfloor x^{1/(\log\log x)^3}\right\rfloor,\quad
+ Y_0=x^{1/\log\log x},\quad
+ M(\mathcal W)=\sum_{q\in\mathcal W}\frac{\tau(q)^4}q .
+\]\clearpage
+\[
+\sum_{q\in\mathcal W}\tau(q)^3|\Delta(q)|
+ \le 7 X/(\log x)^A. \qquad\text{(C5)}
+\]\clearpage
+\[
+\sum_{n\le X}\frac{\tau(n)^b}n\le(1+\log X)^{2^b}.
+\]\clearpage
+\[
+\sum_{\substack{d\le X\\p\mid d\ \Rightarrow\ p\le z}} d^{\eta-1}
+ \le\prod_{p\le z}(1+u_p)^4\le(1+\log x)^{16}.
+\]\clearpage
+\[
+(\log x)^D\sum_{q\in\mathcal W}1/q
+ \le (1+\log x)^{16}(1+\log X).
+\]\clearpage
+\[
+S(t)=\sum_{\substack{q\in\mathcal W\\t\equiv a\bmod q}}\tau(q)^3.
+\]\clearpage
+\[
+r s\le Ls+(r^4+s^2)/L\qquad(s\ge0,\ L>0)
+\]\clearpage
+\[
+\tau(a)(\log x)^j\le B_j x^\epsilon
+\]\clearpage
+\[
+\tau(a)\{QH_4+v(P^4+H_4)\},\qquad P=x^{\epsilon/6}.
+\]\clearpage
+\[
+E_q(n;a)={\bf1}_{n\equiv a\bmod q}-{\bf1}_{(n,q)=1}/\varphi(q).
+\]\clearpage
+\[
+\left|\sum_{i\in I,j\in J} E_q(ij;a)\right|
+ \ll_\delta q^{1/2+\delta}\qquad(\delta>0).
+ \qquad\text{(A1)}
+\]\clearpage
+\[
+R(a)=q^{-2}\sum_{h,k\bmod q} F_I(h)F_J(k)
+   \sum_{u\bmod q}^{*} e_q(hu+ka\bar u).
+\]\clearpage
+\[
+\sum_{1\le h\le q/2}\frac{\sqrt{(h,q)}}h
+ \le \sum_{d\mid q}d^{-1/2}\sum_{1\le j\le q/(2d)}j^{-1}
+ \le \tau(q)(1+\log q).
+\]\clearpage
+\[
+|F_I(h)|\le q\left(\frac1h+\frac1{q-h}\right).
+\]\clearpage
+\[
+\left|{\bf1}_{r=0}-\sum_{k<K}(-1)^k\binom{r}{k}\right|\le \binom{r}{K}.
+\]\clearpage
+\[
+\frac{8UV}{\varphi(q)}
+ \frac{(2\sum_{p\le z_0}1/p)^K}{K!}
+ \ll_D \frac{UV}{\varphi(q)(\log X)^D}.
+\]\clearpage
+\[
+O_{\delta,D}\left(X^{o(1)}q^{1/2+\delta}
+       +\frac{UV}{\varphi(q)(\log X)^D}\right).
+ \qquad\text{(A2)}
+\]\clearpage
+\[
+O_{\delta,D}\left(HX^{o(1)}q^{1/2+\delta}
+  +\frac{UV}{\varphi(q)}
+    \left(\frac H{(\log X)^D}+\frac1H+\frac1V\right)\right).
+ \qquad\text{(A3)}
+\]\clearpage
+\[
+M Q^{3/2+\delta} \le X Y^{(2/3-3\epsilon)(3/2+\epsilon)-1}
+ \le X Y^{-3\epsilon}.
+\]\clearpage
+\[
+Y<de\le Yz_0 .
+\]\clearpage
+\[
+Y^{-\eta}\prod_{p\le z_0}(1+p^{-1+\eta})^2
+ \ll \exp(-(\log\log X)^2)(\log X)^{O(1)},
+\]\clearpage
+\[
+\left(8Yz\sqrt q\,\tau(q)^3 H_q^2
+       +\frac{2BD}{\varphi(q)Y^\eta}\right)
+ \prod_{p\le z}(1+p^{\eta-1})^2 .
+\]\clearpage
+\[
+h\mathcal R+rD/\varphi(q).
+\]\clearpage
+\[
+\begin{gathered}
+\delta=\epsilon^2,\qquad D=A+20+2^{b+1},\qquad  T=(\log X)^D,\qquad Y=\lceil X^{\delta/2}\rceil,\\[3pt]
+\eta=(\log\log X)^2/\log X,\qquad z=\lfloor z_0\rfloor.
+\end{gathered}
+\]\clearpage
+\[
+uvw\le8KX,\qquad wd\sqrt d\, X^{2\delta}\le X/X^\delta .
+\]\clearpage
+\[
+\sum_{m\sim w/2}|\alpha_m|\le wT,\quad
+ \sum_{q\le d}1/\varphi(q)\le T,\quad
+ \sum_{q\le d}8\sqrt q\,\tau(q)^3 H_q^2\le8d\sqrt d\,T.
+\]\clearpage
+\[
+wT\cdot 2T\cdot 2\left[
+  2T^{10}\left(X^{2\delta}\,8d\sqrt d\,T
+              +\frac{2uv}{T^{24}}T\right)T
+   +\frac{2u}{T^{10}}vT\right].
+\]\clearpage
+\[
+|V_\chi(t)|\le D_A q\,t/(\log t)^A,\qquad
+ V_\chi(t)=\sum_{n\le t}\chi(n)\Lambda(n),\quad t\ge2. \qquad\text{(S1)}
+\]\clearpage
+\[
+g(n)=\chi(n){\bf1}_{P^-(n)>z,\ (n,d)=1},
+\]\clearpage
+\[
+|V_g(t)-(V_\chi(t)-V_\chi(\min(z,t)))|
+ \le (\tau(d)+\sqrt t)\log t. \qquad\text{(S2)}
+\]\clearpage
+\[
+|V_g(t)|\le D W\,t/(\log t)^A,\qquad W=q\tau(d),
+ \qquad\text{(S3)}
+\]\clearpage
+\[
+f(n)\log n=s\sum_{md=n} f(m)g(d)\Lambda(d).
+\]\clearpage
+\[
+|M(x)|\le C W x/(\log x)^A\qquad(x\ge2).
+ \qquad\text{(S4)}
+\]\clearpage
+\[
+2\le y\le\sqrt N,\quad L/2\le\ell,\quad
+ 8(1+4^A)\le L,\quad L^A\le\sqrt x.
+\]\clearpage
+\[
+\sum_{d\le y}g(d)\Lambda(d)M(N/d)
+ +\sum_{m\le N/y} f(m)\{V_g(N/m)-V_g(y)\}.
+\]\clearpage
+\[
+\ell |M(x)|\le 2HN\log y+2FN(1+\ell)+\sqrt N+HN.
+\]\clearpage
+\[
+\left|\sum_{\substack{n\in I,\ P^-(n)>z\\(n,d)=1}}
+   a_n\left({\bf1}_{n\equiv b\bmod q}-
+       \frac{{\bf1}_{(n,q)=1}}{\varphi(q)}\right)\right|
+ \ll_j \frac{U\,\tau(d)}{(\log U)^j}
+\]\clearpage
+\[
+H(N)=\frac{2N}{(\log N)^2}
+\prod_{\ell>2}\left(1-\frac{1}{(\ell-1)^2}\right)
+\prod_{\ell\mid N,\ell>2}\frac{\ell-1}{\ell-2},
+\]\clearpage
+\[
+C_\beta(N;A,B)\ \ge\ c_\beta(B-A)H(N).
+\]\clearpage
+\[
+M=\frac{H(N)}4\left(\frac{\log N}{\log(N/2)}\right)^2 .
+\]\clearpage
+\end{document}

@@ -4,6 +4,14 @@
 
 We study open mathematical problems with AI assistance. Each entry groups a manuscript with the precise statements proved, its mathematical sources, and the evidence available for checking the proofs.
 
+## Read the papers
+
+| Paper | Formats |
+|---|---|
+| [001 · Reciprocal subsums](preprints/001-reciprocal-subsums/README.md) | [PDF](preprints/001-reciprocal-subsums/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/Manuscript.md) |
+| [002 · Chen representations](preprints/002-chen-windows/README.md) | [PDF](preprints/002-chen-windows/Manuscript.pdf) · [LaTeX](preprints/002-chen-windows/Manuscript.tex) · [Web](preprints/002-chen-windows/Manuscript.md) |
+| [003 · Prime reweighting](preprints/003-fixed-layers/README.md) | [PDF](preprints/003-fixed-layers/Manuscript.pdf) · [LaTeX](preprints/003-fixed-layers/Manuscript.tex) · [Web](preprints/003-fixed-layers/Manuscript.md) |
+
 ## New preprints on Goldbach representations
 
 The two December preprints give paper proofs and reproducible numerical checks. Full Lean verification is pending for both. The binary Goldbach conjecture remains open in this work.

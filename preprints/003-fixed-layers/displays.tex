@@ -1,0 +1,255 @@
+\documentclass[11pt]{article}\usepackage{amsmath,amssymb}\usepackage[paperwidth=370mm,paperheight=120mm,margin=8mm]{geometry}\pagestyle{empty}\begin{document}
+\[
+\begin{aligned}
+0&\le w_N(p)\le C,\\
+w_N(p)&=0\quad\text{if }N-p\text{ is prime},\\
+w_N(p)&=1\quad\text{if }\Omega(N-p) > K.
+\end{aligned}
+\]\clearpage
+\[
+\left|\sum_{\substack{p < N,\ p\ \mathrm{prime},\ p\in I\\p\equiv h\bmod q,\ d\mid N-p}}
+          (w_N(p)-1)\right|
+\]\clearpage
+\[
+D_\theta(N,w_N;B)=\sum_{1\le d\le N^\theta}E_d(N,w_N;B).
+\qquad\text{(1)}
+\]\clearpage
+\[
+D_\theta(N,w_N;B)\ll Y/\log^A Y.
+\qquad\text{(2)}
+\]\clearpage
+\[
+\Delta_j=\left\{x\in(0,1]^j:\sum_{i=1}^j x_i=1\right\},\qquad
+d\nu_j(x)=\frac{dx_2\cdots dx_j}{j!\prod_i x_i}.
+\]\clearpage
+\[
+P_r\sigma=\sum_{j\ge r,\ 1\le j\le K}
+       \sum_{\iota:[r]\hookrightarrow[j]}
+       (x\mapsto(x_{\iota(1)},\ldots,x_{\iota(r)}))_*\sigma_j.
+\qquad\text{(3)}
+\]\clearpage
+\[
+\begin{gathered}
+-1\le g_j\le C,\qquad g_1(1)=-1,\\
+g_j(x)=0\ \text{when }\min_i x_i < \eta,\\
+\sigma_j=g_j\nu_j,\qquad
+(P_r\sigma)|_{V_r(\theta)}=0\quad(0\le r < K).
+\end{gathered}
+\qquad\text{(4)}
+\]\clearpage
+\[
+\mathcal M_r g(y)=
+\sum_{l=1}^{K-r}\frac{1}{l!}
+\int_{\substack{u_i > 0\\ \sum u_i=w}}
+      g_{r+l}(y,u)\,\frac{du_2\cdots du_l}{\prod_i u_i}.
+\qquad\text{(5)}
+\]\clearpage
+\[
+v_{j,n}(k)=\frac{n}{j!\prod_i k_i}.
+\qquad\text{(6)}
+\]\clearpage
+\[
+-v_{j,n}(k)\le z_j(k)\le C v_{j,n}(k),\qquad
+z_1(n)=-1,\qquad z_j(k)=0\quad(\min k_i/n < \eta),
+\]\clearpage
+\[
+\left\|(P_r z)|_{V_r(\theta)}\right\|_{\mathrm{TV}}\le 1/n
+\qquad (0\le r < K).
+\qquad\text{(7)}
+\]\clearpage
+\[
+\begin{aligned}
+ \alpha\in\mathcal A_K &\Longrightarrow (0,\alpha)\subseteq\mathcal C_K,\\
+ \mathcal L_K &\subseteq\mathcal C_K,\\
+ \alpha\in\mathcal C_K &\Longrightarrow
+       (0,\alpha)\subseteq\mathcal L_K\cap\mathcal A_K.
+\end{aligned}
+\qquad\text{(8)}
+\]\clearpage
+\[
+\begin{gathered}
+\mathfrak S(N)=2\prod_{p > 2}\left(1-\frac{1}{(p-1)^2}\right)
+                      \prod_{\substack{p\mid N\\p > 2}}\frac{p-1}{p-2},\\
+H(N)=\mathfrak S(N)\frac{N}{\log^2 N},
+\end{gathered}
+\]\clearpage
+\[
+D_\theta^0(N,w_N) > cH(N).
+\qquad\text{(9)}
+\]\clearpage
+\[
+1\le \frac C2\int_\beta^{1-\beta}\frac{dt}{t(1-t)}
+\]\clearpage
+\[
+-\mu_{j,b}\le \sigma_{j,b}\le C\mu_{j,b},
+\qquad \sigma_{1,b}=-\mu_{1,b}.
+\]\clearpage
+\[
+\frac{1}{j!}\prod_i\frac{dt_i}{\log t_i}
+       =\frac{dm}{\log m}\,d\nu_j(x).
+\qquad\text{(10)}
+\]\clearpage
+\[
+d\le m^{\beta+K\eta}\le N^\alpha.
+\]\clearpage
+\[
+b_k(x)=\frac{n!}{\prod k_i!}\prod x_i^{k_i}
+\]\clearpage
+\[
+\int_{\Delta_j}\prod_i x_i^{k_i-1}\,dx_2\cdots dx_j
+     =\frac{\prod_i(k_i-1)!}{(n-1)!},
+\qquad
+\int_{\Delta_j} b_k(x)\,d\nu_j(x)=v_{j,n}(k).
+\qquad\text{(11)}
+\]\clearpage
+\[
+0 < \theta < \gamma < \beta < \alpha,\qquad \alpha\in\mathcal C_K.
+\]\clearpage
+\[
+d_k(x)=\frac{(n-1)!}{\prod_i(k_i-1)!}\prod_i x_i^{k_i-1}.
+\]\clearpage
+\[
+G_{j,n}(x)=\sum_{k_i\ge1,\ \sum k_i=n}
+       \frac{z_j(k)}{v_{j,n}(k)} b_k(x).
+\qquad\text{(12)}
+\]\clearpage
+\[
+|\mathcal M_r F_{\cdot,n}(y)|\ll \exp(-c' n)\qquad(0\le r < K)
+\qquad\text{(13)}
+\]\clearpage
+\[
+\frac{(n-1)!}{(n-s)!}
+\left(\frac{(n-s)!}{\prod_i(a_i-1)!}\prod_i y_i^{a_i-1}\right),
+\]\clearpage
+\[
+n^r e^{-cn}
+ +\sum_{j=r+1}^K\frac{j!}{(j-r)!}\,
+ n^j(1+C)n
+ \left(n^j e^{-h^2n/128}+n^r e^{-d^2n/128}\right).
+\]\clearpage
+\[
+\sum_{\substack{p\le T\\p\equiv b\bmod v}}\log p
+=\frac{T}{\varphi(v)}+O_{L,D}(T(\log T)^{-D}).
+\qquad\text{(14)}
+\]\clearpage
+\[
+\left|\sum_{p\le T}(\log p)e(\xi p)\right|
+\ll (T/\sqrt v+T^{4/5}+\sqrt{Tv})\log^{O(1)}(2T).
+\qquad\text{(15)}
+\]\clearpage
+\[
+\sup_{\sum y_i\le\gamma}|\mathcal M_r F(y)|\ll_T X^{-T}
+\qquad(0\le r < K)
+\qquad\text{(16)}
+\]\clearpage
+\[
+\sup_{\xi\in\mathbb R}
+  \left|\sum_{u\le Z} F(du)e(\xi u)\right|
+   \ll_T Z X^{-T}.
+\qquad\text{(17)}
+\]\clearpage
+\[
+|\xi-a/v|\le 2X^L/(vZ),\qquad |\xi-a/v|\le 1/v^2,
+\]\clearpage
+\[
+\prod_{i=1}^l\frac{dt_i}{\log t_i}
+   =\frac{dz}{S}\frac{du_2\cdots du_l}{\prod_i u_i}.
+\]\clearpage
+\[
+e(\lambda z)\frac{\mathcal M_r F(y)}{\log(d\cdot z)}\,dz.
+\]\clearpage
+\[
+\left|\sum_{s\le U}a_s
+   \sum_{\mathbf t:\ s\in I_{\mathbf t}} b_{\mathbf t} e(\xi s v_{\mathbf t})\right|^2
+ \ll_K UV\big[U+(V/v+1)(U+v\log(2v))\big].
+\qquad\text{(18)}
+\]\clearpage
+\[
+w_N(p)=1+F(N-p).
+\]\clearpage
+\[
+\sum_{Y\le N < 2Y}|(a*b_d)(N)|
+\le \sqrt{Y+1}\,\|\widehat a\|_2\|\widehat b_d\|_\infty
+\ll_T \frac{Y^2 X^{-T}}d .
+\qquad\text{(19)}
+\]\clearpage
+\[
+R(N)\gg H(N)
+\qquad\text{(20)}
+\]\clearpage
+\[
+\sup_{\mathrm{complement}}|W|^2\int_0^1 |W|^2\ll Y^3 X^{2-2D}.
+\]\clearpage
+\[
+W(\xi)=\frac{\mu(v)}{\varphi(v)}I(\lambda)+O_{L,F}(YX^{-F})
+\]\clearpage
+\[
+\left(\sum_{v\le Q}\frac{\mu(v)^2 c_v(N)}{\varphi(v)^2}\right)
+\int_{|\lambda|\le2Q/Y} I(\lambda)^2 e(-N\lambda)\,d\lambda,
+\]\clearpage
+\[
+\sum_{N\le2Y}|c_v(N)|\le2Y\tau(v),\qquad
+\sum_{v > Q}\frac{\tau(v)}{\varphi(v)^2}\ll Q^{-1/2}.
+\]\clearpage
+\[
+\bigl(\mathfrak S(N)+O(1/X)\bigr)
+\bigl(N+O(Y/Q)\bigr)+O_J(Y/X).
+\]\clearpage
+\[
+\prod_{i=1}^r y_i^{a_i}\left(1-\sum_i y_i\right)^{n-\sum_i a_i},
+\qquad a_i\ge0,\quad \sum_i a_i\le n.
+\]\clearpage
+\[
+F_2(x)=4x_1x_2\,1_{\min x_i\ge1/4}.
+\]\clearpage
+\[
+B_Y(N)=\#\{p,m\in W\text{ both prime}:p+m=N\},
+\]\clearpage
+\[
+\sum_{N\in E_\delta}B_Y(N)\ge\delta Y^2/X^2
+\]\clearpage
+\[
+B_Y(N)\ll S(N)Y/X^2,\qquad
+ \sum_{1\le n\le 2Y} S(n)^2\ll Y.
+\]\clearpage
+\[
+\begin{gathered}
+ \omega(p)=\#\{0,N\bmod p\},\qquad
+ g(d)=\prod_{p\mid d}\frac{\omega(p)}p,\\
+ h(d)=\prod_{p\mid d}\frac{\omega(p)}{p-\omega(p)},\qquad
+ G=\sum_{d\le z}^{\mathrm{sf}}h(d).
+\end{gathered}
+\]\clearpage
+\[
+\sum_{\substack{d\le z\\r\mid d}}^{\mathrm{sf}}\lambda_d g(d)
+   =\mu(r)h(r)/G.
+\]\clearpage
+\[
+\lambda_d g(d)=\frac{1}{G}\sum_{\substack{r\le z\\d\mid r}}^{\mathrm{sf}}
+      \mu(r/d)\mu(r)h(r).
+\]\clearpage
+\[
+B_Y(N)\le
+ N\sum_{d,e}\lambda_d\lambda_e g([d,e])+O(z^6)=N/G+O(z^6).
+\]\clearpage
+\[
+\left(\sum_{u\le\sqrt z}1/u\right)^2
+ \le \sum_{m\le z}\tau(m)/m
+ \le G\prod_{p\le z}\big(1+k(p)+O(p^{-2})\big)
+ \ll G S(N).
+\]\clearpage
+\[
+E_d=\sup_{I,q,h}\left|\sum_{p\in P_d(I,q,h)}(w_N(p)-1)\right|.
+\]\clearpage
+\[
+\sum_{d\le N^\theta}E_d\ll \frac{Y}{(\log Y)^A},
+\]\clearpage
+\[
+d\nu_j=\frac{dx_1\cdots dx_{j-1}}{j!\prod_i x_i}
+\]\clearpage
+\[
+H(N)=\frac{2N}{(\log N)^2}
+\prod_{p>2}\left(1-\frac{1}{(p-1)^2}\right)
+\prod_{p\mid N,\ p>2}\frac{p-1}{p-2}.
+\]\clearpage
+\end{document}

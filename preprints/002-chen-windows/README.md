@@ -1,5 +1,7 @@
 # A roughness exponent of 0.27 in Chen’s theorem for fixed proportional intervals
 
+**[Read the PDF](Manuscript.pdf)** · [Web edition](Manuscript.md) · [LaTeX source](Manuscript.tex) · [中文摘要](摘要.md)
+
 **Author**  ZougeKanade
 
 **Project**  Zouge Mathematics
@@ -33,6 +35,12 @@ python -B certificates/table_check.py
 
 ## Suggested citation
 
-ZougeKanade. *A roughness exponent of 0.27 in Chen’s theorem for fixed proportional intervals*. Zouge Mathematics, preprint 002, revision 1, 6 December 2026. [Collection v1.1.0](https://github.com/ZougeKanade/math/releases/tag/v1.1.0).
+ZougeKanade. *A roughness exponent of 0.27 in Chen’s theorem for fixed proportional intervals*. Zouge Mathematics, preprint 002, revision 1, 6 December 2026. [Typeset collection v1.2.0](https://github.com/ZougeKanade/math/releases/tag/v1.2.0).
 
 For corrections, cite the equation, file and revision. See [contributions](../../ATTRIBUTION.md), [licenses](../../LICENSE.md) and the [catalogue](../../CONTENTS.md).
+
+## Typeset edition
+
+The mathematical revision remains 1. The PDF includes the four supplements after the main references. Compile the self-contained source with `tectonic Manuscript.tex` or run XeLaTeX until the contents and bookmarks stabilize. The distribution PDF was built with Tectonic 0.17.0.
+
+The web edition uses vector images for displayed mathematics. The image descriptions contain the original TeX. For copying or searching equations, use the [paper source](Manuscript.tex) or the [display source](displays.tex), which includes the Chinese summary formulas at the end. To rebuild the images, compile `displays.tex` and run `python render.py` here with PyMuPDF and Pillow installed. Rendering versions can change binary hashes. Check the distributed files against [SHA256SUMS](SHA256SUMS) before rebuilding.
