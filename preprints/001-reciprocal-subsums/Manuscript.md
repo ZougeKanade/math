@@ -37,7 +37,7 @@ Subsets select indices. All logarithms are natural. Implied constants are absolu
 **Theorem A.** There exists $`c>0`$ such that for every real $`K>1`$ and every $`A`$ with $`R(A)>K`$,
 
 ```math
-0\le\epsilon(A)<\exp(-c\sqrt K\log K).
+0\le\epsilon(A) < \exp(-c\sqrt K\log K).
 ```
 
 Call a family *avoiding* at $`x`$ if none of its subsums belongs to $`(1-e^{-x},1]`$.
@@ -45,8 +45,8 @@ Call a family *avoiding* at $`x`$ if none of its subsums belongs to $`(1-e^{-x},
 **Theorem B.** The assertion of Theorem A with exponent $`cK`$ in place of $`c\sqrt K\log K`$ is equivalent to the following assertion. There exist $`C,x_0>0`$ such that for every real $`x\ge x_0`$, every avoiding family supported on primes with integer multiplicities satisfying
 
 ```math
-x\log x<p<e^{\sqrt x},\qquad
-\frac{\log x}{x}<\frac{m_p}{p}<1\qquad\text{(1)}
+x\log x < p < e^{\sqrt x},\qquad
+\frac{\log x}{x} < \frac{m_p}{p} < 1\qquad\text{(1)}
 ```
 
 on its support has $`\sum_p m_p/p\le Cx`$. Equivalently, failure of the exponential estimate is equivalent to existence of such avoiding families along $`x\to\infty`$ with mass divided by $`x`$ tending to infinity.
@@ -77,7 +77,7 @@ x=\log(1/\epsilon(A)),\qquad N=e^x,\qquad L=\log x.
 Remove a maximizing subset. Each remaining denominator is strictly below $`N`$, since otherwise one more term would fit. For a prime $`p\mid n`$ replace $`p`$ copies of $`1/n`$ by one copy of $`1/(n/p)`$ whenever possible. Each step reduces the number of terms and preserves mass. The disjoint original index blocks represented by the new entries lift every subsum. Thus the terminal family avoids at $`x`$, has mass greater than $`K-1`$, and satisfies
 
 ```math
-2\le n<N,\qquad 0\le m_n<P^-(n),\qquad\text{(2)}
+2\le n < N,\qquad 0\le m_n < P^-(n),\qquad\text{(2)}
 ```
 
 where $`P^-`$ is the least prime factor. A denominator one would itself violate avoidance. Each distinct denominator contributes less than one, so $`K-1<N`$. Hence all large-$`x`$ estimates below apply for sufficiently large $`K`$. In Sections 3–5 we work at an arbitrary sufficiently large real $`x`$, again writing $`N=e^x`$ and $`L=\log x`$, under avoidance and (2). Both properties survive deletion.
@@ -201,7 +201,7 @@ The middle bound follows by weighting the binomial expansion by $`(s/J)^i`$. Cou
 **Many factors.** Suppose $`\Omega(n)>s`$. Put $`k=\lfloor s/3\rfloor\ge s/4\ge2`$ for large $`x`$. Take $`r`$ to be the product of the smallest $`k`$ prime factors with repetitions. By averaging logarithms $`r\le n^{1/3}`$. Write $`d=n/r`$. Then
 
 ```math
-P^{2/3}\le d<2P/u^k.
+P^{2/3}\le d < 2P/u^k.
 ```
 
 The lower bound exceeds (6) uniformly, since (6) is $`O(\sqrt{xP})`$ and $`Y>10^6 L`$. Thus for each $`d`$ at most one multiple $`q`$ can certify coverage. The factor $`r`$ divides that same $`q`$, giving at most $`\binom Jk\le(eJ/k)^k\le(C_2\beta)^k`$ possibilities for an absolute $`C_2\ge1`$. This uses no coprimality between $`r`$ and $`d`$. Counting $`d`$ trivially, the covered mass is at most
