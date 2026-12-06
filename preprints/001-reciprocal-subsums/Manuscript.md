@@ -29,10 +29,7 @@ The multiplicities matter even for the question of exact equality. Taking $`p-1`
 For a finite multiset $`A`$ of positive integers put
 
 ```math
-\begin{gathered}
-R(A)=\sum_{a\in A}a^{-1},\\
-\epsilon(A)=1-\max_{S\subseteq A,\ R(S)\le1}R(S).
-\end{gathered}
+\begin{gathered} R(A)=\sum_{a\in A}a^{-1},\\ \epsilon(A)=1-\max_{S\subseteq A,\ R(S)\le1}R(S). \end{gathered}
 ```
 
 Subsets select indices. All logarithms are natural. Implied constants are absolute unless indicated. Erdős and Graham [EG, p. 40] ask for a bound $`\epsilon(A)<e^{-cK}`$ when $`R(A)>K`$, allowing a length threshold depending on $`K`$. They record a bound of order $`K^{-2}`$. Korsky [K1, Theorem 1.1, K2, Theorem 1] obtains an exponent of order $`\sqrt{K\log K}`$ for large $`K`$.
@@ -43,7 +40,7 @@ Subsets select indices. All logarithms are natural. Implied constants are absolu
 0\le\epsilon(A)<\exp(-c\sqrt K\log K).
 ```
 
-Call a family *avoiding at $`x`$* if none of its subsums belongs to $`(1-e^{-x},1]`$.
+Call a family *avoiding* at $`x`$ if none of its subsums belongs to $`(1-e^{-x},1]`$.
 
 **Theorem B.** The assertion of Theorem A with exponent $`cK`$ in place of $`c\sqrt K\log K`$ is equivalent to the following assertion. There exist $`C,x_0>0`$ such that for every real $`x\ge x_0`$, every avoiding family supported on primes with integer multiplicities satisfying
 
@@ -87,14 +84,10 @@ where $`P^-`$ is the least prime factor. A denominator one would itself violate 
 
 ## 3. Fourier estimates
 
-Write $`\delta_n(a)=\operatorname{dist}(a,n\mathbb Z)`$. A random block at scale $`\ell`$ uses $`r=\lfloor n/\ell\rfloor`$ available copies with $`n\ge2\ell`$. With probability $`\theta\le1/2`$ choose uniformly from $`0,\ldots,r`$ copies, otherwise choose none. Write $`Y`$ for the resulting sum. Then
+Write $`\delta_n(a)=\mathrm{dist}(a,n\mathbb Z)`$. A random block at scale $`\ell`$ uses $`r=\lfloor n/\ell\rfloor`$ available copies with $`n\ge2\ell`$. With probability $`\theta\le1/2`$ choose uniformly from $`0,\ldots,r`$ copies, otherwise choose none. Write $`Y`$ for the resulting sum. Then
 
 ```math
-\begin{gathered}
-(2\ell)^{-1}\le r/n\le\ell^{-1},\quad
-\mathbb EY=\theta r/(2n),\\
-\theta(r/n)^2/8\le\operatorname{Var}Y\le\theta(r/n)^2.
-\end{gathered}
+\begin{gathered} (2\ell)^{-1}\le r/n\le\ell^{-1},\quad \mathbb EY=\theta r/(2n),\\ \theta(r/n)^2/8\le\mathrm{Var}\,Y\le\theta(r/n)^2. \end{gathered}
 ```
 
 The lower bound follows from the variance of the conditional mean. For $`a=|t|/(2\pi)`$,
@@ -106,7 +99,7 @@ The lower bound follows from the variance of the conditional mean. For $`a=|t|/(
 
 Indeed put $`b=2\pi\delta_n(a)/n\in[0,\pi]`$ and $`F=(r+1)^{-1}\sum_{j=0}^r e^{ijb}`$. For $`rb\le2\pi`$, summing $`1-\cos(jb)\gg j^2b^2`$ up to $`\lfloor r/2\rfloor`$ gives $`1-\Re F\gg r^2b^2`$ (use $`j=1`$ directly for $`r=1`$). Otherwise the geometric sum gives $`|F|\le\pi/((r+1)b)<1/2`$. Now $`|1-\theta+\theta F|^2\le1-2\theta(1-\theta)(1-\Re F)`$.
 
-**Fourier criterion.** Let $`X`$ sum independent blocks using disjoint copies with mean total one. Suppose $`D\to\infty`$, $`D\le N`$, every centered summand has absolute value at most $`1/D`$, and $`\sigma^2=\operatorname{Var}X\asymp1/D`$ with fixed comparison constants. Put $`\psi(t)=\mathbb E e^{it(X-1)}`$. For sufficiently small fixed $`\eta>0`$, avoidance is impossible if
+**Fourier criterion.** Let $`X`$ sum independent blocks using disjoint copies with mean total one. Suppose $`D\to\infty`$, $`D\le N`$, every centered summand has absolute value at most $`1/D`$, and $`\sigma^2=\mathrm{Var}\,X\asymp1/D`$ with fixed comparison constants. Put $`\psi(t)=\mathbb E e^{it(X-1)}`$. For sufficiently small fixed $`\eta>0`$, avoidance is impossible if
 
 ```math
 \int_{\eta D\le |t|\le N^3}|\psi(t)|\,dt=o(1).\qquad\text{(4)}
@@ -133,10 +126,7 @@ The interval around a frequency already appears in [K1, Appendix A, p. 13] and [
 **Common interval lemma.** Let $`E`$ be a group of distinct denominators with $`\alpha/4<m_n/n\le\alpha\le1`$. Write $`W(E)=\sum_{n\in E}m_n/n`$ and $`W_I(E)`$ for the same sum restricted to denominators having a multiple in $`I`$. For an absolute $`D_0`$,
 
 ```math
-\begin{gathered}
-W(E)\ll 1+\alpha x+\sup_I W_I(E),\\
-I\subset[1,N^3],\quad |I|\le D_0\sqrt{x\max(x,1/\alpha)}.
-\end{gathered}\qquad\text{(5)}
+\begin{gathered} W(E)\ll 1+\alpha x+\sup_I W_I(E),\\ I\subset[1,N^3],\quad |I|\le D_0\sqrt{x\max(x,1/\alpha)}. \end{gathered}\qquad\text{(5)}
 ```
 
 Take $`\ell=B\max(x,1/\alpha)`$ with a sufficiently large absolute $`B`$. Discarding $`n<2\ell`$ costs at most $`2\alpha\ell`$. If fewer than $`8\ell`$ denominators remain, the conclusion follows. Otherwise let $`T`$ be their count and use one block per denominator with
@@ -145,7 +135,7 @@ Take $`\ell=B\max(x,1/\alpha)`$ with a sufficiently large absolute $`B`$. Discar
 \theta=2\Big/\sum_n(r_n/n),\qquad 2\ell\le T\theta\le4\ell.
 ```
 
-For $`B\ge4`$ we have $`r_n/n\le1/\ell\le\alpha/4<m_n/n`$, so these blocks fit and $`\theta\le1/2`$. The total mean is one. Since $`8\ell\le T<N`$, we have $`\ell<N`$. The block bounds give $`1/(16\ell)\le\operatorname{Var}X\le4/\ell`$ and each centered summand is bounded by $`1/\ell`$. For the criterion with $`D=\ell`$, fix these variance comparison constants and then $`\eta`$ before choosing the interval and scale constants. Choose $`H=C\sqrt{x\ell}`$, first fixing $`C`$ large and then $`B`$ so $`H/\ell<\min(1,\eta/(4\pi))`$. For the frequencies in (4), $`[a-H,a+H]\subset[1,N^3]`$. If every such interval misses multiples of at least half the denominators, (3) gives $`|\psi(t)|\le\exp(-c_1 C^2 x)`$, implying (4) for large $`C`$. Thus some interval covers at least half, and its mass controls the remaining mass within a factor eight. This proves (5) with $`D_0=2C\sqrt B`$.
+For $`B\ge4`$ we have $`r_n/n\le1/\ell\le\alpha/4<m_n/n`$, so these blocks fit and $`\theta\le1/2`$. The total mean is one. Since $`8\ell\le T<N`$, we have $`\ell<N`$. The block bounds give $`1/(16\ell)\le\mathrm{Var}\,X\le4/\ell`$ and each centered summand is bounded by $`1/\ell`$. For the criterion with $`D=\ell`$, fix these variance comparison constants and then $`\eta`$ before choosing the interval and scale constants. Choose $`H=C\sqrt{x\ell}`$, first fixing $`C`$ large and then $`B`$ so $`H/\ell<\min(1,\eta/(4\pi))`$. For the frequencies in (4), $`[a-H,a+H]\subset[1,N^3]`$. If every such interval misses multiples of at least half the denominators, (3) gives $`|\psi(t)|\le\exp(-c_1 C^2 x)`$, implying (4) for large $`C`$. Thus some interval covers at least half, and its mass controls the remaining mass within a factor eight. This proves (5) with $`D_0=2C\sqrt B`$.
 
 For primes in any range where each integer in $`[1,N^3]`$ has at most $`O(h)`$ distinct prime factors from that range, with $`\sqrt x\le h\le x`$, the total contribution from $`m_p/p\le1/h`$ is $`O(x)`$. Indeed take dyadic upper endpoints $`\alpha=2^{-j}/h`$ for $`j\ge0`$ and lower endpoints $`\alpha/2`$ excluded. There are $`O(x)`$ nonempty groups since $`m_p/p>1/N`$ on the support. By counting integers of the interval, (5) bounds each group by
 
@@ -193,10 +183,7 @@ Write $`n=pd`$ with $`p`$ the least prime factor. Then $`d\ge\sqrt P`$ and $`d<2
 Now $`\alpha\ll e^{-Y/2}`$, so $`\alpha x<1`$. Put
 
 ```math
-\begin{gathered}
-\beta=e^8x/Y,\quad \lambda=\log\beta,\\
-s=10^{-3}Y/\lambda,\quad J=\lceil12x/\lambda\rceil.
-\end{gathered}
+\begin{gathered} \beta=e^8x/Y,\quad \lambda=\log\beta,\\ s=10^{-3}Y/\lambda,\quad J=\lceil12x/\lambda\rceil. \end{gathered}
 ```
 
 Here $`7\le\lambda\le L+8`$ since $`Y\le x+\log2`$. For fixed $`Y`$ sum $`u\le\beta/\lambda^2`$ directly at cost $`O(\beta/\lambda^2)`$. On each band $`j\le\lambda<j+1`$ the $`Y`$ values have ratio at most $`e`$ and spacing $`\log2`$, so $`\sum_Y x/Y=O(x)`$ on the band. Summing $`j^{-2}`$ gives total $`O(x)`$.
@@ -243,11 +230,7 @@ The product is $`Y^{O(1)}`$ by the standard prime reciprocal sum bound (also by 
 We prove simultaneously for the following two choices that the mass on $`p\ge P_*`$ is $`O(h^2)`$,
 
 ```math
-\begin{gathered}
-(h,P_*)=(x/L,(x/L)^2)\\
-\text{or}\quad
-(h,P_*)=(\sqrt x,e^{\sqrt x}).
-\end{gathered}\qquad\text{(8)}
+\begin{gathered} (h,P_*)=(x/L,(x/L)^2)\\ \text{or}\quad (h,P_*)=(\sqrt x,e^{\sqrt x}). \end{gathered}\qquad\text{(8)}
 ```
 
 In either case a nonzero integer of absolute value at most $`e^{4x}`$ has at most $`4h`$ prime divisors in the range, by taking logarithms. Section 3 handles $`m_p/p\le1/h`$ at cost $`O(x)`$. Suppose there are $`T=\lceil A h^2\rceil`$ other distinct primes and fix a set $`E`$ of exactly that size. Here $`A`$ is a large numerical parameter, unrelated to the original multiset. Put $`R=Ah/128`$. We first choose a sufficiently large constant $`B`$, then take $`A`$ sufficiently large depending on $`B`$, then let $`x`$ be large. All decay constants used to make these choices are independent of $`A,B`$.
@@ -305,19 +288,13 @@ This proves (9)'s measure bound.
 Set $`\ell_j=2^jR`$ up to the first $`J`$ with $`\ell_J\ge Bx`$. For large $`x`$, $`J\ge1`$ and $`\ell_J<2Bx`$. Assign weight $`w_J=1/2`$ and split the other half proportionally to $`(j+1)2^{-j}`$ for $`0\le j<J`$. Thus $`w_j\ge(j+1)2^{-j}/8`$ there. Reserve $`r_{pj}=\lfloor p/\ell_j\rfloor`$ copies per prime and layer. Since $`P_*/x\to\infty`$ and $`A\ge256`$,
 
 ```math
-\begin{gathered}
-(2\ell_j)^{-1}\le r_{pj}/p\le1/\ell_j,\\
-\sum_j r_{pj}\le2p/R\le p/h<m_p.
-\end{gathered}
+\begin{gathered} (2\ell_j)^{-1}\le r_{pj}/p\le1/\ell_j,\\ \sum_j r_{pj}\le2p/R\le p/h < m_p. \end{gathered}
 ```
 
 Use independent blocks from Section 3 with activation probabilities
 
 ```math
-\begin{gathered}
-\theta_j=2w_j\Big/\sum_{p\in E}(r_{pj}/p),\\
-2w_j\ell_j\le T\theta_j\le4w_j\ell_j.
-\end{gathered}
+\begin{gathered} \theta_j=2w_j\Big/\sum_{p\in E}(r_{pj}/p),\\ 2w_j\ell_j\le T\theta_j\le4w_j\ell_j. \end{gathered}
 ```
 
 Since $`T\ge Ax`$, taking $`A\ge16B`$ ensures $`\theta_j\le1/2`$ even for the second pair in (8). The sum $`X`$ has mean $`\sum_j w_j=1`$. Its variance is comparable to $`\sum_j w_j/\ell_j\asymp1/R`$ by $`w_0\ge1/8`$. Each centered block is bounded by $`1/R`$. We verify (4) with $`D=R`$.
