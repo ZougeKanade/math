@@ -1,5 +1,17 @@
 # Revision history
 
+## 2026-12-06 · v1.1.0
+
+First paper editions of families 002 and 003, both revision 1. Each includes the English manuscript, Chinese summary, a guide to the claims and evidence, and runnable Python checks. Family 001 and its formal verification snapshot are unchanged.
+
+* [002](preprints/002-chen-windows/README.md) gives three fixed-window bounds for Chen representations. The review covered the sieve assignments, switched estimates and spectral inputs. The edition includes four mathematical supplements. Both lower enclosures, the upper calculation and the directed table checks were rerun. [File hashes](preprints/002-chen-windows/SHA256SUMS)
+* [003](preprints/003-fixed-layers/README.md) compares three thresholds, gives a quantitative obstruction above their common value and treats the two-layer endpoint. The review checked the transfer arguments and quantifiers. The finite grid example was rerun. [File hashes](preprints/003-fixed-layers/SHA256SUMS)
+
+These are AI-assisted preprints. Human peer review and complete Lean verification are outstanding. The two proofs leave the binary Goldbach problem open.
+
+- 002 manuscript SHA-256 `a61da2d9585e76442c86192d977a9547fb6f33c6acce824943c7508ade5f7880`
+- 003 manuscript SHA-256 `3c8748fe95cc84d201a4f6f282a117101bbe06b5950f7a757c611f5e8c3be554`
+
 ## 2026-12-05 · v1.0.0
 
 First public edition. The release adds repository licensing terms and updates the accompanying README to point to them. The manuscript and Lean snapshot retain their verified bytes.

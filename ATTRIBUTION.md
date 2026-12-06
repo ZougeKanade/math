@@ -6,4 +6,12 @@ Family 001 builds on Samuel Korsky’s compression, grouping and Fourier methods
 
 [References and manuscript](preprints/001-reciprocal-subsums/Manuscript.md) · [Formal Conjectures attribution and changes](preprints/001-reciprocal-subsums/lean/P312/NOTICE.md)
 
+## Families 002 and 003
+
+ZougeKanade is the sole named author. Zouge Mathematics is the project name. ZougeKanade initiated the research, set the questions and resources, directed the work and decided the publication policy. AI agents in OpenAI Codex developed arguments, wrote and revised the manuscripts and programs, compared sources, and conducted internal mathematical and computational checks. Gemini Hydrogen provided an external AI reading of earlier drafts. Its assessment informed revisions. No human peer review is claimed.
+
+The [Chen paper](preprints/002-chen-windows/Manuscript.md) draws on the sieve and dispersion literature, particularly Lichtman's distribution results and the work cited on roughness in Chen representations. The [fixed-layer paper](preprints/003-fixed-layers/Manuscript.md) discusses the relation to Ford and Maynard and the return from continuous projections to weights on actual primes. Citations imply no endorsement.
+
+The two preprints include original Python checks. Neither includes a Lean proof. Their evidence notes distinguish numerical checks, paper arguments and partial local formalization. See [002](preprints/002-chen-windows/Evidence.md) and [003](preprints/003-fixed-layers/Evidence.md).
+
 ZougeKanade releases original prose under CC BY 4.0 and original code under Apache 2.0. See [licenses and third-party notices](LICENSE.md).

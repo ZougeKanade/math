@@ -4,6 +4,15 @@
 
 We study open mathematical problems with AI assistance. Each entry groups a manuscript with the precise statements proved, its mathematical sources, and the evidence available for checking the proofs.
 
+## New preprints on Goldbach representations
+
+The two December preprints give paper proofs and reproducible numerical checks. Full Lean verification is pending for both. The binary Goldbach conjecture remains open in this work.
+
+| Preprint | Question and result | Checks |
+|---|---|---|
+| [002 · Chen representations](preprints/002-chen-windows/README.md) | For every sufficiently large even target, how large can we require the factors of the complementary summand to be? A fixed interval admits a quantitative lower bound at exponent $0.27$. | [Rational bounds and analytic inputs](preprints/002-chen-windows/Evidence.md) |
+| [003 · Prime reweighting](preprints/003-fixed-layers/README.md) | Can divisibility tests detect deletion of every prime partner? For any fixed number of adjustable factor layers, three problems give the same threshold. | [Proof map and finite example](preprints/003-fixed-layers/Evidence.md) |
+
 ## How closely can reciprocal subsums approach one?
 
 Take a finite collection of unit fractions, allowing repetitions. If their total exceeds $K$, how small a gap below one can we guarantee by choosing some of them?
