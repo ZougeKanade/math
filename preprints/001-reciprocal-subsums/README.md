@@ -16,9 +16,19 @@ Working manuscript · Revision 6 · 5 December 2026
 
 ZougeKanade. *Approximating One by Reciprocal Subsums and a Reduction to Primes*. Zouge Mathematics, working manuscript, revision 6, 5 December 2026. Accompanying Lean sources, v1.
 
-[Paper](Manuscript.md) · [Chinese summary](摘要.md) · [Claims and evidence](Evidence.md)
+[PDF](Manuscript.pdf) · [Web manuscript](Manuscript.md) · [LaTeX](Manuscript.tex) · [Chinese summary](摘要.md) · [Claims and evidence](Evidence.md)
 
 A improves the general deficit exponent in Korsky v2, Theorem 1, by a factor of order √(log K). B gives an exact restricted prime criterion and a sequence criterion for failure. The conjecture fails exactly when restricted families avoid the target interval along a sequence with both x and M/x tending to infinity. Whether such a sequence exists remains open. Problem 312 remains open. The paper identifies the methods borrowed and the arguments supplied here. The comparison establishes no claim of priority.
+
+## Building the paper
+
+Run the following in this directory with Tectonic 0.17 (XeTeX). The first run may download TeX packages. The source needs no figures, bibliography database or Lean installation.
+
+~~~sh
+tectonic Manuscript.tex
+~~~
+
+This writes Manuscript.pdf. The supplied PDF has clickable references and no chapter bookmarks. With a full TeX Live installation, XeLaTeX is an alternative (run twice). The PDF and web manuscript present revision 6 with the same equation numbers. Keep both sources in sync when editing.
 
 ## Reading and reproduction
 
