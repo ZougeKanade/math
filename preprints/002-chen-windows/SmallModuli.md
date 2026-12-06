@@ -10,7 +10,7 @@ Write $\chi$ for a nonprincipal Dirichlet character modulo $q$. The starting inp
 
 <p align="center"><img src="equations/130.svg" alt="|V_\chi(t)|\le D_A q\,t/(\log t)^A,\qquad V_\chi(t)=\sum_{n\le t}\chi(n)\Lambda(n),\quad t\ge2. \tag{S1}"></p>
 
-All sums start at one. For any arithmetic function $h$ use $`V_h(t)=\sum_{1\le n\le t}h(n)\Lambda(n)`$ at every real endpoint, with an empty sum equal to zero. To see the stated uniformity, use the trivial bound $t\log t$ for $`q>(\log t)^{A+1}`$ and for a bounded initial range, increasing the constant there. Otherwise the primitive character inducing $\chi$ is nonprincipal and its conductor is at most $q$. Apply Siegel–Walfisz with exponents $A+1$. Restoring the excluded prime powers costs at most $(\log t)(\log q)/\log 2$, absorbed by (S1).
+All sums start at one. For any arithmetic function $h$ use $`V_h(t)=\sum_{1\le n\le t}h(n)\Lambda(n)`$ at every real endpoint, with an empty sum equal to zero. To see the stated uniformity, use the trivial bound $t\log t$ for $`q\gt (\log t)^{A+1}`$ and for a bounded initial range, increasing the constant there. Otherwise the primitive character inducing $\chi$ is nonprincipal and its conductor is at most $q$. Apply Siegel–Walfisz with exponents $A+1$. Restoring the excluded prime powers costs at most $(\log t)(\log q)/\log 2$, absorbed by (S1).
 
 Let $z\ge0$, $d\ge1$ and
 
@@ -42,7 +42,7 @@ Fix $\delta=1/(16\cdot4^A)$ and take $C\ge\max(1,32(2/\delta)^A D)$. Increase $C
 
 <p align="center"><img src="equations/136.svg" alt="2\le y\le\sqrt N,\quad L/2\le\ell,\quad 8(1+4^A)\le L,\quad L^A\le\sqrt x."></p>
 
-For $`\sqrt N\le t<N`$ the induction hypothesis gives $|M(t)|\le Ht$ with $H=4^A U$. For $t\ge y$, (S3) gives $|V_g(t)|\le Ft$ with $F=U/32$. The second inequality uses $\log t\ge\delta L/2$. Splitting the logarithmic derivative at $d=y$ and summing to $N$ gives $s$ times
+For $`\sqrt N\le t\lt N`$ the induction hypothesis gives $|M(t)|\le Ht$ with $H=4^A U$. For $t\ge y$, (S3) gives $|V_g(t)|\le Ft$ with $F=U/32$. The second inequality uses $\log t\ge\delta L/2$. Splitting the logarithmic derivative at $d=y$ and summing to $N$ gives $s$ times
 
 <p align="center"><img src="equations/137.svg" alt="\sum_{d\le y}g(d)\Lambda(d)M(N/d) +\sum_{m\le N/y} f(m)\{V_g(N/m)-V_g(y)\}."></p>
 
@@ -50,7 +50,7 @@ The first sum costs at most $2HN\log y$. Its $d=1$ term vanishes, and
 $\sum_{d\le y}\Lambda(d)/d\le2\log y$ follows by summing $\log n$ to $y$ and using $\lfloor y/d\rfloor\ge y/(2d)$. The second sum costs at most $2FN(1+\ell)$ by the harmonic bound.
 
 Finally $\ell M(N)$ equals the logarithmically weighted sum plus
-$`\sum_{1\le m<N}M(m)\log(1+1/m)`$. Each summand costs at most one up to $\sqrt N$, then at most $H$. Consequently
+$`\sum_{1\le m\lt N}M(m)\log(1+1/m)`$. Each summand costs at most one up to $\sqrt N$, then at most $H$. Consequently
 
 <p align="center"><img src="equations/138.svg" alt="\ell |M(x)|\le 2HN\log y+2FN(1+\ell)+\sqrt N+HN."></p>
 

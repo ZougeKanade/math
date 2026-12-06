@@ -12,7 +12,7 @@ Use (D1) through (D11) and the Poisson completion in the last section of the dis
 
 <p align="center"><img src="equations/086.svg" alt="D_0=x^\delta C/B,\qquad T_0^2=\frac{aD_0Y}{C^2 Z} =x^{2\delta+o(1)}."></p>
 
-Here $xY=x^{\delta+o(1)}CBZ$. The case $`H<1`$ is empty. Otherwise $Z=S^2$ tends to infinity, and $D_0,Y\ll Z$. We keep $D,E$ for the scales of $|m|,y$ after completion, so $D\le D_0$ and $E\le Y$ up to fixed factors.
+Here $xY=x^{\delta+o(1)}CBZ$. The case $`H\lt 1`$ is empty. Otherwise $Z=S^2$ tends to infinity, and $D_0,Y\ll Z$. We keep $D,E$ for the scales of $|m|,y$ after completion, so $D\le D_0$ and $E\le Y$ up to fixed factors.
 
 On every such $y$ block we have
 
@@ -26,19 +26,19 @@ We use the Kuznetsov formula and the ordinary spectral large sieves of [Deshouil
 
 <p align="center"><img src="equations/088.svg" alt="w_z=\begin{pmatrix}0&amp;-1/\sqrt z\\ \sqrt z&amp;0\end{pmatrix}."></p>
 
-Both cusps have large sieve parameter $1/z$. At zero this follows also by isometry under the Fricke involution. The cusps are inequivalent since $`z>1`$.
+Both cusps have large sieve parameter $1/z$. At zero this follows also by isometry under the Fricke involution. The cusps are inequivalent since $`z\gt 1`$.
 
 Write $\rho_j(n)=\sqrt{|n|}\rho^{\rm Dr}_j(n)$ at either cusp, with the coefficient on the right as in Drappeau. The positive measures $d\omega(j)$ in the three quadratic forms (4.23)–(4.25) have weights $\Gamma(k)$ for holomorphic forms, $1/\cosh(\pi t_j)$ for Maass forms and $dt/(4\pi\cosh(\pi t))$ for each Eisenstein series. Fixed overall constants do not affect any estimate. Use the sesquilinear pairing at indices $m,\pm ay$ in (4.13)–(4.19). The minus sign uses the $K$-Bessel transform and has no holomorphic contribution. For sequences $u$ on a dyadic scale $L\ge1/2$ of polynomial size the input is
 
 <p align="center"><img src="equations/089.svg" alt="\int_{|j|\le K}\Big|\sum_{n\sim L}u_n\rho_j(n)\Big|^2d\omega(j) \ll_\eta x^\eta (K^2+L/z)\|u\|_2^2,\qquad K\ge1. \tag{C2}"></p>
 
-The parameter in the cutoff is the weight or the absolute spectral parameter as appropriate. A singleton index $1$ can equally be taken at scale $3/4$. A height cutoff of one can be enlarged to two. The Maass sum includes exceptional forms. Any fixed $`\eta>0`$ is allowed. The negative indices needed for the opposite sign have the same bound, by reflection. One may take a parity basis in weight zero.
+The parameter in the cutoff is the weight or the absolute spectral parameter as appropriate. A singleton index $1$ can equally be taken at scale $3/4$. A height cutoff of one can be enlarged to two. The Maass sum includes exceptional forms. Any fixed $`\eta\gt 0`$ is allowed. The negative indices needed for the opposite sign have the same bound, by reflection. One may take a parity basis in weight zero.
 
 We specify the Hecke input. Work in orthonormal bases of eigenvectors of the good Hecke operators, fiberwise for the continuous spectrum. In using the trace formula we first separate the two coefficient sums, take absolute values term by term in the spectrum, and apply Cauchy's inequality on each height range. Change basis only in the resulting positive sums of squares, where unitary invariance holds fiberwise. Complex conjugation, when present, may be absorbed by conjugating the corresponding sequence for the norm estimate. For $l$ coprime to the level we use
 
 <p align="center"><img src="equations/090.svg" alt="\lambda_j(l)\rho_j(n)=\sum_{d\mid(l,n)}\rho_j(ln/d^2), \qquad |\lambda_j(l)|\le\tau(l)l^{\vartheta/2},\qquad \vartheta=7/32."></p>
 
-The relation follows by taking the $n$th Fourier coefficient of the normalized good Hecke operator. It holds at zero since the Fricke operator commutes with these operators for trivial character. It works on oldspaces as well and requires no division by the first coefficient. For holomorphic forms use Deligne, and for Maass cusp forms use the finite-place Kim–Sarnak bound in the normalization discussed in [Lichtman §9](https://arxiv.org/html/2309.08522v1#S9). For the continuous spectrum the good eigenvalues are divisor sums of unitary factors. For almost every real $t$, the continuous fiber decomposes orthogonally by inducing character pairs. All oldvectors for one pair have the same good Hecke eigenvalues, so orthonormalization within that space preserves them. See [Young, §§4 and 6–8, especially Theorem 8.1 and (8.3)](https://arxiv.org/pdf/1710.03624v2#page=19). The value at $t=0$ is immaterial to this integral. Reflection $w\mapsto-\overline w$ commutes with $w_z$ and with the good operators. It exchanges the signed indices at both cusps in weight zero, so the same coefficient identities and norm estimates apply at negative indices.
+The relation follows by taking the Fourier coefficient of index $n$ of the normalized good Hecke operator. It holds at zero since the Fricke operator commutes with these operators for trivial character. It works on oldspaces as well and requires no division by the first coefficient. For holomorphic forms use Deligne, and for Maass cusp forms use the finite-place Kim–Sarnak bound in the normalization discussed in [Lichtman §9](https://arxiv.org/html/2309.08522v1#S9). For the continuous spectrum the good eigenvalues are divisor sums of unitary factors. For almost every real $t$, the continuous fiber decomposes orthogonally by inducing character pairs. All oldvectors for one pair have the same good Hecke eigenvalues, so orthonormalization within that space preserves them. See [Young, §§4 and 6–8, especially Theorem 8.1 and (8.3)](https://arxiv.org/pdf/1710.03624v2#page=19). The value at $t=0$ is immaterial to this integral. Reflection $w\mapsto-\overline w$ commutes with $w_z$ and with the good operators. It exchanges the signed indices at both cusps in weight zero, so the same coefficient identities and norm estimates apply at negative indices.
 
 It follows for $u$ on $E\ll z$ that
 
@@ -68,7 +68,7 @@ Here $f$ is supported on a fixed multiple of the scale $T$ with bounded derivati
 
 More explicitly, let $u=m/D$, $v=y/E$ and $w=4\pi\sqrt{may}/(\gamma T)$. Then
 $c/C=4\pi\sqrt{uvZ/z}/w$.
-Absorb $c/C$ in the old smooth weight to compensate for the new factor $1/\gamma$. Substitute for $c/C$, insert fixed smooth cutoffs in $u,v$ equal to one on the blocks, and take the Fourier transform in these two variables only. The result and its first two $w$ derivatives decay faster than any power in the two transform variables, uniformly on a compact subinterval of $`w>0`$. Fourier inversion supplies the separate phases, and an integrable majorant pays for the derivatives. A fixed smooth partition of the $w$ interval fits the support convention in the transform estimates. This explains the reduction with constants uniform even when $T$ is very small.
+Absorb $c/C$ in the old smooth weight to compensate for the new factor $1/\gamma$. Substitute for $c/C$, insert fixed smooth cutoffs in $u,v$ equal to one on the blocks, and take the Fourier transform in these two variables only. The result and its first two $w$ derivatives decay faster than any power in the two transform variables, uniformly on a compact subinterval of $`w\gt 0`$. Fourier inversion supplies the separate phases, and an integrable majorant pays for the derivatives. A fixed smooth partition of the $w$ interval fits the support convention in the transform estimates. This explains the reduction with constants uniform even when $T$ is very small.
 
 ## Summing the spectra
 
@@ -106,7 +106,7 @@ Since $Y\asymp FHS$ and $B^2 D_0=x^\delta BC$, (C4) is
 
 <p align="center"><img src="equations/100.svg" alt="\ll_\eta x^{\eta+3\delta+o(1)} a^\vartheta BC Z^2(HS)^2 F ."></p>
 
-Take $`\eta<\delta`$. After division by $`D_*^2`$, (D1) and the last identity before the end of the first spectral proof in the dispersion appendix bound this by
+Take $`\eta\lt \delta`$. After division by $`D_*^2`$, (D1) and the last identity before the end of the first spectral proof in the dispersion appendix bound this by
 
 <p align="center"><img src="equations/101.svg" alt="\ll x^{-15\epsilon+6\delta+o(1)}."></p>
 
@@ -163,8 +163,8 @@ To apply (C5) to the exact signed-box notation take $X=\lceil 4Kx\rceil$ when $U
 
 ## Removing divisors of the shift uniformly
 
-One can delete $n\mid a$ before using the first coefficient in the dispersion argument. We spell out the order of the uniform bounds. Take $x\le X\le x^2$ enclosing the shift and the rectangle, for instance as in (C5). For each fixed $`\delta>0`$ the full moments above give
-$\max_{1\le t\le X}\tau(t)\le x^\delta$ eventually. Take a moment of order $`m>3/\delta`$, sum over $[1,X]$ and absorb the fixed logarithmic power by $x$.
+One can delete $n\mid a$ before using the first coefficient in the dispersion argument. We spell out the order of the uniform bounds. Take $x\le X\le x^2$ enclosing the shift and the rectangle, for instance as in (C5). For each fixed $`\delta\gt 0`$ the full moments above give
+$\max_{1\le t\le X}\tau(t)\le x^\delta$ eventually. Take a moment of order $`m\gt 3/\delta`$, sum over $[1,X]$ and absorb the fixed logarithmic power by $x$.
 
 For every $q$-class test of the first coefficient, including the auxiliary coprimality condition, the change costs at most $2\tau(a)$. In the box $2U\ge x^\epsilon$ and $2\le U\le X$. For each integer $j\ge2$ choose $B_j$ so
 

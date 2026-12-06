@@ -6,7 +6,7 @@ This appendix derives the convolution estimate used in the manuscript from [Lich
 
 ## Statement
 
-Write $UV\asymp x$, $z_0=x^{1/(\log\log x)^3}$, $\vartheta=7/32$, $`0<\epsilon<1/100`$ and $`0<a<x^{1+\epsilon}`$ integral. A dyadic variable at scale $W$ runs over $(W,2W]$, possibly the singleton at $W=1/2$. Put $Q=Q_1$ and assume
+Write $UV\asymp x$, $z_0=x^{1/(\log\log x)^3}$, $\vartheta=7/32$, $`0\lt \epsilon\lt 1/100`$ and $`0\lt a\lt x^{1+\epsilon}`$ integral. A dyadic variable at scale $W$ runs over $(W,2W]$, possibly the singleton at $W=1/2$. Put $Q=Q_1$ and assume
 
 <p align="center"><img src="equations/050.svg" alt="Q&lt;Ux^{-\epsilon},\qquad U^2Q_2Q_3^2&lt;x^{1-8\epsilon},\qquad \max\{a^\vartheta,(UQ_3/Q_2)^{2\vartheta}\} UQQ_2^5Q_3^2&lt;x^{2-15\epsilon}. \tag{D1}"></p>
 
@@ -14,7 +14,7 @@ Let $`\alpha_n,\beta_m`$ be 1-bounded complex coefficients at $U,V$ respectively
 
 <p align="center"><img src="equations/051.svg" alt="\left|\sum_{\substack{n\sim U\\(n,d)=1}}\alpha_n \left({\bf1}_{n\equiv b\bmod t} -\frac{{\bf1}_{(n,t)=1}}{\varphi(t)}\right)\right| \ll_A U\tau(d)^{O(1)}(\log U)^{-A}"></p>
 
-for every fixed $`A>0`$, with uniform constants and a fixed divisor exponent. Let
+for every fixed $`A\gt 0`$, with uniform constants and a fixed divisor exponent. Let
 
 <p align="center"><img src="equations/052.svg" alt="\Delta(v)=\sum_{n\sim U,m\sim V}\alpha_n\beta_m \left({\bf1}_{nm\equiv a\bmod v} -\frac{{\bf1}_{(nm,v)=1}}{\varphi(v)}\right)."></p>
 
@@ -30,7 +30,7 @@ The reciprocity phase in Lichtman’s Lemma 4.6 has size parameter $`ah/(qr_1r_2
 
 Write $Q=Q_1$. In the second and third modulus separate the parts composed of primes at most $z_0=x^{1/(\log\log x)^3}$. We can discard terms where either smooth part exceeds $y_0=x^{1/\log\log x}$, with an arbitrary logarithmic saving.
 
-Here are details for this standard removal. The whole modulus $v$ is at most $x^{1-\kappa}$ for some fixed $`\kappa>0`$, by $`Q<Ux^{-\epsilon}`$ and $`U^2Q_2Q_3^2<x^{1-8\epsilon}`$ (scales are at least $1/2$). Its multiplicity and the absolute convolution coefficient at an integer $t\ll x$ are bounded by fixed divisor powers. For each reduced class, the mass of $\tau(t)^B$ in that class is
+Here are details for this standard removal. The whole modulus $v$ is at most $x^{1-\kappa}$ for some fixed $`\kappa\gt 0`$, by $`Q\lt Ux^{-\epsilon}`$ and $`U^2Q_2Q_3^2\lt x^{1-8\epsilon}`$ (scales are at least $1/2$). Its multiplicity and the absolute convolution coefficient at an integer $t\ll x$ are bounded by fixed divisor powers. For each reduced class, the mass of $\tau(t)^B$ in that class is
 
 <p align="center"><img src="equations/054.svg" alt="\ll_B (x/v)(\log x)^{O_{B,\kappa}(1)}"></p>
 
@@ -75,7 +75,7 @@ For any fixed $B,J$,
 
 <p align="center"><img src="equations/060.svg" alt="\sum_{\ell\asymp L}\tau(\ell)^B V_\ell \ll_{B,J} U^2(\log x)^{-J}. \tag{D5}"></p>
 
-To see this, use $V_\ell\ll U^2/\ell$ and the fixed divisor moments to discard $`\tau(\ell)>(\log x)^C`$, choosing $C$ sufficiently large. On the rest apply character orthogonality. The variance is $1/\varphi(\ell)$ times the sum of squares over nonprincipal characters. A conductor $f\le(\log x)^P$ costs arbitrarily little for fixed $P$. Indeed the sum twisted by one such character is a sum over the reduced classes modulo $f$ with the additional condition $(n,\ell)=1$. The main term cancels by nonprincipality and the assumed progression bound applies with $d=\ell$. There are at most $(\log x)^{2P}$ such characters per modulus.
+To see this, use $V_\ell\ll U^2/\ell$ and the fixed divisor moments to discard $`\tau(\ell)\gt (\log x)^C`$, choosing $C$ sufficiently large. On the rest apply character orthogonality. The variance is $1/\varphi(\ell)$ times the sum of squares over nonprincipal characters. A conductor $f\le(\log x)^P$ costs arbitrarily little for fixed $P$. Indeed the sum twisted by one such character is a sum over the reduced classes modulo $f$ with the additional condition $(n,\ell)=1$. The main term cancels by nonprincipality and the assumed progression bound applies with $d=\ell$. There are at most $(\log x)^{2P}$ such characters per modulus.
 
 For the remaining conductors induce from a primitive character $\chi$. Remove $(n,\ell)=1$ by inclusion-exclusion over $k\mid\ell$ and use Cauchy with cost $\tau(\ell)$. Only $(k,f)=1$ survives, so $\ell$ has at most $O(L/(kf))$ choices. Replace $1/\varphi(\ell)$ by $O((\log x)^{O(C)}/L)$. In a dyadic range $f\asymp F$ the primitive multiplicative large sieve bounds
 
@@ -122,12 +122,12 @@ In $|P|^2$ use subscripts 1 and 2 for the two copies. Retain only
 with $E$ large in terms of $J$. The initial congruences already force
 $n_1\equiv n_2\bmod\ell$ and $(n_i,\ell t_i)=1$.
 
-Here is a counting justification before applying Poisson. Put $`D_i=|mn_i-a|>0`$. In the unweighted space $`(m,n_1,\ell,n_2)`$ keep $n_i$ in the rough support with $n_i\nmid a$, $m/V\in\operatorname{supp}w$ and $(\ell,a)=1$. Require $\ell\asymp L$, $\ell\mid D_1$ and $n_2\equiv n_1\bmod\ell$. There are
+Here is a counting justification before applying Poisson. Put $`D_i=|mn_i-a|\gt 0`$. In the unweighted space $`(m,n_1,\ell,n_2)`$ keep $n_i$ in the rough support with $n_i\nmid a$, $m/V\in\mathrm{supp}\,w$ and $(\ell,a)=1$. Require $\ell\asymp L$, $\ell\mid D_1$ and $n_2\equiv n_1\bmod\ell$. There are
 $\ll x(U/L)(\log x)^{O(1)}$ points by (D3). Reinserting $`q,d,t_1,t_2`$ with absolute weights costs at most $`(\tau(D_1)\tau(D_2))^{O(1)}`$ per point. Every fixed moment of this bound has the same estimate for its sum, with a changed logarithmic power. Indeed the space is symmetric in the two $n_i$, and (D3) applies after the other variable is counted. It therefore suffices by Cauchy to exhibit an arbitrarily large logarithmic saving in the unweighted exceptional count.
 
 For fixed $m,n_1,\ell$, near equality leaves $O(U/(L(\log x)^E)+1)$ choices for $n_2$. A common prime of $`n_1,n_2`$ exceeds $z_0$ and is coprime to $\ell$. A common prime $p$ of $`t_1,t_2`$ exceeds $z_0$, divides $D_1$, and forces $\ell p\mid D_2$. A common prime of $t_2,\ell$ also forces $\ell p\mid D_2$. Each case requires checking only $O(\log x)$ primes. Each possible prime gives at most one class modulo $\ell p$, since $a$ is coprime to this modulus in the congruence cases. This gives the required saving by (D4).
 
-On (D7) the two congruences specify one reduced class modulo $`\ell t_1t_2`$. Poisson summation contributes the zero frequency $`VW_0/(\ell t_1t_2)`$. In this term restore all tuples with $n_1\equiv n_2\bmod\ell$ and $`(n_1n_2,\ell)=1`$, still retaining the original individual block and coefficient supports. The same precision holds. For clarity, use uniform counting over $`q,d,t_1,t_2,n_1,n_2`$ with that congruence and charge the weights by Cauchy. Before weighting there are $O(U^2 T^2)$ tuples, also a bound up to logarithms for any fixed divisor moment of the modulus weights. The near diagonal and common factors of the $n_i$ cost the proportions above since $n_i$ remain rough. For any forbidden common factor involving $t_i$, fix the other integer first. Each of its $O(\log x)$ prime factors above $z_0$ divides at most $2T/z_0$ choices of $t_i$. This includes the restoration of $`(n_i,t_i)>1`$. Multiplication by $O(V/(LT^2))$ gives the error allowed in (D6).
+On (D7) the two congruences specify one reduced class modulo $`\ell t_1t_2`$. Poisson summation contributes the zero frequency $`VW_0/(\ell t_1t_2)`$. In this term restore all tuples with $n_1\equiv n_2\bmod\ell$ and $`(n_1n_2,\ell)=1`$, still retaining the original individual block and coefficient supports. The same precision holds. For clarity, use uniform counting over $`q,d,t_1,t_2,n_1,n_2`$ with that congruence and charge the weights by Cauchy. Before weighting there are $O(U^2 T^2)$ tuples, also a bound up to logarithms for any fixed divisor moment of the modulus weights. The near diagonal and common factors of the $n_i$ cost the proportions above since $n_i$ remain rough. For any forbidden common factor involving $t_i$, fix the other integer first. Each of its $O(\log x)$ prime factors above $z_0$ divides at most $2T/z_0$ choices of $t_i$. This includes the restoration of $`(n_i,t_i)\gt 1`$. Multiplication by $O(V/(LT^2))$ gives the error allowed in (D6).
 
 The resulting contribution, after combining with the center terms, is
 
@@ -141,13 +141,13 @@ Take $\delta=\epsilon/100$. Set
 
 <p align="center"><img src="equations/069.svg" alt="H=x^\delta LT^2/V,\qquad F=U/Q,\qquad B=UR,\qquad C=URS ."></p>
 
-By smooth decay, frequencies $`|h|>H`$ cost $O(x^{-100})$ in total, taking sufficiently many derivatives depending on $\epsilon$. If $`H<1`$ we are done. Otherwise
+By smooth decay, frequencies $`|h|\gt H`$ cost $O(x^{-100})$ in total, taking sufficiently many derivatives depending on $\epsilon$. If $`H\lt 1`$ we are done. Otherwise
 
 <p align="center"><img src="equations/070.svg" alt="H=x^{\delta+o(1)}QR^2S^2/V,\qquad H/S\ll x^{-9\epsilon+\delta+o(1)} \tag{D8}"></p>
 
 by (D1). In particular $S$ grows by a fixed power.
 
-Fix $d$ and expand the two $\lambda$ factors. Their smooth decompositions have at most $\tau(d)^2=x^{o(1)}$ choices, which may differ in the two copies. Put $`t_i=r_i s_i`$ with scales $R,S$. Write $`n_1-n_2=fqd`$, where $`0<|f|\ll F`$. Given $`n_1,n_2,f,d`$, the variable $q$ is determined. Put
+Fix $d$ and expand the two $\lambda$ factors. Their smooth decompositions have at most $\tau(d)^2=x^{o(1)}$ choices, which may differ in the two copies. Put $`t_i=r_i s_i`$ with scales $R,S$. Write $`n_1-n_2=fqd`$, where $`0\lt |f|\ll F`$. Given $`n_1,n_2,f,d`$, the variable $q$ is determined. Put
 
 <p align="center"><img src="equations/071.svg" alt="b=n_2r_1,\qquad c=n_1t_2 ."></p>
 
@@ -160,7 +160,7 @@ $`-\overline{\ell t_1}+n_1\overline{n_2\ell t_1}`$ and use $`n_1-n_2=f\ell`$. Al
 
 Keep $s_1,h$ as the inner variables. Apart from $(s_1,ac)=1$, the weights in $s_1$ alone, and the interval constraint on $`r_1s_1`$, all support conditions are now external to this pair. The constraints on $q$ and the sign of $f$ can stay outside. The factor $`V/(\ell t_1t_2)`$ is $O(V/(LT^2))$ and separates multiplicatively.
 
-First separate the interval on $s_1$ depending on $r_1$. Embed $1\le s_1\le2S$ in a cyclic group of order $`P>2S`$, $P\asymp S$. The Fourier coefficient of any interval at $j$ is bounded by $O(1/(1+\min(j,P-j)))$ for $`0\le j<P`$. The sum of these majorants costs $O(\log x)$. For each common frequency its character is now part of the inner weight and the normalized coefficient can go outside.
+First separate the interval on $s_1$ depending on $r_1$. Embed $1\le s_1\le2S$ in a cyclic group of order $`P\gt 2S`$, $P\asymp S$. The Fourier coefficient of any interval at $j$ is bounded by $O(1/(1+\min(j,P-j)))$ for $`0\le j\lt P`$. The sum of these majorants costs $O(\log x)$. For each common frequency its character is now part of the inner weight and the normalized coefficient can go outside.
 
 On $[1,2]\times[-1,1]$ scale the two inner variables by $S,H$. The argument of the Fourier transform is $O(x^\delta)$, the remaining phase argument is $O(x^{\varepsilon+\delta})$, and the bounds persist for one derivative in either or both coordinates. The product therefore has mixed derivative and lower face norms $O(x^{2\varepsilon+2\delta})$. The two applications of the fundamental theorem of calculus represent it by common rectangular cutoffs with outer coefficients bounded by this same integrable majorant. Take the triangle inequality outside the whole sum after integration. This retains the reciprocal error as a weight.
 

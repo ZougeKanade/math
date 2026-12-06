@@ -23,7 +23,7 @@ Write $e_q(t)=\exp(2\pi it/q)$ and $`F_I(h)=\sum_{i\in I}e_q(-hi)`$. Let $R(a)$ 
 Averaging $R$ over reduced $a$ gives the coprime term of (A1). If either frequency is zero the inner sum is independent of $a$. For the other frequencies the [complete Weil bound](https://people.math.ethz.ch/~kowalski/ik-ant-exp-sums.pdf#page=14) (Iwaniec and Kowalski, Corollary 11.12) is
 $`\tau(q)\sqrt{q\,(h,ka,q)}\le \tau(q)\sqrt q\,\sqrt{(h,q)}`$.
 Centering costs at most a factor two. The geometric sum gives
-$|F_I(h)|\ll q/\min(h,q-h)$ for $`0<h<q`$. Moreover
+$|F_I(h)|\ll q/\min(h,q-h)$ for $`0\lt h\lt q`$. Moreover
 
 <p align="center"><img src="equations/115.svg" alt="\sum_{1\le h\le q/2}\frac{\sqrt{(h,q)}}h \le \sum_{d\mid q}d^{-1/2}\sum_{1\le j\le q/(2d)}j^{-1} \le \tau(q)(1+\log q)."></p>
 
@@ -33,18 +33,18 @@ For a convenient explicit variant, let $`H_q=\sum_{j=1}^q 1/j`$. Keep the origin
 
 <p align="center"><img src="equations/116.svg" alt="|F_I(h)|\le q\left(\frac1h+\frac1{q-h}\right)."></p>
 
-It follows from the geometric series independently of the length. Replace the square-root gcd by $(h,q)$ and overestimate the second sum with the same weight. Each weighted Fourier sum is at most $2q\tau(q)H_q$, using reflection and $`\sum_{d\mid q}\sum_{d\mid h,\ 1\le h<q}d/h\le\tau(q)H_q`$. Consequently an explicit upper bound in (A1) is $`8\sqrt q\,\tau(q)^3 H_q^2`$. A fixed multiplier coprime to $q$ changes the unit class, and a nonunit multiplier makes every summand zero.
+It follows from the geometric series independently of the length. Replace the square-root gcd by $(h,q)$ and overestimate the second sum with the same weight. Each weighted Fourier sum is at most $2q\tau(q)H_q$, using reflection and $`\sum_{d\mid q}\sum_{d\mid h,\ 1\le h\lt q}d/h\le\tau(q)H_q`$. Consequently an explicit upper bound in (A1) is $`8\sqrt q\,\tau(q)^3 H_q^2`$. A fixed multiplier coprime to $q$ changes the unit class, and a nonunit multiplier makes every summand zero.
 
 ## Roughness on both coordinates
 
 Let $z_0=X^{1/(\log\log X)^3}$. Take integer subintervals
-$I\subset(U,2U]$, $J\subset(V,2V]$ and the weight $E_q(mij;a)$ for a fixed positive integer $m$. If $`(m,q)>1`$ the weight vanishes.
+$I\subset(U,2U]$, $J\subset(V,2V]$ and the weight $E_q(mij;a)$ for a fixed positive integer $m$. If $`(m,q)\gt 1`$ the weight vanishes.
 
-Label the events $p\mid i$ and $p\mid j$ separately for each prime $p\le z_0$. Let $r$ count the events holding. For a prescribed $`D>0`$ take $K=\lceil C_D\log\log X\rceil$. By the alternating binomial identity,
+Label the events $p\mid i$ and $p\mid j$ separately for each prime $p\le z_0$. Let $r$ count the events holding. For a prescribed $`D\gt 0`$ take $K=\lceil C_D\log\log X\rceil$. By the alternating binomial identity,
 
 <p align="center"><img src="equations/117.svg" alt="\left|{\bf1}_{r=0}-\sum_{k&lt;K}(-1)^k{r\choose k}\right|\le {r\choose K}."></p>
 
-Each selected subset of events gives products $d,e$ on the two sides. The same prime may appear on both sides. There are at most $(2+2z_0)^{K+1}=X^{o(1)}$ subsets of size at most $K$. If $`(de,q)>1`$ both terms vanish. Otherwise write $i=di',j=ej'$. The new variables lie in intervals and the residue becomes $a(mde)^{-1}$. Thus the truncated polynomial costs at most $X^{o(1)}q^{1/2+\delta}$ by (A1).
+Each selected subset of events gives products $d,e$ on the two sides. The same prime may appear on both sides. There are at most $(2+2z_0)^{K+1}=X^{o(1)}$ subsets of size at most $K$. If $`(de,q)\gt 1`$ both terms vanish. Otherwise write $i=di',j=ej'$. The new variables lie in intervals and the residue becomes $a(mde)^{-1}$. Thus the truncated polynomial costs at most $X^{o(1)}q^{1/2+\delta}$ by (A1).
 
 For the absolute approximation error use the sum of the two nonnegative terms defining $E_q$. Apply (A1) to each subset of size $K$ to replace the progression by the coprime term at the same total error. The count before imposing coprimality is at most $4UV/(de)$ since the variables are positive. Thus the additional cost is at most
 
@@ -56,7 +56,7 @@ The first bound follows by expanding a power of a positive sum and keeping the d
 
 ## A product interval
 
-Assume $`U,V>X^{3\epsilon}`$, $UVM\asymp X$, and $m\in(M,2M]$.
+Assume $`U,V\gt X^{3\epsilon}`$, $UVM\asymp X$, and $m\in(M,2M]$.
 A nonempty block forces $M\ge1/2$. Restrict $mij$ to an interval in $[X,2X]$. Partition $(U,2U]$ into $H=\lceil(\log X)^B\rceil$ equal real strips and intersect with the integers. On each strip the admissible $j$ form an interval depending on $i$. Inner and outer rectangular approximations leave at most two boundary rectangles of height $O(V/H+1)$, even if the inner interval is empty. Indeed each endpoint $w/(mi)$ varies by $O(X/(mUH))=O(V/H)$, and clipping is nonexpanding. The total cardinality of the boundary rectangles is $O(U(V/H+1))$.
 
 Use (A2) on each inner rectangle. On the boundary bound the absolute contribution by the sum of the nonnegative terms, replace the progression by the coprime term using (A2), and use the cardinality bound. This gives
@@ -70,7 +70,7 @@ All arguments allow a further prefix restriction on $i$. Thus partial summation 
 Let $`|\alpha_m|\le\tau(m)^{B_0}`$ for fixed nonnegative integer $B_0$.
 Then $\sum_{m\sim M}|\alpha_m|\ll M(1+\log X)^c$ for fixed $c$. Indeed an ordered choice of $B_0$ divisors of a prime power with exponent $e$ is described by $B_0$ exponents. Record at each of the $e$ levels the subset reaching it. The subsets form a decreasing chain so their multiplicities recover the exponents. This gives the pointwise majorant by the $2^{B_0}$-fold divisor function. Summing it uses harmonic sums.
 
-Sum the absolute values over $q\sim Q$ coprime to $a$, with $Q\le(X/M)^{2/3-3\epsilon}$. Reciprocal totients cost $O(1+\log X)$ by expanding $q/\varphi(q)=\sum_{d\mid q}\mu^2(d)/\varphi(d)$ and using the convergent Euler product with local increments $1/(p(p-1))$. For target saving $(\log X)^{-A}$ choose $`B>A+c+5`$, then $`D>A+B+c+5`$. The second term of (A3) suffices. For the first term set $Y=X/M\gg X^{6\epsilon}$. With $\delta=\epsilon$,
+Sum the absolute values over $q\sim Q$ coprime to $a$, with $Q\le(X/M)^{2/3-3\epsilon}$. Reciprocal totients cost $O(1+\log X)$ by expanding $q/\varphi(q)=\sum_{d\mid q}\mu^2(d)/\varphi(d)$ and using the convergent Euler product with local increments $1/(p(p-1))$. For target saving $(\log X)^{-A}$ choose $`B\gt A+c+5`$, then $`D\gt A+B+c+5`$. The second term of (A3) suffices. For the first term set $Y=X/M\gg X^{6\epsilon}$. With $\delta=\epsilon$,
 
 <p align="center"><img src="equations/121.svg" alt="M Q^{3/2+\delta} \le X Y^{(2/3-3\epsilon)(3/2+\epsilon)-1} \le X Y^{-3\epsilon}."></p>
 
@@ -104,16 +104,16 @@ The same Euler product gives a finite version with a product cutoff. Write $\mat
 
 <p align="center"><img src="equations/125.svg" alt="h\mathcal R+rD/\varphi(q)."></p>
 
-Indeed for $`m>0`$ and product at most $T\ge0$, use the nonincreasing height
+Indeed for $`m\gt 0`$ and product at most $T\ge0$, use the nonincreasing height
 $f(i)=\min(D,\lfloor T\rfloor\mathbin{\rm div}(m\max(1,i)))$.
-Keep the condition $`j>C`$ and roughness in the two nonnegative measures. Split the first interval into at most $h$ strips of width at most $r$. For a strip $(l,u]$, compare the progression count at the variable height to the rectangular counts at $f(u)$ and $f(l)$. Compare the model count at these two heights as well. The rectangle discrepancy costs at most $\mathcal R$ and the model count changes by at most
+Keep the condition $`j\gt C`$ and roughness in the two nonnegative measures. Split the first interval into at most $h$ strips of width at most $r$. For a strip $(l,u]$, compare the progression count at the variable height to the rectangular counts at $f(u)$ and $f(l)$. Compare the model count at these two heights as well. The rectangle discrepancy costs at most $\mathcal R$ and the model count changes by at most
 $r(f(l)-f(u))/\varphi(q)$. The height losses telescope. This argument also handles an empty vertical interval.
 
 Subtracting two prefix sums costs twice the bound, uniformly under any further prefix restriction on the first coordinate. Partial summation inserts the logarithm at most at cost $2\log B$ for $B\ge2$. Taking $h=\lceil(\log X)^b\rceil$ and $r=\lceil(B-A)/h\rceil$ gives a boundary term of relative size $O(1/h+1/U)$. Here $b$ denotes the logarithmic mesh exponent. With the previous choices of $Y,\eta$ the same summation over $m,q$ applies.
 
 ## Explicit parameter choices
 
-Here we quantify the estimate in the summation paragraph above. Take $`0<\epsilon<1/100`$. Use upper endpoints $u=2U,v=2V,w=2M,d=2Q$, with $UVM$ between $X/K$ and $KX$. The input block with parameter $u$ is $(u/2,u]$. Use $v,w,d$ for the other free variable, the coefficient variable and the modulus. Let $b$ bound the divisor exponent of the coefficients, $A$ be the requested saving and $K\ge1$ the fixed scale-comparison constant. Take
+Here we quantify the estimate in the summation paragraph above. Take $`0\lt \epsilon\lt 1/100`$. Use upper endpoints $u=2U,v=2V,w=2M,d=2Q$, with $UVM$ between $X/K$ and $KX$. The input block with parameter $u$ is $(u/2,u]$. Use $v,w,d$ for the other free variable, the coefficient variable and the modulus. Let $b$ bound the divisor exponent of the coefficients, $A$ be the requested saving and $K\ge1$ the fixed scale-comparison constant. Take
 
 <p align="center"><img src="equations/126.svg" alt="\delta=\epsilon^2,\qquad D=A+20+2^{b+1},\qquad T=(\log X)^D,\qquad Y=\lceil X^{\delta/2}\rceil,\qquad \eta=(\log\log X)^2/\log X,\qquad z=\lfloor z_0\rfloor."></p>
 

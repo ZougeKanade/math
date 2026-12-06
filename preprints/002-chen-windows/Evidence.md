@@ -4,7 +4,7 @@
 
 ## Quantifiers and normalization
 
-Fix $`0<A<B<1`$ before taking $N$ to infinity through even integers. Count a source prime $p$ once when $`AN<N-p\le BN`$ and its complement is prime or a product of two distinct primes. Every prime factor must strictly exceed $N^\beta$. The lower bound is $cW$, where $W=(B-A)\mathfrak S(N)N/\log^2 N$ uses the full binary singular series. The threshold for sufficiently large $N$ can depend on the window. Even the entire lower bound could come from semiprime complements.
+Fix $`0\lt A\lt B\lt 1`$ before taking $N$ to infinity through even integers. Count a source prime $p$ once when $`AN\lt N-p\le BN`$ and its complement is prime or a product of two distinct primes. Every prime factor must strictly exceed $N^\beta$. The lower bound is $cW$, where $W=(B-A)\mathfrak S(N)N/\log^2 N$ uses the full binary singular series. The threshold for sufficiently large $N$ can depend on the window. Even the entire lower bound could come from semiprime complements.
 
 For the central window $(N/4,N/2]$, compare [Daniel, Theorem 1.1](https://zenodo.org/records/24457310). His scale $M$ satisfies $M/W=(\log N/\log(N/2))^2\to1$. The strict margin below permits $0.052M$ for sufficiently large $N$, with cutoff $N^{0.267}$ in place of $(N/2)^{0.267}$. The ratio $0.052/0.008=6.5$ compares stated guarantees. It says nothing about a ratio of observed counts. The $0.270$ row trades a smaller guarantee for a stronger cutoff.
 

@@ -16,7 +16,7 @@ Codex assisted with the mathematics, writing, computation and partial formalizat
 
 ## Abstract
 
-Let $`0<A<B<1`$ be fixed. For every sufficiently large even $N$ we count primes $`p<N`$ for which $`AN<N-p\le BN`$ and the complement is a prime or a product of two distinct primes, with every prime factor larger than $N^{0.27}$. We obtain a lower bound of $0.00064(B-A)\mathfrak S(N)N/\log^2 N$, with the full Goldbach singular series. At exponents $0.2695$ and $0.267$ the respective coefficients are $0.0092$ and $0.052$. The argument combines a three-step lower estimate at the fourth root with an upper estimate on product boxes obtained by switching the sieve and marking up to two primes. The distribution estimates correspond to Propositions 3.2 and 5.2 of Lichtman [L]. The appendices also derive the instances used here from classical and spectral estimates. The numerical comparisons use rational enclosures.
+Let $`0\lt A\lt B\lt 1`$ be fixed. For every sufficiently large even $N$ we count primes $`p\lt N`$ for which $`AN\lt N-p\le BN`$ and the complement is a prime or a product of two distinct primes, with every prime factor larger than $N^{0.27}$. We obtain a lower bound of $0.00064(B-A)\mathfrak S(N)N/\log^2 N$, with the full Goldbach singular series. At exponents $0.2695$ and $0.267$ the respective coefficients are $0.0092$ and $0.052$. The argument combines a three-step lower estimate at the fourth root with an upper estimate on product boxes obtained by switching the sieve and marking up to two primes. The distribution estimates correspond to Propositions 3.2 and 5.2 of Lichtman [L]. The appendices also derive the instances used here from classical and spectral estimates. The numerical comparisons use rational enclosures.
 
 ## 1. Statement and reduction
 
@@ -26,7 +26,7 @@ Put $X=\log N$ and
 
 Products indexed by $r$ here run over primes. The Euler product converges to a positive number by comparison with the inverse squares. Write $\mathfrak S(N)=HX^2/N$.
 
-**Theorem 1.** Fix $`0<A<B<1`$. For each row of the table, every sufficiently large even integer $N$ admits at least $cW$ primes $`p<N`$ with $m=N-p\in(AN,BN]$, where $m$ is either prime or the product of two distinct primes and in both cases every prime divisor of $m$ exceeds $N^\beta$.
+**Theorem 1.** Fix $`0\lt A\lt B\lt 1`$. For each row of the table, every sufficiently large even integer $N$ admits at least $cW$ primes $`p\lt N`$ with $m=N-p\in(AN,BN]$, where $m$ is either prime or the product of two distinct primes and in both cases every prime divisor of $m$ exceeds $N^\beta$.
 
 | $\beta$ | $c$ |
 |---:|---:|
@@ -40,11 +40,11 @@ Chen's theorem [C] supplies the original prime plus almost-prime setting. Ratlif
 
 Our starting point is the variable distribution level in [L] and its use in [R]. Multiple marked primes in switching estimates also occur in Wang, Zhu and Song [W]. Here we stop the direct sieve at the fourth root. We arrange its moduli by a short initial segment of their ordered prime factors. On the switched side the product box determines the source variable, and the next one or two marked sieve primes can change the assignment of the modulus factors. We give the assignments explicitly. This avoids invoking [L, Proposition 6.1] or the numerical upper bound of [W, Proposition 4.1].
 
-Let $S$ count the source primes in the window for which $`P^-(m)>N^{1/4}`$, with $P^-(1)=\infty$. Let $T_3$ count those with three distinct prime factors and $T_2(\beta)$ those with two distinct factors and smaller factor at most $N^\beta$. In both definitions impose the fourth-root cutoff. Since four such factors would have product greater than $N$, the required count is at least
+Let $S$ count the source primes in the window for which $`P^-(m)\gt N^{1/4}`$, with $P^-(1)=\infty$. Let $T_3$ count those with three distinct prime factors and $T_2(\beta)$ those with two distinct factors and smaller factor at most $N^\beta$. In both definitions impose the fourth-root cutoff. Since four such factors would have product greater than $N$, the required count is at least
 
 <p align="center"><img src="equations/002.svg" alt="S-T_3-T_2(\beta)-O(1+N^{3/4}). \tag{1}"></p>
 
-Indeed, the number of possible complements divisible by a square $r^2$ with $`r>N^{1/4}`$ is bounded by $`N\sum_{n>N^{1/4}}n^{-2}`$. For large $N$, every prime complement in the window exceeds $N^\beta$.
+Indeed, the number of possible complements divisible by a square $r^2$ with $`r\gt N^{1/4}`$ is bounded by $`N\sum_{n\gt N^{1/4}}n^{-2}`$. For large $N$, every prime complement in the window exceeds $N^\beta$.
 
 We prove
 
@@ -62,15 +62,15 @@ Use $x\asymp N$, $n\sim U$ for a dyadic interval, $\tau=7/32$ for the spectral p
 
 All savings described as arbitrary logarithmic savings mean $O_J(x/(\log x)^J)$ for every fixed $J$, with constants allowed to depend on fixed parameters. We specify the two distribution estimates because both the shift and the placement of absolute values matter.
 
-**Convolutions.** The [dispersion appendix](MovingShift.md) derives the form of [L, Proposition 5.2] used here from [L, Theorem 1.8] and the classical large sieve. Here $N\asymp x$, so the [comparable-shift appendix](ComparableShift.md) also gives a route from the ordinary spectral large sieve and good Hecke operators. For the general distribution lemma we allow $`0<N<x^{1+\epsilon}`$. For $UV\asymp x$, write
+**Convolutions.** The [dispersion appendix](MovingShift.md) derives the form of [L, Proposition 5.2] used here from [L, Theorem 1.8] and the classical large sieve. Here $N\asymp x$, so the [comparable-shift appendix](ComparableShift.md) also gives a route from the ordinary spectral large sieve and good Hecke operators. For the general distribution lemma we allow $`0\lt N\lt x^{1+\epsilon}`$. For $UV\asymp x$, write
 
 <p align="center"><img src="equations/005.svg" alt="\Delta(q)=\sum_{n\sim U,\ m\sim V}\alpha_n\beta_m E_q(nm)."></p>
 
-The coefficients have modulus at most one. The first sequence is supported on $`P^-(n)>z_0`$ and satisfies the Siegel–Walfisz condition of [L, (2.2)], including the additional coprimality restriction. Explicitly, uniformly in positive $d,q$ and reduced residues $a\bmod q$, we require
+The coefficients have modulus at most one. The first sequence is supported on $`P^-(n)\gt z_0`$ and satisfies the Siegel–Walfisz condition of [L, (2.2)], including the additional coprimality restriction. Explicitly, uniformly in positive $d,q$ and reduced residues $a\bmod q$, we require
 
 <p align="center"><img src="equations/006.svg" alt="\left|\sum_{\substack{n\sim U\\(n,d)=1}}\alpha_n \left({\bf1}_{n\equiv a\bmod q} -\frac{{\bf1}_{(n,q)=1}}{\varphi(q)}\right)\right| \ll_J \frac{U\,\tau_0(d)^{C}}{(\log U)^J}"></p>
 
-for each $`J>1`$, with $\tau_0$ the divisor count and a fixed exponent $C$. We use uniform constants for the family of sequences at hand. If
+for each $`J\gt 1`$, with $\tau_0$ the divisor count and a fixed exponent $C$. We use uniform constants for the family of sequences at hand. If
 
 <p align="center"><img src="equations/007.svg" alt="Q_1&lt;Ux^{-\epsilon},\quad U^2Q_2Q_3^2&lt;x^{1-8\epsilon},"></p>
 
@@ -78,7 +78,7 @@ for each $`J>1`$, with $\tau_0$ the divisor count and a fixed exponent $C$. We u
 
 then $`\sum_{q_i\sim Q_i}\gamma_1(q_1)\gamma_2(q_2)\gamma_3(q_3)\Delta(q_1q_2q_3)`$ has arbitrary logarithmic savings for independent coefficients of modulus at most one supported on $(q_i,N)=1$.
 
-**Two long free variables.** We also use [L, Proposition 3.2]. The [two-variable appendix](FreeVariables.md) derives the required instance directly from the complete Weil bound. For $`U_1,U_2>x^{3\epsilon}`$, $`U_1U_2V\asymp x`$, take two unweighted dyadic variables $n_i\sim U_i$ with $`P^-(n_i)>z_0`$, and a third $m\sim V$ with a fixed divisor-power bound on its coefficient. Restrict $`mn_1n_2`$ to an interval in $[x,2x]$. Sum the weighted $`E_q(mn_1n_2)`$ over these variables. The sum of the **absolute values** over $q\sim Q$, $(q,N)=1$, has arbitrary logarithmic savings for $Q\le (x/V)^{2/3-3\epsilon}$. One may insert $\log n_1$.
+**Two long free variables.** We also use [L, Proposition 3.2]. The [two-variable appendix](FreeVariables.md) derives the required instance directly from the complete Weil bound. For $`U_1,U_2\gt x^{3\epsilon}`$, $`U_1U_2V\asymp x`$, take two unweighted dyadic variables $n_i\sim U_i$ with $`P^-(n_i)\gt z_0`$, and a third $m\sim V$ with a fixed divisor-power bound on its coefficient. Restrict $`mn_1n_2`$ to an interval in $[x,2x]$. Sum the weighted $`E_q(mn_1n_2)`$ over these variables. The sum of the **absolute values** over $q\sim Q$, $(q,N)=1$, has arbitrary logarithmic savings for $Q\le (x/V)^{2/3-3\epsilon}$. One may insert $\log n_1$.
 
 We take the exponent $7/32$ in the convention of [L]. If the admissible spectral parameter is smaller, this substitution is immediate for $`UQ_3/Q_2\ge1`$. Otherwise the constraint involving that ratio follows from the shift constraint, since $N\ge1$ and the spectral parameter is nonnegative. In (3) let $s,a,b,c$ be the exponents of $`U,Q_1,Q_2,Q_3`$, respectively. The limiting constraints are
 
@@ -88,7 +88,7 @@ We always leave a fixed margin before invoking (3), and then take $\epsilon$ suf
 
 ### 2.1. Reduction of prime discrepancy to (3)
 
-We detail the reduction needed for the direct sieve. Suppose the moduli are at most $x^{0.60}$, coprime to $N$, with bounded total coefficient at each modulus. For every $U\in[x^{2\delta},x^{1/3+\delta/4}]$, suppose the modulus coefficients admit the separation described in Section 3.3 into three columns satisfying (3), allowing a fixed power of $\log x$ in the sum of coefficient norms. Here and below $`\delta>0`$ is sufficiently small. Then the weighted sum over moduli of
+We detail the reduction needed for the direct sieve. Suppose the moduli are at most $x^{0.60}$, coprime to $N$, with bounded total coefficient at each modulus. For every $U\in[x^{2\delta},x^{1/3+\delta/4}]$, suppose the modulus coefficients admit the separation described in Section 3.3 into three columns satisfying (3), allowing a fixed power of $\log x$ in the sum of coefficient norms. Here and below $`\delta\gt 0`$ is sufficiently small. Then the weighted sum over moduli of
 
 <p align="center"><img src="equations/010.svg" alt="\sum_{p\in I} E_q(p)"></p>
 
@@ -102,7 +102,7 @@ If a variable has length $U$ in the indicated intermediate range, take it as the
 
 The [small-modulus appendix](SmallModuli.md) proves the stated condition from the classical von Mangoldt Siegel–Walfisz theorem, uniformly for *every* real roughness threshold. It incorporates roughness and the auxiliary coprimality condition in the character before applying the logarithmic derivative. This handles the constant and Möbius coefficients simultaneously. Partial summation inserts the logarithm. A further dyadic test on the zero extension either misses the support or meets it at a comparable scale.
 
-The combined second coefficient is bounded by a logarithm times the sixfold divisor function $\tau_6$. Discard values with $`\tau_6>X^C`$, for $C$ sufficiently large, before separating the modulus. To verify the error, sum first over the product $n$ of all variables. The congruence cost per representation is bounded by the divisor count of $N-n$, and the average term costs $O(X)$. Since the offending divisor count is at most $\tau_6(n)$, insert $\tau_6(n)/X^C$ and use Cauchy–Schwarz with the standard fixed divisor moments. This gives arbitrary savings. Divide the retained coefficients by the requisite powers of $X$.
+The combined second coefficient is bounded by a logarithm times the sixfold divisor function $\tau_6$. Discard values with $`\tau_6\gt X^C`$, for $C$ sufficiently large, before separating the modulus. To verify the error, sum first over the product $n$ of all variables. The congruence cost per representation is bounded by the divisor count of $N-n$, and the average term costs $O(X)$. Since the offending divisor count is at most $\tau_6(n)$, insert $\tau_6(n)/X^C$ and use Cauchy–Schwarz with the standard fixed divisor moments. This gives arbitrary savings. Divide the retained coefficients by the requisite powers of $X$.
 
 Subdivide the two variable ranges into multiplicative intervals of ratio $1+X^{-D}$ to enforce the product interval. Discard rectangles meeting its boundary, estimating the loss on the original restricted sum before separating moduli. Their products lie in strips of total length $O(xX^{-D})$. The same divisor moments, with Cauchy–Schwarz against the strip indicator, suffice for large $D$. There are only a fixed power of $X$ rectangles. Apply (3) to each separated sum, choosing its saving after these losses are fixed.
 
@@ -129,21 +129,21 @@ Above the respective initial intervals the derivatives of these products are $f(
 For completeness put $U=e^{-\gamma}F$, $V=e^{-\gamma}f$.
 Successive unit intervals determine both functions by integration.
 In this paragraph write $d=U-V$ and $g(s)=sd(s)$. We have $g=2$ on $[1,2]$ and
-$g'(s)=-d(s-1)$ for $`s>2`$. Hence
+$g'(s)=-d(s-1)$ for $`s\gt 2`$. Hence
 
 <p align="center"><img src="equations/013.svg" alt="(s-1)g(s)=\int_{s-1}^s g(t)\,dt\qquad(s\ge2),"></p>
 
 by differentiation and the initial value. This excludes a first zero,
-so $`0<d(s)\le2/s`$. Write $A=U(s)-V(s-1)$, $B=U(s-1)-V(s)$.
+so $`0\lt d(s)\le2/s`$. Write $A=U(s)-V(s-1)$, $B=U(s-1)-V(s)$.
 Both start positive at 2, and $sU'=-A$, $sV'=B$ beyond 2.
 At a putative first zero, monotonicity up to that point gives
-$`|A-B|\le d(s-1)-d(s)<d(s-1)+d(s)=A+B`$, a contradiction.
+$`|A-B|\le d(s-1)-d(s)\lt d(s-1)+d(s)=A+B`$, a contradiction.
 It follows that $U$ decreases and $V$ increases to a common limit $c$,
 allowing constant initial pieces.
 
 Put $\omega=(U+V)/2$ on $[1,\infty)$ and zero below 1. Then
 $(s\omega(s))'=\omega(s-1)$ off the breakpoints and $\omega(1)=1$.
-For $`x>0`$, integrate by parts in
+For $`x\gt 0`$, integrate by parts in
 $`L(x)=\int_1^\infty e^{-xs}\omega(s)\,ds`$. Boundedness justifies
 differentiation, giving $-xL'(x)=e^{-x}(1+L(x))$. As $L$ vanishes
 at infinity,
@@ -173,14 +173,14 @@ Here $t_i=\log r_i/X$, $T$ is the total level exponent available in that part of
 
 Partition the exponent domain into sufficiently fine fixed cells. Take the least level in each cell and the largest sum of marked exponents there. Reserve $100\delta$ in the difference for all small losses. All cell widths can be taken much smaller than $\delta$. Equivalently, one may use the actual piecewise affine level less the actual sum and the same fixed margin, provided the allocation inequalities hold throughout each retained box. Cut first at changes of formula. On a sufficiently narrow box the variation is smaller than the reserved slack. Fixed rational slopes allow denominators to be cleared in the separation argument below, increasing the fixed coding exponent there as needed. Where a linear boundary is cut, subdivide along it or use the more conservative admissible rule. The domains are piecewise linear with bounded integrands away from zero. Their boundaries of measure zero contribute arbitrarily little to the limiting main terms.
 
-Choose $`0<\kappa\ll\delta^2`$. For primes up to $N^\nu$ we need lower and upper divisor sums at level $N^\kappa$.
+Choose $`0\lt \kappa\ll\delta^2`$. For primes up to $N^\nu$ we need lower and upper divisor sums at level $N^\kappa$.
 
 Here are explicit preliminary weights. Split the primes into blocks
-$`N^{z_j/2}<r\le N^{z_j}`$, where $z_j=2^{-j}\nu$, omitting divisors of $N$.
-The block products $\prod(1-g(r))$ are bounded below by an absolute $`v>0`$.
+$`N^{z_j/2}\lt r\le N^{z_j}`$, where $z_j=2^{-j}\nu$, omitting divisors of $N$.
+The block products $\prod(1-g(r))$ are bounded below by an absolute $`v\gt 0`$.
 Indeed $g(r)\le1/2$ and $g(r)\le 2/r$. The reciprocal sums on
 $(b,b^2]$ are bounded by Mertens' theorem for $b\ge2$, and trivially for
-$`1<b<2`$. Only finitely many blocks are nonempty.
+$`1\lt b\lt 2`$. Only finitely many blocks are nonempty.
 
 In block $j$ let $`U_j,L_j`$ be the Bonferroni sums through orders
 $2(k+j)$ and $2(k+j)+1$, respectively. Set
@@ -201,9 +201,9 @@ $(1+2g)(1-g)^2\le1$. Divide by the mean of $U_j$, at least $v$.
 Adding over $j$ bounds the combined gap relative to the upper mean by
 $(4/3)2^{-2k-1}v^{-3}$. Hence both means approximate the product to
 any prescribed relative accuracy. Choose $k$ first and then take
-$`(4k+6)\nu<\kappa`$.
+$`(4k+6)\nu\lt \kappa`$.
 
-For primes above $N^\nu$ use the ordinary Rosser divisor sums $R^+,R^-$. At remaining level $N^D$, take the Möbius coefficient on decreasing strings $`p_1>\cdots>p_j`$ satisfying
+For primes above $N^\nu$ use the ordinary Rosser divisor sums $R^+,R^-$. At remaining level $N^D$, take the Möbius coefficient on decreasing strings $`p_1\gt \cdots\gt p_j`$ satisfying
 
 <p align="center"><img src="equations/018.svg" alt="p_1\cdots p_{i-1}p_i^3&lt;N^D"></p>
 
@@ -265,9 +265,9 @@ Let $`u_*/2\le t\le1/4`$, where $`u_*=0.21308333\ldots`$ is defined exactly belo
 
 <p align="center"><img src="equations/025.svg" alt="T=L(t)=\min\{(1+t)/2,\ 57/64-3t/2\}."></p>
 
-Substitution gives $v_T\le t\le u_T$, and $`2t<T`$ with uniform slack. Start by putting this mark into column two. If $`a_0+t\le D_*`$, the preceding argument applies.
+Substitution gives $v_T\le t\le u_T$, and $`2t\lt T`$ with uniform slack. Start by putting this mark into column two. If $`a_0+t\le D_*`$, the preceding argument applies.
 
-Otherwise we need a different assignment, because a negative capacity cannot accommodate even the unit. In our uses of this exceptional case there is just one mark followed by an upper weight. The inequality $`a_0+t>D_*`$ forces $`t>0.2228`$ for sufficiently small $\delta$. Put the mark into column one, where it fits since $`a_0>D_*-t>t`$. Write $R=T-t$. The remaining string has first exponent at most $R/3$ and third exponent at most $R/5$, by the upper cubic conditions. Put its shortest prefix reaching $v_T$ into column two. If there are at most two terms in this prefix, its mass is at most $2R/3$. Otherwise it is at most $v_T+R/5$. Both bounds are strictly smaller than $t$ and $T-1/3$, as is seen at both endpoints of $[0.2228,1/4]$ on the decreasing branch. Hence the free capacities are valid and the suffix fits. If the remaining string never reaches $v_T$, place it all in column two and use the fictitious mass $v_T$.
+Otherwise we need a different assignment, because a negative capacity cannot accommodate even the unit. In our uses of this exceptional case there is just one mark followed by an upper weight. The inequality $`a_0+t\gt D_*`$ forces $`t\gt 0.2228`$ for sufficiently small $\delta$. Put the mark into column one, where it fits since $`a_0\gt D_*-t\gt t`$. Write $R=T-t$. The remaining string has first exponent at most $R/3$ and third exponent at most $R/5$, by the upper cubic conditions. Put its shortest prefix reaching $v_T$ into column two. If there are at most two terms in this prefix, its mass is at most $2R/3$. Otherwise it is at most $v_T+R/5$. Both bounds are strictly smaller than $t$ and $T-1/3$, as is seen at both endpoints of $[0.2228,1/4]$ on the decreasing branch. Hence the free capacities are valid and the suffix fits. If the remaining string never reaches $v_T$, place it all in column two and use the fictitious mass $v_T$.
 
 ### 4.2. The common level
 
@@ -275,12 +275,12 @@ Set
 
 <p align="center"><img src="equations/026.svg" alt="T_*=571/1000,\quad z=v_{T_*}=0.142,\quad u_*=u_{T_*}=(2-\tau-2T_*)/3,\qquad d=u_*-z ."></p>
 
-Thus $`2d>z`$. Assume (8) at $`T_*`$. We use the following two assignments.
+Thus $`2d\gt z`$. Assume (8) at $`T_*`$. We use the following two assignments.
 
 * If all exponents are at most $z$ and at most two exceed $d$, reserve the first term, if any. In the rest take the shortest prefix reaching $z$ for column two. Its first term is at most $z$ and all subsequent terms are at most $d$. Its mass is therefore at most $`u_*`$. If it never reaches $z$, take the whole rest with fictitious mass $z$.
-* If the first three exponents $t\ge p\ge q$ are in $[d,z]$ and $`p+q\le u_*`$, reserve the first and put the next two in column two. Their sum is at least $`2d>z`$.
+* If the first three exponents $t\ge p\ge q$ are in $[d,z]$ and $`p+q\le u_*`$, reserve the first and put the next two in column two. Their sum is at least $`2d\gt z`$.
 
-In either case both remaining capacities are nonnegative. The larger is at least $`(D_*-u_*)/2>0.178`$, so it accepts the reserved term. The suffix fits by (8). The empty string causes no difficulty.
+In either case both remaining capacities are nonnegative. The larger is at least $`(D_*-u_*)/2\gt 0.178`$, so it accepts the reserved term. The suffix fits by (8). The empty string causes no difficulty.
 
 ## 5. Direct lower bound
 
@@ -292,9 +292,9 @@ Use $S(y)$ for the unmarked count sifted to exponent $y$, with endpoints as in S
 
 All marks lie between $d$ and $z$. Use lower, upper, lower and upper estimates respectively. The first three terms use $`T_*`$ by Section 4.2.
 
-For the last term use $`T_*`$ when $`p+q\le u_*`$, and $L(t)=(1+t)/2$ otherwise. In the latter case $`t\ge u_*/2`$, so Section 4.1 applies with no exceptional shift of the leading mark. The marked prefixes obey (8). The largest left side for three marks is at most $4t$, strictly below both $`T_*`$ and $(1+t)/2$ on this range. For the lower weight after two marks we also have $`t+p+2d<T_*`$. The first unchecked position at the base is covered by $`2d<T_*`$. All inequalities have fixed room. Finally subtract the marks from $z$ to $1/4$, each with an upper weight up to the mark and total level $L(t)$. Section 4.1 applies here as well.
+For the last term use $`T_*`$ when $`p+q\le u_*`$, and $L(t)=(1+t)/2$ otherwise. In the latter case $`t\ge u_*/2`$, so Section 4.1 applies with no exceptional shift of the leading mark. The marked prefixes obey (8). The largest left side for three marks is at most $4t$, strictly below both $`T_*`$ and $(1+t)/2$ on this range. For the lower weight after two marks we also have $`t+p+2d\lt T_*`$. The first unchecked position at the base is covered by $`2d\lt T_*`$. All inequalities have fixed room. Finally subtract the marks from $z$ to $1/4$, each with an upper weight up to the mark and total level $L(t)$. Section 4.1 applies here as well.
 
-To compute the resulting main term, temporarily use $`T_*`$ throughout (9). Equation (6) collapses its three successive integrals to $`B_-(T_*,z)`$. The smallest ratios for differentiating are $`T_*/z>2,\ (T_*-z)/z>3,\ (T_*-2z)/z>2`$. In the actual estimate the last negative term costs an additional
+To compute the resulting main term, temporarily use $`T_*`$ throughout (9). Equation (6) collapses its three successive integrals to $`B_-(T_*,z)`$. The smallest ratios for differentiating are $`T_*/z\gt 2,\ (T_*-z)/z\gt 3,\ (T_*-2z)/z\gt 2`$. In the actual estimate the last negative term costs an additional
 
 <p align="center"><img src="equations/028.svg" alt="E=\iiint_{\substack{d&lt;q&lt;p&lt;t&lt;z\\p+q&gt;u_*}} \big[B_+(L(t)-a,q)-B_+(T_*-a,q)\big]\, \frac{dt\,dp\,dq}{tpq},\qquad a=t+p+q . \tag{10}"></p>
 
@@ -322,7 +322,7 @@ The letter $D$ with an argument now denotes this function. For a source prime of
 
 In each row the column of size $k$ consists entirely of prescribed marks, possibly none.
 
-Both inequalities for $T$ follow by substitution. The last condition of (4) gives respectively $T\le(32+34(s+k))/73$ and $T\le(32-34k)/39$, redundant by comparing each pair of affine pieces at its crossing. We use these rows only when $`T>s+k`$. Further marks of total mass $`i<s`$ may go in column one. For any intermediate level $`i+k<P\le T`$, shrink the two free capacities $s-i,T-s-k$ proportionately so their sum becomes $P-i-k$. Then shrink both slightly for (3). This step also covers the case $P\le s+k$, since the first column can shrink. The small-prime block can be added within the slack. The remaining Rosser string fits in the two free capacities by the greedy proof following (8), using the same squared-prefix property. This property holds even for an upper weight with residual level less than twice the sieve exponent, as its first position is checked.
+Both inequalities for $T$ follow by substitution. The last condition of (4) gives respectively $T\le(32+34(s+k))/73$ and $T\le(32-34k)/39$, redundant by comparing each pair of affine pieces at its crossing. We use these rows only when $`T\gt s+k`$. Further marks of total mass $`i\lt s`$ may go in column one. For any intermediate level $`i+k\lt P\le T`$, shrink the two free capacities $s-i,T-s-k$ proportionately so their sum becomes $P-i-k$. Then shrink both slightly for (3). This step also covers the case $P\le s+k$, since the first column can shrink. The small-prime block can be added within the slack. The remaining Rosser string fits in the two free capacities by the greedy proof following (8), using the same squared-prefix property. This property holds even for an upper weight with residual level less than twice the sieve exponent, as its first position is checked.
 
 ### 6.2. First mark
 
@@ -334,25 +334,25 @@ The lower bound follows already from $1/4\le u\le1/3$, and the upper one is the 
 
 <p align="center"><img src="equations/033.svg" alt="R(l)=\max\{D_0,\eta(l),D(u+l)\}."></p>
 
-When $R(l)\le3l$, just use the zero lower bound. Otherwise $`R(l)-l>2l`$. For $D_0$ put the mark in column one of the starting assignment. For $\eta(l)$ or $D(u+l)$ take source $s=u$ and use row 2 or 1 with $k=l$.
+When $R(l)\le3l$, just use the zero lower bound. Otherwise $`R(l)-l\gt 2l`$. For $D_0$ put the mark in column one of the starting assignment. For $\eta(l)$ or $D(u+l)$ take source $s=u$ and use row 2 or 1 with $k=l$.
 
-For row 2 the room follows from $`u\le1/3<2R(l)/3`$ and $`l<R(l)/3`$. For row 1, whenever $D(t)\ge81/160$, we have $t\le79/160$, leaving room as well.
+For row 2 the room follows from $`u\le1/3\lt 2R(l)/3`$ and $`l\lt R(l)/3`$. For row 1, whenever $D(t)\ge81/160$, we have $t\le79/160$, leaving room as well.
 
 Write $\bar f=e^{-\gamma}f$, with $\bar f=0$ also below its usual domain. By (7) the current upper coefficient relative to $M\mathfrak S(N)/X$ is
 
 <p align="center"><img src="equations/034.svg" alt="K_1=\frac{2}{D_0}+ \int_h^{c_0} \left[\bar f(D_0/l-1)-\bar f(R(l)/l-1)\right]\frac{dl}{l^2}. \tag{13}"></p>
 
-Indeed the initial upper term is $`B_+(D_0,h)`$. Integrate (6) to $`D_0/3<c_0`$, above which the upper expression is constant $2/D_0$.
+Indeed the initial upper term is $`B_+(D_0,h)`$. Integrate (6) to $`D_0/3\lt c_0`$, above which the upper expression is constant $2/D_0$.
 
 ### 6.3. Second mark
 
-Select any union of cells of first marks with $`l\ge0.10,\ R=R(l)>D_0,\ R>3l`$. On such a row, replace the lower estimate at $l$ by a lower estimate at $h$ minus upper estimates with a second mark $k\in[h,l)$, sifted strictly below that mark. This is again an exact Buchstab partition before the bounds are applied. Level $R$ works in all these terms. Indeed the first mark already has an assignment with source $u$ and full first-column budget $u$, so insert $k$ in column one. For the lower term with only the first mark keep the original assignment.
+Select any union of cells of first marks with $`l\ge0.10,\ R=R(l)\gt D_0,\ R\gt 3l`$. On such a row, replace the lower estimate at $l$ by a lower estimate at $h$ minus upper estimates with a second mark $k\in[h,l)$, sifted strictly below that mark. This is again an exact Buchstab partition before the bounds are applied. Level $R$ works in all these terms. Indeed the first mark already has an assignment with source $u$ and full first-column budget $u$, so insert $k$ in column one. For the lower term with only the first mark keep the original assignment.
 
 For fixed $l$, (6) gives
 
 <p align="center"><img src="equations/035.svg" alt="B_-(R-l,l)=B_-(R-l,h) -\int_h^l B_+(R-l-k,k)\frac{dk}{k}."></p>
 
-Thus using $R$ throughout exactly recovers (13). The derivative is valid since $`(R-l)/l>2`$. The double-mark terms have **positive** sign in the final upper estimate. We can lower their cost by increasing the available level.
+Thus using $R$ throughout exactly recovers (13). The derivative is valid since $`(R-l)/l\gt 2`$. The double-mark terms have **positive** sign in the final upper estimate. We can lower their cost by increasing the available level.
 
 The following table gives the additional choices in (12), all with $s=u$. Its last column lists the marks assigned to the fixed column.
 
@@ -363,9 +363,9 @@ The following table gives the additional choices in (12), all with $s=u$. Its la
 | $D(u+l+k)$ | 1 | none | $l,k$ |
 | $\eta(l+k)$ | 2 | none | $l,k$ |
 
-Use the last line only when $`\eta(l+k)>u+l+k`$. For the other lines that beat $R$, positivity of the free capacities follows as in Section 6.2. On selected subcells take an intermediate level $P$ at most the available level of the chosen line and satisfying
-$`R<P\le l+4k`$.
-Then $`1<(R-l-k)/k<(P-l-k)/k\le3`$. Both upper expressions are in their initial range. The improvement to subtract from (13) is exactly
+Use the last line only when $`\eta(l+k)\gt u+l+k`$. For the other lines that beat $R$, positivity of the free capacities follows as in Section 6.2. On selected subcells take an intermediate level $P$ at most the available level of the chosen line and satisfying
+$`R\lt P\le l+4k`$.
+Then $`1\lt (R-l-k)/k\lt (P-l-k)/k\le3`$. Both upper expressions are in their initial range. The improvement to subtract from (13) is exactly
 
 <p align="center"><img src="equations/036.svg" alt="G=\iint_{\rm selected} \frac{2(P-R)}{lk(R-l-k)(P-l-k)}\,dl\,dk . \tag{14}"></p>
 
@@ -409,7 +409,7 @@ The excess occurs only from $z$ to $1/7$, hence is at most
 
 <p align="center"><img src="equations/041.svg" alt="4\log\frac{1-z}{6z}\,[C((1-z)/(2z))-1]."></p>
 
-In (10), $a=t+p+q$ and $L(t)=(1+t)/2$ on this region. In particular $L(t)-a-q\ge(1-7z)/2=0.003$. Also $`t+p+2q>2u`$ gives $`(T-a)/q\le1+(T-2u)/d<4`$. By monotonicity of $F_0$ the square bracket in (10) is bounded above by
+In (10), $a=t+p+q$ and $L(t)=(1+t)/2$ on this region. In particular $L(t)-a-q\ge(1-7z)/2=0.003$. Also $`t+p+2q\gt 2u`$ gives $`(T-a)/q\le1+(T-2u)/d\lt 4`$. By monotonicity of $F_0$ the square bracket in (10) is bounded above by
 
 <p align="center"><img src="equations/042.svg" alt="\frac{2C(1+(T-2u)/d)(T-L(t))} {(L(t)-a)(T-a)}."></p>
 
@@ -430,7 +430,7 @@ All five affine factors are positive at all four vertices. Hence $1/D$ is log-co
 
 respectively. Interpolate these bounds affinely. Under the probability density $24x$ on this simplex the four barycentric coordinates have means $(2,1,1,1)/5$, by elementary integration. Consequently $E\le9629/5000000$.
 
-For all logarithms in these bounds, $w=(x-1)/(x+1)$ lies in $[0,3/5]$. Sum $2w^j/j$ over positive odd $j\le119$. The tail is at most $`2w^{121}/(121(1-w^2))<10^{-24}`$. The base term exceeds $3.8726089$, the single integral costs less than $3.018478$, and the unrounded rational comparison in [lower.py](certificates/lower.py) gives a lower coefficient greater than $0.8522053$. We retain the weaker constant in (2). The earlier [grid calculation](certificates/lower_grid.py) provides a separate check of that weaker bound. It integrates in $q$ by the trapezoid upper bound for a convex reciprocal product after enclosing $t,p$ on a rectangular mesh.
+For all logarithms in these bounds, $w=(x-1)/(x+1)$ lies in $[0,3/5]$. Sum $2w^j/j$ over positive odd $j\le119$. The tail is at most $`2w^{121}/(121(1-w^2))\lt 10^{-24}`$. The base term exceeds $3.8726089$, the single integral costs less than $3.018478$, and the unrounded rational comparison in [lower.py](certificates/lower.py) gives a lower coefficient greater than $0.8522053$. We retain the weaker constant in (2). The earlier [grid calculation](certificates/lower_grid.py) provides a separate check of that weaker bound. It integrates in $q$ by the trapezoid upper bound for a convex reciprocal product after enclosing $t,p$ on a rectangular mesh.
 
 ### 7.2. The one-mark integral
 
@@ -442,7 +442,7 @@ For a branch $a+bl$ the integral over $`[l_1,l_2]`$ is
 
 <p align="center"><img src="equations/046.svg" alt="[J_f(a/l_1+b-1)-J_f(a/l_2+b-1)]/a."></p>
 
-All branches used have $`a>0`$. The primitives can be enclosed using
+All branches used have $`a\gt 0`$. The primitives can be enclosed using
 
 <p align="center"><img src="equations/047.svg" alt="\bar f(s)=J_F(s-1)/s,\qquad \bar F(s)=(2+J_f(s-1))/s,\qquad s\ge1."></p>
 
@@ -453,7 +453,7 @@ Extend the primitives by zero to the left of 1 when evaluating the delay. With s
 
 ### 7.3. Lower enclosure for the gain
 
-Use a mesh of $1/4000$ in $l,k$, starting the first variable at $0.10$, the second at $0.06$. Round the source range outwards on a mesh of $1/1000$ for triples and $1/4000$ for pairs. For each first interval $[l,L]$ enclose $\max(\eta(l'),D(u+l'))$ for all $l'$ in the interval by $[a,b]$. Require $`a>3L`$ and $a$ strictly above the box upper bound for $D_0$. This certifies the entire row.
+Use a mesh of $1/4000$ in $l,k$, starting the first variable at $0.10$, the second at $0.06$. Round the source range outwards on a mesh of $1/1000$ for triples and $1/4000$ for pairs. For each first interval $[l,L]$ enclose $\max(\eta(l'),D(u+l'))$ for all $l'$ in the interval by $[a,b]$. Require $`a\gt 3L`$ and $a$ strictly above the box upper bound for $D_0$. This certifies the entire row.
 
 For each $[k,K]$ with $K\le l$, let $p$ be the largest lower bound supplied by the four choices, capped at $l+4k$. For the last choice require its uncapped lower bound to exceed $u_++L+K$. Round level bounds outwards on the grid of denominator $1600000$. Skip cells with $p\le b$. Else one can take the level $p$ in the limit, and the gain density on this cell is at least
 
