@@ -6,6 +6,14 @@
 
 我们借助 AI 研究开放数学问题，记录证明、反例、部分定理和仍然存在的困难。每组成果尽量附上可独立检查的数学陈述、文献出处和复现材料。
 
+## 欢迎从这里继续研究
+
+我们创办这个研究台的初衷，是留下别人能够**阅读、验证、引用、继续发展**的数学成果。
+
+无论你是独立研究者，还是研究团队，我们都欢迎你从这些结果出发，继续推进原题。你可以核对一段证明，指出一个漏洞，改进一个指数，也可以换一条路。哪怕只弄清了某一步为什么走不通，也值得写下来，留给下一位研究者。
+
+对于 [Erdős 第 312 题](https://www.erdosproblems.com/312)，我们尤其想知道怎样从第四篇的幂次界继续走向原题要求的线性指数。欢迎在[同题讨论帖](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217)留下证明、具体疑点或成果链接。请注明所用版本和定理编号，方便大家沿着同一段论证继续核对。[引用与使用说明](LICENSE.md)
+
 ## 论文下载
 
 | 论文 | 阅读与下载 |
@@ -13,16 +21,18 @@
 | [001 · I · 单位分数子集和](preprints/001-reciprocal-subsums/README.md) | [PDF](preprints/001-reciprocal-subsums/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/Manuscript.md) |
 | [001 · II · 更窄的素数分母归约](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-II/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) |
 | [001 · III · 允许删列的逼近与分离](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-III/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md) |
+| [001 · IV · 一般误差界的幂次改进](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-IV/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-IV/Evidence.md) |
+| [001 · V · 素数短样本的覆盖与分离](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-V/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-V/Evidence.md) |
 | [002 · 陈氏表示](preprints/002-chen-windows/README.md) | [PDF](preprints/002-chen-windows/Manuscript.pdf) · [LaTeX](preprints/002-chen-windows/Manuscript.tex) · [网页版](preprints/002-chen-windows/Manuscript.md) |
 | [003 · 素数改权](preprints/003-fixed-layers/README.md) | [PDF](preprints/003-fixed-layers/Manuscript.pdf) · [LaTeX](preprints/003-fixed-layers/Manuscript.tex) · [网页版](preprints/003-fixed-layers/Manuscript.md) |
 
-## Erdős 第 312 题的两篇续稿 · v1.2.1
+## Erdős 第 312 题 · 第四、第五篇 · [v1.2.2](https://github.com/ZougeKanade/math/releases/tag/v1.2.2)
 
-第二篇缩小了原题等价归约中剩余的素数范围。第三篇找到同一排列，使一系列长度的前缀在删去少量任意项后，仍可从下方逼近整段目标。第三篇还比较了三种分离保证。原题仍未解决。
+当总质量超过 $`K>1`$ 时，第四篇给出一个小于 $`\exp(-cK^{19/37})`$ 的误差界。另用 Chen–Yuan 的最大斜率定理，指数可取 $`15/29`$。第五篇证明第三篇式 (7.6) 提出的计数下界，保留了对每个素数取份的限制。**原题要求的线性指数仍未证明。**
 
-[两篇续稿](preprints/001-reciprocal-subsums/companions/README.md) · [中文研究说明](preprints/001-reciprocal-subsums/companions/研究说明.md) · [修订记录](preprints/001-reciprocal-subsums/companions/Changes.md)
+[系列导读](preprints/001-reciprocal-subsums/companions/README.md) · [中文研究说明](preprints/001-reciprocal-subsums/companions/研究说明.md) · [本次修订与核验](preprints/001-reciprocal-subsums/companions/Review-IV-V.md) · [前两篇续稿的修订](preprints/001-reciprocal-subsums/companions/Changes.md)
 
-两篇续稿提供纸面证明。下文的 Lean 核验范围限于第一篇。
+第二至五篇提供纸面证明。第一篇的 Lean 核验只覆盖原有声明。
 
 ## 两篇哥德巴赫相关预印本
 

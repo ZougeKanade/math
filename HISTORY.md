@@ -1,5 +1,11 @@
 # Revision history
 
+## 2026-12-13 · v1.2.2
+
+Family 001 adds [Part IV](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) on the deficit for arbitrary lists and [Part V](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) on simultaneous covering and separation. Part V, Corollary 3, proves the lower bound posed in Part III, (7.6). The original paper files of Parts I–III and the Lean snapshot for Part I are unchanged. The conjectured linear exponent remains open.
+
+[Revision and review record](preprints/001-reciprocal-subsums/companions/Review-IV-V.md) · [File hashes](preprints/001-reciprocal-subsums/companions/SHA256SUMS) · [Release](https://github.com/ZougeKanade/math/releases/tag/v1.2.2) · [Discussion](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217)
+
 ## 2026-12-12 · v1.2.1
 
 Family 001 adds [Part II](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.pdf) on the prime tail and [Part III](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.pdf) on approximation and separation. The revised drafts are dated 12 December. Part I, revision 6, its Lean snapshot and papers 002–003 retain their original mathematical content. The general deficit exponent is unchanged.

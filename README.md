@@ -4,6 +4,12 @@
 
 We study open mathematical problems with AI assistance. Each entry groups a manuscript with the precise statements proved, its mathematical sources, and the evidence available for checking the proofs.
 
+## An invitation to continue the work
+
+We want to leave behind mathematics that others can **read, verify, cite and build on**. We invite independent researchers and teams to take these results further. You might check a difficult step, find a counterexample to a claim, improve a bound or try a different approach to the original problem. A correction that helps the next reader is a contribution in its own right.
+
+For [Erdős problem 312](https://www.erdosproblems.com/312), we would particularly welcome ideas about the gap between the powers in Part IV and the linear exponent in the conjecture. Share a proof, a precise objection or a link to your work in [our discussion](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217). Include the version and statement you used so others can follow the argument. [Reuse and citation](LICENSE.md)
+
 ## Read the papers
 
 | Paper | Formats |
@@ -11,16 +17,18 @@ We study open mathematical problems with AI assistance. Each entry groups a manu
 | [001 · I · Reciprocal subsums](preprints/001-reciprocal-subsums/README.md) | [PDF](preprints/001-reciprocal-subsums/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/Manuscript.md) |
 | [001 · II · A sharper reduction to primes](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-II/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) |
 | [001 · III · Robust approximation and separation](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-III/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md) |
+| [001 · IV · A power improvement for reciprocal subsums](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-IV/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-IV/Evidence.md) |
+| [001 · V · Covering and separation for short samples of primes](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-V/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-V/Evidence.md) |
 | [002 · Chen representations](preprints/002-chen-windows/README.md) | [PDF](preprints/002-chen-windows/Manuscript.pdf) · [LaTeX](preprints/002-chen-windows/Manuscript.tex) · [Web](preprints/002-chen-windows/Manuscript.md) |
 | [003 · Prime reweighting](preprints/003-fixed-layers/README.md) | [PDF](preprints/003-fixed-layers/Manuscript.pdf) · [LaTeX](preprints/003-fixed-layers/Manuscript.tex) · [Web](preprints/003-fixed-layers/Manuscript.md) |
 
-## Erdős problem 312 · Companion papers in v1.2.1
+## Erdős problem 312 · Parts IV and V · [v1.2.2](https://github.com/ZougeKanade/math/releases/tag/v1.2.2)
 
-Part II narrows the prime range in the reduction of Part I. Part III gives a single ordering of primes whose prefixes still approximate every target in a fixed interval after small arbitrary deletions. It also studies how many reciprocal sums can be separated at a given scale. The original problem remains open.
+For total mass greater than $`K>1`$, Part IV bounds the deficit by less than $`\exp(-cK^{19/37})`$. With the additional maximum-slope theorem of Chen and Yuan, the exponent can be $`15/29`$. Part V proves the counting bound posed in Part III, (7.6), with its restriction on every coordinate. **The linear exponent asked for in the original problem remains open.**
 
-[Companion papers](preprints/001-reciprocal-subsums/companions/README.md) · [Revision record](preprints/001-reciprocal-subsums/companions/Changes.md) · [中文研究说明](preprints/001-reciprocal-subsums/companions/研究说明.md)
+[Reading guide](preprints/001-reciprocal-subsums/companions/README.md) · [Reviews and revisions for IV–V](preprints/001-reciprocal-subsums/companions/Review-IV-V.md) · [Changes to II–III](preprints/001-reciprocal-subsums/companions/Changes.md) · [中文研究说明](preprints/001-reciprocal-subsums/companions/研究说明.md)
 
-The companions give paper proofs. The Lean evidence for family 001 covers Part I only.
+Parts II–V give paper proofs. The Lean evidence for family 001 covers Part I only.
 
 ## Preprints on Goldbach representations
 

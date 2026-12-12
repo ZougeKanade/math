@@ -24,7 +24,16 @@ ZougeKanade · Revision 6 · Lean snapshot 1 · [Suggested citation](preprints/0
 | [001 · II · A sharper reduction to primes](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-II/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) |
 | [001 · III · Robust approximation and separation](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-III/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md) |
 
-Part II sharpens the prime tail estimate and the equivalent reduction. Part III studies robust approximation, concentration and separation. The lower bound (7.6) remains open. Both are paper preprints. The Lean declarations above belong to Part I.
+Part II sharpens the prime tail estimate and the equivalent reduction. Part III studies robust approximation, concentration and separation. Part III posed the lower bound (7.6), now addressed in Part V. Both are paper preprints. The Lean declarations above belong to Part I.
+
+### 001 · Parts IV and V · 13 December 2026
+
+| Paper | Files |
+|---|---|
+| [001 · IV · A power improvement for reciprocal subsums](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-IV/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-IV/Evidence.md) |
+| [001 · V · Covering and separation for short samples of primes](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-V/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-V/Evidence.md) |
+
+Part IV gives a power improvement for arbitrary lists. Part V proves the counting statement in Part III, (7.6), by first choosing a suitable sample and then varying the target. Cite each paper by its title, part, theorem number and [release v1.2.2](https://github.com/ZougeKanade/math/releases/tag/v1.2.2). [Scope, review and changes](preprints/001-reciprocal-subsums/companions/Review-IV-V.md) · [File hashes](preprints/001-reciprocal-subsums/companions/SHA256SUMS)
 
 ## 002 · A roughness exponent of 0.27 in Chen’s theorem for fixed proportional intervals
 

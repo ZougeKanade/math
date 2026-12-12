@@ -10,6 +10,12 @@ Family 001 builds on Samuel Korsky’s compression, grouping and Fourier methods
 
 ZougeKanade is the sole named author of Parts II and III. OpenAI Codex agents developed the arguments, examined counterexamples, compared sources, and drafted and revised both texts. A separate two-stage external AI reading of the preceding companion drafts informed these revisions. See the [review disclosure](preprints/001-reciprocal-subsums/companions/Changes.md) and the scope records for [Part II](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) and [Part III](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md). The existing Lean snapshot applies to Part I.
 
+### Family 001 · Parts IV and V
+
+ZougeKanade is the sole named author. Zouge Mathematics is the project name. ZougeKanade chose the problem, organized the work, set the scope and decided to publish. AI agents in OpenAI Codex developed the arguments, investigated potential counterexamples, drafted and revised both papers, compared sources and checked the proofs internally. Gemini Hydrogen returned one combined report describing a two-stage review of the preceding drafts. The [review record](preprints/001-reciprocal-subsums/companions/Review-IV-V.md) distinguishes that reading from the subsequent revisions. The papers have no Lean proofs or human peer review.
+
+[Part IV evidence](preprints/001-reciprocal-subsums/companions/Part-IV/Evidence.md) · [Part V evidence](preprints/001-reciprocal-subsums/companions/Part-V/Evidence.md)
+
 ## Families 002 and 003
 
 ZougeKanade is the sole named author. Zouge Mathematics is the project name. ZougeKanade initiated the research, set the questions and resources, directed the work and decided the publication policy. AI agents in OpenAI Codex developed arguments, wrote and revised the manuscripts and programs, compared sources, and conducted internal mathematical and computational checks. Gemini Hydrogen provided an external AI reading of earlier drafts. Its assessment informed revisions. No human peer review is claimed.

@@ -2,6 +2,8 @@
 
 [Part II · A sharper reduction](companions/Part-II/Manuscript.pdf) · [Part III · Approximation and separation](companions/Part-III/Manuscript.pdf) · [Companion files and scope](companions/README.md) · [中文研究说明](companions/研究说明.md)
 
+[Part IV · A power improvement](companions/Part-IV/Manuscript.pdf) · [Part V · Short samples](companions/Part-V/Manuscript.pdf) · [Review and scope](companions/Review-IV-V.md) · [Continue the discussion](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217)
+
 The citation, mathematical results and Lean evidence below refer to Part I. The companions are separate paper preprints.
 
 **Author**  ZougeKanade
