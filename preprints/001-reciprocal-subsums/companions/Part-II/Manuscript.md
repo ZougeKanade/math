@@ -22,7 +22,7 @@ For a finite multiset $`A`$ of positive integers let $`m_n`$ be the multiplicity
 w_n=\frac{m_n}{n},\qquad R(A)=\sum_n w_n,\qquad \epsilon(A)=1-\max_{\substack{S\subseteq A\\ R(S)\le1}}R(S).
 ```
 
-A submultiset selects indices, so each of the $`m_n`$ copies can be used separately. We call $`A`$ *avoiding at $`x`$* if $`\epsilon(A)\ge e^{-x}`$. Equivalently, no subsum lies in $`(1-e^{-x},1]`$. Avoidance passes to every submultiset.
+A submultiset selects indices, so each of the $`m_n`$ copies can be used separately. We call $`A`$ *avoiding* at $`x`$ if $`\epsilon(A)\ge e^{-x}`$. Equivalently, no subsum lies in $`(1-e^{-x},1]`$. Avoidance passes to every submultiset.
 
 We consider the following form of the question of Erdős and Graham [EG, p. 40].
 
@@ -454,7 +454,7 @@ For a proposed table with $`T`$ columns and $`a(\mathcal T )\ge c_*R`$, where $`
 T_0=2^{-k}T,\qquad a_0=2^{-k}c_*R .
 ```
 
-A table is at *level $`i`$* if it is admissible for the fixed $`x,y`$, has between $`2^i T_0`$ and $`T`$ columns, and satisfies $`a(\mathcal T )\ge 2^i a_0`$. The parameters in (5.6) stay fixed even as the number of columns decreases.
+A table is at *level* $`i`$ if it is admissible for the fixed $`x,y`$, has between $`2^i T_0`$ and $`T`$ columns, and satisfies $`a(\mathcal T )\ge 2^i a_0`$. The parameters in (5.6) stay fixed even as the number of columns decreases.
 
 **Proposition 5.2 (Rank iteration).** Let $`T\le x^2`$, $`d_kL\le y/100`$, $`a_0\ge20L`$, and $`T_0\ge\lceil7g\rceil`$. Suppose positive real numbers $`M_0,\ldots,M_k`$ satisfy
 
