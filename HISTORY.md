@@ -1,5 +1,13 @@
 # Revision history
 
+## 2026-12-12 · v1.2.1
+
+Family 001 adds [Part II](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.pdf) on the prime tail and [Part III](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.pdf) on approximation and separation. The revised drafts are dated 12 December. Part I, revision 6, its Lean snapshot and papers 002–003 retain their original mathematical content. The general deficit exponent is unchanged.
+
+The [revision record](preprints/001-reciprocal-subsums/companions/Changes.md) covers the iteration costs, the two counting sets in Part III and the conditional application. One external AI reading in two stages covered the earlier drafts. Internal checks included the revised arguments, LaTeX builds, page inspection and local web math parsing. Human peer review and new formal proofs are outstanding.
+
+[Companion files and hashes](preprints/001-reciprocal-subsums/companions/SHA256SUMS) · [Release](https://github.com/ZougeKanade/math/releases/tag/v1.2.1)
+
 ## 2026-12-06 · v1.2.0
 
 All three papers now have typeset PDFs and LaTeX sources. See the [catalogue](CONTENTS.md) for the web editions and individual files. The mathematical revisions and the Lean verification status are unchanged.

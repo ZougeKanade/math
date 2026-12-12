@@ -15,6 +15,17 @@ ZougeKanade · Revision 6 · Lean snapshot 1 · [Suggested citation](preprints/0
 
 [PDF](preprints/001-reciprocal-subsums/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/摘要.md) · [Indexed statements](preprints/001-reciprocal-subsums/lean/P312/Results.lean) · [Proof correspondence](preprints/001-reciprocal-subsums/README.md) · [Verification](preprints/001-reciprocal-subsums/lean/Verification.md) · [Frozen input hashes](preprints/001-reciprocal-subsums/lean/SHA256SUMS)
 
+### 001 · Parts II and III · Revised 12 December 2026
+
+[Companion papers](preprints/001-reciprocal-subsums/companions/README.md) · [Changes](preprints/001-reciprocal-subsums/companions/Changes.md) · [中文研究说明](preprints/001-reciprocal-subsums/companions/研究说明.md) · [SHA-256](preprints/001-reciprocal-subsums/companions/SHA256SUMS)
+
+| Paper | Files |
+|---|---|
+| [001 · II · A sharper reduction to primes](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-II/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) |
+| [001 · III · Robust approximation and separation](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.tex) · [Web](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-III/摘要.md) · [Evidence](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md) |
+
+Part II sharpens the prime tail estimate and the equivalent reduction. Part III studies robust approximation, concentration and separation. The lower bound (7.6) remains open. Both are paper preprints. The Lean declarations above belong to Part I.
+
 ## 002 · A roughness exponent of 0.27 in Chen’s theorem for fixed proportional intervals
 
 ZougeKanade · Revision 1 · Paper preprint · Full Lean verification pending

@@ -6,6 +6,10 @@ Family 001 builds on Samuel Korsky’s compression, grouping and Fourier methods
 
 [References and manuscript](preprints/001-reciprocal-subsums/Manuscript.md) · [Formal Conjectures attribution and changes](preprints/001-reciprocal-subsums/lean/P312/NOTICE.md)
 
+### Family 001 · Companion papers
+
+ZougeKanade is the sole named author of Parts II and III. OpenAI Codex agents developed the arguments, examined counterexamples, compared sources, and drafted and revised both texts. A separate two-stage external AI reading of the preceding companion drafts informed these revisions. See the [review disclosure](preprints/001-reciprocal-subsums/companions/Changes.md) and the scope records for [Part II](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) and [Part III](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md). The existing Lean snapshot applies to Part I.
+
 ## Families 002 and 003
 
 ZougeKanade is the sole named author. Zouge Mathematics is the project name. ZougeKanade initiated the research, set the questions and resources, directed the work and decided the publication policy. AI agents in OpenAI Codex developed arguments, wrote and revised the manuscripts and programs, compared sources, and conducted internal mathematical and computational checks. Gemini Hydrogen provided an external AI reading of earlier drafts. Its assessment informed revisions. No human peer review is claimed.
