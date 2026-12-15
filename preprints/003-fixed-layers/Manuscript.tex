@@ -30,9 +30,9 @@
 
 We prove that the supremum of the feasible levels equals the supremum in each of two other problems. One asks for bounded densities on positive simplices with prescribed signs, support and vanishing marginal sums. The other asks for feasibility along infinitely many denominators in a family of finite linear programs. Multinomial sampling and Dirichlet smoothing preserve the coefficient bounds in opposite directions. Below the common supremum, the resulting weights work on the actual primes. Above it, even interval tests without progressions force a positive fraction of the natural two-prime scale in error, for each fixed weight bound and almost all even targets in a quantitative sense. The argument does not decide attainment at the supremum in general.
 
-This preprint presents paper proofs. Neither main theorem has a complete Lean verification. The manuscript has not undergone human peer review. See \href{https://github.com/ZougeKanade/math/blob/v1.2.0/preprints/003-fixed-layers/Evidence.md}{Evidence and scope}.\end{abstract}
+Lean 4 proofs of both main theorems accompany this paper. Human peer review remains pending. See the \href{https://github.com/ZougeKanade/math/blob/v1.2.3/preprints/003-fixed-layers/lean/Paper003.lean}{Lean statements} and \href{https://github.com/ZougeKanade/math/blob/v1.2.3/preprints/003-fixed-layers/lean/Verification.md}{verification record}.\end{abstract}
 
-{\small\noindent\textbf{Research credits.} Gemini Hydrogen read an earlier draft. Zouge Mathematics is the project name. OpenAI Codex assisted with the research and preparation of this paper.\par\noindent\href{https://github.com/ZougeKanade/math/blob/v1.2.0/preprints/003-fixed-layers/README.md}{Companion files and source}\enspace\textperiodcentered\enspace CC BY 4.0.\par}
+{\small\noindent\textbf{Lean supplement.} 15 December 2026. OpenAI Codex and DeepSeek assisted with the formalization. Gemini Hydrogen read an earlier draft.\par\noindent\href{https://github.com/ZougeKanade/math/blob/v1.2.3/preprints/003-fixed-layers/README.md}{Companion files and source}\enspace\textperiodcentered\enspace CC BY 4.0.\par}
 
 \medskip{\small\tableofcontents}\clearpage
 
@@ -669,10 +669,10 @@ Finally $S(N)\le S(N)^2/T$ when $S(N) > T$, so those targets cost $O(Y^2/(TX^2))
 
 \section{Human and AI Contributions}
 
-ZougeKanade initiated and directed the project, chose its scope and decided to release the paper. AI agents working in OpenAI Codex developed mathematical arguments, compared sources, drafted and revised the text, wrote code and carried out internal checks. Gemini Hydrogen read an earlier draft and had access to the project's own assessments. This manuscript has not undergone human peer review.
+ZougeKanade directed the project and decided to publish the results. OpenAI Codex assisted with the proofs, writing, formalization and internal review. DeepSeek completed the Lean build and ran the first kernel replay. A separate Codex review checked the statements and rebuilt the local proof files. Gemini Hydrogen read an earlier draft.
 
 Earlier project discussions presented the \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/8238\#discussioncomment-20165160}{three- and four-layer cases} and a \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/8238\#discussioncomment-20165622}{summary for general fixed layers}. We make no claim of priority.
 
-The proofs use the classical inputs specified above and standard analysis and probability. The Python example checks one finite assignment. This edition contains no Lean development. For the scope of the partial formal work and the checks accompanying this revision see \href{https://github.com/ZougeKanade/math/blob/v1.2.0/preprints/003-fixed-layers/Evidence.md}{Evidence and scope}.
+The Python example checks one finite assignment. The Lean proof of Theorem 2 obtains (20) from a formalized exceptional-set bound and uses the finite tests in the appendix. The \href{https://github.com/ZougeKanade/math/blob/v1.2.3/preprints/003-fixed-layers/lean/Verification.md}{verification record} identifies the external sources, the checks performed and their limits.
 
 \end{document}

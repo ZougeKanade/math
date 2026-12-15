@@ -36,12 +36,12 @@
 
 ## 两篇哥德巴赫相关预印本
 
-两篇均为第 1 版，提供纸面证明、中文摘要及可复算的 Python 程序。完整 Lean 形式化待补。两篇都没有解决二元哥德巴赫猜想。
+两篇均为第 1 版，提供纸面证明、中文摘要及可复算的 Python 程序。[v1.2.3](https://github.com/ZougeKanade/math/releases/tag/v1.2.3) 补入 003 两项主定理的 Lean 证明及核验报告。002 的形式化仍未完成。两篇都没有解决二元哥德巴赫猜想。
 
 | 编号 | 主要结论 | 阅读 |
 |---|---|---|
 | 002 | 在固定比例区间内，对每个充分大偶数给出陈氏表示的数量下界。补数可以是素数或两个互异素数之积，每个素因子都大于 $N^{0.27}$。 | [中文摘要](preprints/002-chen-windows/摘要.md) · [英文论文](preprints/002-chen-windows/Manuscript.md) · [核验范围](preprints/002-chen-windows/Evidence.md) |
-| 003 | 把所有有素数补数的源素数权重置零后，普通整除统计还能保持到什么程度？对任意固定的可调整层数，真实素数、连续模型与有限网格给出同一临界值。 | [中文摘要](preprints/003-fixed-layers/摘要.md) · [英文论文](preprints/003-fixed-layers/Manuscript.md) · [核验范围](preprints/003-fixed-layers/Evidence.md) |
+| 003 | 把所有有素数补数的源素数权重置零后，普通整除统计还能保持到什么程度？对任意固定的可调整层数，真实素数、连续模型与有限网格给出同一临界值。 | [中文摘要](preprints/003-fixed-layers/摘要.md) · [英文论文](preprints/003-fixed-layers/Manuscript.md) · [Lean 工程](preprints/003-fixed-layers/lean/README.md) · [核验报告](preprints/003-fixed-layers/lean/Verification.md) |
 
 ## 001 · 第一篇 · 用单位分数的子和逼近 1
 

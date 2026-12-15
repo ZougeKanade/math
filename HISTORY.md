@@ -1,5 +1,11 @@
 # Revision history
 
+## 2026-12-15 · v1.2.3
+
+Preprint 003 adds [Lean proofs of both main theorems](preprints/003-fixed-layers/lean/Paper003.lean), the [explicit reference bound](preprints/003-fixed-layers/lean/ReferenceCount.lean) and a [verification record](preprints/003-fixed-layers/lean/Verification.md). The web edition, PDF and Chinese summary update the verification notes and credits. The mathematical text remains at revision 1. Families 001 and 002 are unchanged.
+
+[Source and build guide](preprints/003-fixed-layers/lean/README.md) · [File hashes](preprints/003-fixed-layers/SHA256SUMS) · [Release](https://github.com/ZougeKanade/math/releases/tag/v1.2.3)
+
 ## 2026-12-13 · v1.2.2
 
 Family 001 adds [Part IV](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) on the deficit for arbitrary lists and [Part V](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) on simultaneous covering and separation. Part V, Corollary 3, proves the lower bound posed in Part III, (7.6). The original paper files of Parts I–III and the Lean snapshot for Part I are unchanged. The conjectured linear exponent remains open.

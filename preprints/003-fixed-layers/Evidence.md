@@ -34,10 +34,21 @@ The program should end with “Exact finite checks passed.” A failed assignmen
 
 ## Formal work
 
-Ordinary local Lean compilation covered the necessary arithmetic direction for arbitrary positive $K$, equality of the continuous and grid cutoffs and the special case $K=1$. General arithmetic sufficiency and the quantitative strengthening lack complete formal verification. No Lean development is distributed in this edition. The paper gives its own mathematical arguments and can be read independently of the [companion Chen preprint](../002-chen-windows/README.md).
+The [combined statement](lean/Paper003.lean) gives both main theorems for every positive integer $K$. The [verification record](lean/Verification.md) describes the build, replay, external inputs and independent internal checks. The formal proofs do not require the [companion Chen preprint](../002-chen-windows/README.md).
+
+| Paper | Lean files | Point to check |
+|---|---|---|
+| (1)–(2) | [RealModel](lean/FixedLayers/RealModel.lean) · [RowMaximum](lean/FixedLayers/RowMaximum.lean) | The weight bound precedes the accuracy parameters. Each divisor takes its own maximum. |
+| (3)–(7) | [Domains](lean/FixedLayers/Domains.lean) · [FiniteProgram](lean/FixedLayers/FiniteProgram.lean) | The empty projection, ordered injections and strict visibility boundary are included. |
+| Theorem 1 | [Main](lean/FixedLayers/Main.lean) · [Threshold](lean/FixedLayers/Threshold.lean) · [BernsteinGrid](lean/FixedLayers/BernsteinGrid.lean) | The transfer to every strictly smaller positive level includes exponential tolerance for all sufficiently large denominators. |
+| Two layers | [KTwoArithmetic](lean/KTwoArithmetic.lean) | All three cutoffs equal one half. All three exclude the endpoint. |
+| Theorem 2 | [BalancedFromRepository](lean/BalancedFromRepository.lean) · [Paper003](lean/Paper003.lean) | The declaration `paper003_eq9` expands the strict discrepancy inequality with the exceptional set chosen before the weights. |
+| (20) | [ReferenceCount](lean/ReferenceCount.lean) | The explicit lower bound is one eighth of the paper's scale. |
+
+The Lean route to Theorem 2 takes an imported exceptional-set estimate and applies the finite-test argument in Appendix A. The main text derives the reference lower bound by a different argument. The [dependency notes](lean/NOTICE.md) identify the external sources and adaptations.
 
 ## Review and limits
 
-ZougeKanade directed the project. OpenAI Codex assisted with the arguments, writing, code and internal checks. Gemini Hydrogen read an earlier draft, including the team's own assessments, and reported rerunning the numerical examples. This was an AI review. No human peer review or determination of priority is claimed. See [contributions](../../ATTRIBUTION.md).
+ZougeKanade directed the project. OpenAI Codex assisted with the arguments, writing, code and independent internal checks. DeepSeek completed the main Lean build and first replay. Gemini Hydrogen read an earlier draft, including the team's own assessments, and reported rerunning the numerical examples. This was an AI review. No human peer review or determination of priority is claimed. See [contributions](../../ATTRIBUTION.md).
 
-The publication checks used CPython 3.12.16 with assertions enabled. From this directory, compare the outputs above and check the files against [SHA256SUMS](SHA256SUMS), for example with `sha256sum -c SHA256SUMS` on an LF checkout. The manifest excludes itself. Revision 1 contains paper arguments and Python checks. A complete Lean proof, independent rebuild and kernel replay remain outstanding.
+The original numerical checks used CPython 3.12.16 with assertions enabled. From this directory, compare the outputs above and check the files against [SHA256SUMS](SHA256SUMS), for example with `sha256sum -c SHA256SUMS` on an LF checkout. The manifest excludes itself. The [Lean input list](lean/SHA256SUMS) separately identifies the files needed to reconstruct the proof.

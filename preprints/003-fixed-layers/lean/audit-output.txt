@@ -1,0 +1,238 @@
+=== FinalAudit.lean ===
+FixedLayers.fixed_layers (K : ℕ) (hK : 0 < K) : FixedLayers.MainResult K
+'FixedLayers.fixed_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.fixed_layers_programs (K : ℕ) (hK : 0 < K) :
+  FixedLayers.Below (FixedLayers.Arithmetic K) (FixedLayers.Continuum K) ∧
+    (∀ (θ : ℝ), FixedLayers.Programs K θ → FixedLayers.Continuum K θ) ∧
+      FixedLayers.Below (FixedLayers.Continuum K) (FixedLayers.Programs K) ∧
+        FixedLayers.Below (FixedLayers.Continuum K) (FixedLayers.Arithmetic K) ∧
+          FixedLayers.cutoff (FixedLayers.Arithmetic K) = FixedLayers.cutoff (FixedLayers.Continuum K) ∧
+            FixedLayers.cutoff (FixedLayers.Programs K) = FixedLayers.cutoff (FixedLayers.Continuum K) ∧
+              (∀ (θ : ℝ),
+                  0 < θ →
+                    θ < FixedLayers.cutoff (FixedLayers.Continuum K) →
+                      FixedLayers.Arithmetic K θ ∧ FixedLayers.Programs K θ ∧ FixedLayers.Continuum K θ) ∧
+                ∀ (θ : ℝ),
+                  FixedLayers.cutoff (FixedLayers.Continuum K) < θ →
+                    θ < 1 → ¬FixedLayers.Arithmetic K θ ∧ ¬FixedLayers.Programs K θ ∧ ¬FixedLayers.Continuum K θ
+'FixedLayers.fixed_layers_programs' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.arc_estimates {K : ℕ} (hK : 0 < K) : FixedLayers.ArcEstimates K
+'FixedLayers.arc_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Major.logSW : FixedLayers.Major.LogSW
+'FixedLayers.Major.logSW' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Transfer.Minor.vaughan_proved : FixedLayers.Transfer.Minor.VaughanInput
+'FixedLayers.Transfer.Minor.vaughan_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Transfer.Minor.spacing_proved : FixedLayers.Transfer.Minor.SpacingInput
+'FixedLayers.Transfer.Minor.spacing_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.continuum_grid_exp {K : ℕ} {α β : ℝ} (hc : FixedLayers.Continuum K α) (hβ : 0 < β) (hlt : β < α) :
+  ∃ η C,
+    0 < η ∧
+      0 < C ∧ ∃ c, 0 < c ∧ ∀ᶠ (n : ℕ) in Filter.atTop, ∃ z, FixedLayers.GridData K n (↑η) (↑C) β (Real.exp (-c * ↑n)) z
+'FixedLayers.continuum_grid_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.prescribed_below {K : ℕ} (hK : 0 < K) {θ : ℝ} (hp : 0 < θ)
+  (hlt : θ < FixedLayers.cutoff (FixedLayers.Continuum K)) : FixedLayers.Prescribed K θ
+'FixedLayers.prescribed_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Prescribed (K : ℕ) (θ : ℝ) : Prop
+FixedLayers.both_below {K : ℕ} {θ : ℝ} (hp : 0 < θ) (hlt : θ < FixedLayers.cutoff (FixedLayers.Continuum K)) :
+  FixedLayers.Continuum K θ ∧ FixedLayers.Grid K θ
+'FixedLayers.both_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.continuum_arithmetic {K : ℕ} (hK : 0 < K) :
+  FixedLayers.Below (FixedLayers.Continuum K) (FixedLayers.Arithmetic K)
+'FixedLayers.continuum_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.no_grid_one (θ : ℝ) : ¬FixedLayers.Grid 1 θ
+'FixedLayers.no_grid_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.no_continuum_one (θ : ℝ) : ¬FixedLayers.Continuum 1 θ
+'FixedLayers.no_continuum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.main_one : FixedLayers.MainResult 1
+'FixedLayers.main_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.arithmetic_grid {K : ℕ} (hK : 0 < K) : FixedLayers.Below (FixedLayers.Arithmetic K) (FixedLayers.Grid K)
+'FixedLayers.arithmetic_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.arithmetic_continuum {K : ℕ} (hK : 0 < K) :
+  FixedLayers.Below (FixedLayers.Arithmetic K) (FixedLayers.Continuum K)
+'FixedLayers.arithmetic_continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.impossible_above {K : ℕ} (hK : 0 < K) {θ : ℝ} (h : FixedLayers.cutoff (FixedLayers.Continuum K) < θ) :
+  ¬FixedLayers.Arithmetic K θ
+'FixedLayers.impossible_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.main_two_endpoint_full :
+  FixedLayers.cutoff (FixedLayers.Continuum 2) = 1 / 2 ∧
+    FixedLayers.cutoff (FixedLayers.Grid 2) = 1 / 2 ∧
+      FixedLayers.cutoff (FixedLayers.Arithmetic 2) = 1 / 2 ∧
+        ¬FixedLayers.Continuum 2 (1 / 2) ∧ ¬FixedLayers.Grid 2 (1 / 2) ∧ ¬FixedLayers.Arithmetic 2 (1 / 2)
+'FixedLayers.main_two_endpoint_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.cutoff_two_continuum : FixedLayers.cutoff (FixedLayers.Continuum 2) = 1 / 2
+'FixedLayers.cutoff_two_continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.cutoff_two_grid : FixedLayers.cutoff (FixedLayers.Grid 2) = 1 / 2
+'FixedLayers.cutoff_two_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.cutoff_two_arithmetic : FixedLayers.cutoff (FixedLayers.Arithmetic 2) = 1 / 2
+'FixedLayers.cutoff_two_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.not_continuum_two_half : ¬FixedLayers.Continuum 2 (1 / 2)
+'FixedLayers.not_continuum_two_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.not_grid_two_half : ¬FixedLayers.Grid 2 (1 / 2)
+'FixedLayers.not_grid_two_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Empirical.not_arithmetic_two_half : ¬FixedLayers.Arithmetic 2 (1 / 2)
+'FixedLayers.Empirical.not_arithmetic_two_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.fixed_layers_quantitative (K : ℕ) (hK : 0 < K) : FixedLayers.QuantitativeObstruction K
+'FixedLayers.fixed_layers_quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.QuantitativeObstruction (K : ℕ) : Prop
+FixedLayers.TypicalLoss (K : ℕ) (θ : ℝ) : Prop
+FixedLayers.failure_iff_strict {N D Q : ℕ} {w : ℕ → ℝ} {R : ℝ} :
+  ¬FixedLayers.RowsAt N D Q w R ↔ R < FixedLayers.discrepancy N D Q w
+'FixedLayers.failure_iff_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.rowsAt_iff {N D Q : ℕ} {w : ℕ → ℝ} {R : ℝ} :
+  FixedLayers.RowsAt N D Q w R ↔ FixedLayers.discrepancy N D Q w ≤ R
+'FixedLayers.rowsAt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.prime_source_iff (K N D Q : ℕ) (C R : ℝ) :
+  (∃ w, FixedLayers.Admissible K N C w ∧ FixedLayers.RowsAt N D Q w R) ↔
+    ∃ v,
+      FixedLayers.Admissible K N C (FixedLayers.extendWeight v) ∧
+        FixedLayers.discrepancy N D Q (FixedLayers.extendWeight v) ≤ R
+'FixedLayers.prime_source_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.goldbachScale (N : ℕ) : ℝ
+FixedLayers.singularSeries (N : ℕ) : ℝ
+FixedLayers.Series.converges : HasProd (fun p ↦ 1 - FixedLayers.Series.loss p) FixedLayers.Series.twin
+'FixedLayers.Series.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Series.positive : 0 < FixedLayers.Series.twin
+'FixedLayers.Series.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Series.scale_lower :
+  ∀ᶠ (Y : ℝ) in Filter.atTop,
+    ∀ N ∈ FixedLayers.targets Y, FixedLayers.Series.twin / 2 * Y / Real.log Y ^ 2 ≤ FixedLayers.goldbachScale N
+'FixedLayers.Series.scale_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Calibration.FullLower : Prop
+FixedLayers.full_lower_from_repository : FixedLayers.Calibration.FullLower
+'FixedLayers.full_lower_from_repository' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Balanced.Input : Prop
+FixedLayers.balanced_from_repository : FixedLayers.Balanced.Input
+'FixedLayers.balanced_from_repository' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Balanced.full_lower (h : FixedLayers.Balanced.Input) : FixedLayers.Calibration.FullLower
+'FixedLayers.Balanced.full_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Calibration.lower_reference (h : FixedLayers.Calibration.FullLower) : FixedLayers.Calibration.LowerReference
+'FixedLayers.Calibration.lower_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Calibration.reference_of_lower {K : ℕ} (hK : 0 < K) (ha : FixedLayers.ArcEstimates K)
+  (hl : FixedLayers.Calibration.LowerReference) : FixedLayers.Obstruction.TypicalReference K
+'FixedLayers.Calibration.reference_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Obstruction.finite_obstruction {K : ℕ} {η α : ℝ} (hK : 0 < K) (hη : 0 < η) (hη1 : η ≤ 1) (hu : α < 1)
+  (hc : FixedLayers.cutoff (FixedLayers.Continuum K) < α) (M : ℝ) (C : ℚ) (hC : 0 < C) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ∀ (d : FixedLayers.Obstruction.Sample), ¬FixedLayers.Obstruction.Pass K n η α M (↑C) d
+'FixedLayers.Obstruction.finite_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Obstruction.loss_of_reference {K : ℕ} (hK : 0 < K) (ref : FixedLayers.Obstruction.TypicalReference K) :
+  FixedLayers.QuantitativeObstruction K
+'FixedLayers.Obstruction.loss_of_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Calibration.quantitative_of_lower {K : ℕ} (hK : 0 < K) (ha : FixedLayers.ArcEstimates K)
+  (hl : FixedLayers.Calibration.LowerReference) : FixedLayers.QuantitativeObstruction K
+'FixedLayers.Calibration.quantitative_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Balanced.quantitative_of_input {K : ℕ} (hK : 0 < K) (ha : FixedLayers.ArcEstimates K)
+  (h : FixedLayers.Balanced.Input) : FixedLayers.QuantitativeObstruction K
+'FixedLayers.Balanced.quantitative_of_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Calibration.quantitative_of_rough {K : ℕ} (hK : 0 < K) (ha : FixedLayers.ArcEstimates K)
+  (ha₂ : FixedLayers.ArcEstimates 2) (hl : FixedLayers.Calibration.RoughTwoLower) :
+  FixedLayers.QuantitativeObstruction K
+'FixedLayers.Calibration.quantitative_of_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Calibration.RoughTwoLower : Prop
+FixedLayers.Weak.pair_obstruction {K : ℕ} {θ C : ℝ} (hk : 0 < K) (hθ : FixedLayers.cutoff (FixedLayers.Continuum K) < θ)
+  (hu : θ < 1) (hc : 0 < C) :
+  ∃ δ,
+    0 < δ ∧
+      ∀ᶠ (Y : ℝ) in Filter.atTop,
+        δ * Y ^ 2 / Real.log Y ^ 2 ≤ FixedLayers.Weak.dropped Y (FixedLayers.Weak.bad K θ C δ Y)
+'FixedLayers.Weak.pair_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Weak.target_obstruction {K : ℕ} {θ C : ℝ} (hk : 0 < K)
+  (hθ : FixedLayers.cutoff (FixedLayers.Continuum K) < θ) (hu : θ < 1) (hc : 0 < C) :
+  ∃ δ, 0 < δ ∧ ∀ᶠ (Y : ℝ) in Filter.atTop, δ * Y / Real.log Y ≤ ↑(FixedLayers.Weak.bad K θ C δ Y).card
+'FixedLayers.Weak.target_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Density.second_moment (L : ℕ) :
+  ∑ n ∈ Finset.Ioc 0 L, FixedLayers.Density.factor n ^ 2 ≤ ↑L * FixedLayers.Density.momentConstant
+'FixedLayers.Density.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Density.positive_of_sieve (hs : FixedLayers.Density.SieveUpper) {K : ℕ} {θ C : ℝ} (hk : 0 < K)
+  (hθ : FixedLayers.cutoff (FixedLayers.Continuum K) < θ) (hu : θ < 1) (hc : 0 < C) :
+  FixedLayers.Density.PositiveLoss K θ C
+'FixedLayers.Density.positive_of_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Density.positive_proportion {K : ℕ} {θ C : ℝ} (hk : 0 < K)
+  (hθ : FixedLayers.cutoff (FixedLayers.Continuum K) < θ) (hu : θ < 1) (hc : 0 < C) :
+  FixedLayers.Density.PositiveLoss K θ C
+'FixedLayers.Density.positive_proportion' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Density.sieve_from_repository : FixedLayers.Density.SieveUpper
+'FixedLayers.Density.sieve_from_repository' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedLayers.Density.SieveUpper : Prop
+Conjectures.Goldbach.CentralSieveUpper :
+  have w := fun p ↦ if Nat.Prime p then Real.log ↑p else 0;
+  have C := fun n ↦ ∑ p ∈ Finset.range (n + 1) with n ≤ 3 * p ∧ 3 * p ≤ 2 * n, w p * w (n - p);
+  have S := fun n ↦ ∏ p ∈ n.primeFactors with 2 < p, (1 + 1 / (↑p - 2));
+  ∃ K, 0 < K ∧ ∃ X, ∀ n ≥ X, Even n → C n ≤ K * ↑n * S n
+'Conjectures.Goldbach.CentralSieveUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Goldbach.BalancedRoughSmallFactorException :
+  let eta := 1 / (1 + Real.exp 1);
+  let kappa := 27 / 50000;
+  have tau := 1 / 100000;
+  have J := Real.log (25027 / 24973);
+  have C₂ := ∏' (ell : Nat.Primes), if 2 < ↑ell then 1 - 1 / (↑↑ell - 1) ^ 2 else 1;
+  have H := fun N ↦ (C₂ * ∏ ell ∈ N.primeFactors with 2 < ell, (↑ell - 1) / (↑ell - 2)) * ↑N / Real.log ↑N ^ 2;
+  let R := fun X ↦ ⌊↑X ^ (1 / 2 - kappa)⌋₊;
+  have P := fun N ↦ ↑{p ∈ Finset.range (N + 1) | Nat.Prime p ∧ Nat.Prime (N - p)}.card;
+  have Qsmall := fun X N ↦
+    ↑{p ∈ Finset.range (N + 1) |
+          Nat.Prime p ∧ ∃ r q, Nat.Prime r ∧ Nat.Prime q ∧ r ≤ q ∧ r * q = N - p ∧ ↑r ≥ ↑(N - p) ^ eta ∧ r ≤ R X}.card;
+  ∃ delta C,
+    0 < delta ∧
+      delta < 1 ∧
+        0 < C ∧
+          ∃ X₀,
+            ∀ X ≥ X₀,
+              ↑{N ∈ Finset.Ioc X (2 * X) | Even N ∧ Qsmall X N - P N + 2 * J * H N > tau * H N}.card ≤
+                C * ↑X ^ (1 - delta)
+'Conjectures.Goldbach.BalancedRoughSmallFactorException' depends on axioms: [propext, Classical.choice, Quot.sound]
+New.grh : DirichletLNonvanishingRightOfHalf
+'New.grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+New.zeros_on_line (h : DirichletLNonvanishingRightOfHalf) : DirichletLZerosOnLine
+'New.zeros_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+New.zeta_zeros_on_line (h : DirichletLNonvanishingRightOfHalf) : RiemannZetaZerosOnLine
+'New.zeta_zeros_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+LFunction_eq_zero_re : DirichletLZerosOnLine
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+riemannHypothesis : RiemannHypothesis
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf
+'LFunction_ne_zero_of_half_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Paper003.lean ===
+FixedLayers.paper003 (K : ℕ) (hK : 0 < K) : FixedLayers.MainResult K ∧ FixedLayers.QuantitativeObstruction K
+FixedLayers.paper003_eq9 (K : ℕ) (hK : 0 < K) (θ : ℝ) (hθ : FixedLayers.cutoff (FixedLayers.Continuum K) < θ)
+  (hu : θ < 1) (C : ℝ) (hC : 0 < C) :
+  ∃ c,
+    0 < c ∧
+      ∀ (J : ℝ),
+        0 < J →
+          ∃ A,
+            0 < A ∧
+              ∀ᶠ (Y : ℝ) in atTop,
+                ∃ S,
+                  ↑S.card ≤ A * Y / Real.log Y ^ J ∧
+                    ∀ N ∈ FixedLayers.targets Y,
+                      N ∉ S →
+                        ∀ (w : ℕ → ℝ),
+                          FixedLayers.Admissible K N C w →
+                            c * FixedLayers.goldbachScale N < FixedLayers.discrepancy N (FixedLayers.level N θ) 1 w
+'FixedLayers.paper003' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.paper003_eq9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.continuum_grid_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.fixed_layers_programs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.prescribed_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.main_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.main_two_endpoint_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.full_lower_from_repository' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.Density.positive_proportion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.BalancedRoughSmallFactorException' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== ReferenceCount.lean ===
+FixedLayers.PaperCheck.reference_eighth (J : ℝ) (_hJ : 0 < J) :
+  FixedLayers.Typically J fun x N ↦ FixedLayers.goldbachScale N / 8 ≤ FixedLayers.Calibration.pairs N Set.univ
+'FixedLayers.PaperCheck.reference_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.Prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.QuantitativeObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.TypicalLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.goldbachScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.singularSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.Calibration.FullLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.Balanced.Input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.Calibration.RoughTwoLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedLayers.Density.SieveUpper' depends on axioms: [propext, Classical.choice, Quot.sound]

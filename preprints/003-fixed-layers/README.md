@@ -6,11 +6,13 @@
 
 **Project**  Zouge Mathematics
 
-**AI research contributor**  OpenAI Codex
+**AI research contributors**  OpenAI Codex and DeepSeek
 
 **External AI reading of an earlier draft**  Gemini Hydrogen
 
-Preprint · Revision 1 · 6 December 2026 · Paper proof with Python checks. Full Lean verification is pending. No human peer review has been reported.
+Preprint · Revision 1 · 6 December 2026 · [Lean supplement v1.2.3](https://github.com/ZougeKanade/math/releases/tag/v1.2.3) · 15 December 2026
+
+**Both main theorems have Lean 4 proofs.** [Read the two statements](lean/Paper003.lean) · [Inspect the verification record](lean/Verification.md) · [Reproduce the checks](lean/README.md). Human peer review remains pending.
 
 [Manuscript](Manuscript.md) · [中文摘要](摘要.md) · [Evidence and scope](Evidence.md)
 
@@ -30,7 +32,7 @@ The three descriptions need only agree on the supremum. A single finite program 
 
 ## Reproduction
 
-Run from this directory with the Python 3.12 standard library, assertions enabled. The [evidence record](Evidence.md) gives expected values and explains which claims the calculations test. [SHA256SUMS](SHA256SUMS) identifies the files in this edition using LF line endings.
+The [Lean guide](lean/README.md) covers the formal proofs and their external dependencies. To check the separate grid example, run the command below from this directory with Python 3.12 and assertions enabled. The [evidence record](Evidence.md) gives the expected values. [SHA256SUMS](SHA256SUMS) identifies the files in this edition using LF line endings.
 
 ~~~sh
 python -B certificates/grid.py
@@ -38,7 +40,7 @@ python -B certificates/grid.py
 
 ## Suggested citation
 
-ZougeKanade. *Three Characterizations of the Divisibility Level for Prime Reweighting on Finitely Many Factor Layers*. Zouge Mathematics, preprint 003, revision 1, 6 December 2026. [Typeset collection v1.2.0](https://github.com/ZougeKanade/math/releases/tag/v1.2.0).
+ZougeKanade. *Three Characterizations of the Divisibility Level for Prime Reweighting on Finitely Many Factor Layers*. Zouge Mathematics, preprint 003, revision 1, 6 December 2026. [Lean supplement and updated verification notes, v1.2.3](https://github.com/ZougeKanade/math/releases/tag/v1.2.3), 15 December 2026.
 
 For corrections, cite the equation, file and revision. See [contributions](../../ATTRIBUTION.md), [licenses](../../LICENSE.md) and the [catalogue](../../CONTENTS.md).
 

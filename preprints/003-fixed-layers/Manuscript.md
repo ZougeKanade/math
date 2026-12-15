@@ -6,11 +6,11 @@
 
 **Project**  Zouge Mathematics (project name only, no institutional affiliation implied)
 
-**AI research contributors**  OpenAI Codex
+**AI research contributors**  OpenAI Codex and DeepSeek
 
 **External AI reading of an earlier draft**  Gemini Hydrogen
 
-Preprint · Revision 1 · 6 December 2026
+Preprint · Revision 1 · 6 December 2026 · Lean supplement added 15 December 2026
 
 ## Abstract
 
@@ -18,7 +18,7 @@ Fix a positive integer $K$. For an even target $N$, give each prime $`p \lt  N`$
 
 We prove that the supremum of the feasible levels equals the supremum in each of two other problems. One asks for bounded densities on positive simplices with prescribed signs, support and vanishing marginal sums. The other asks for feasibility along infinitely many denominators in a family of finite linear programs. Multinomial sampling and Dirichlet smoothing preserve the coefficient bounds in opposite directions. Below the common supremum, the resulting weights work on the actual primes. Above it, even interval tests without progressions force a positive fraction of the natural two-prime scale in error, for each fixed weight bound and almost all even targets in a quantitative sense. The argument does not decide attainment at the supremum in general.
 
-This preprint presents paper proofs. Neither main theorem has a complete Lean verification. The manuscript has not undergone human peer review. See [Evidence and scope](Evidence.md).
+Lean 4 proofs of both main theorems accompany this paper. Human peer review remains pending. See the [Lean statements](lean/Paper003.lean) and [verification record](lean/Verification.md).
 
 ## 1. The three problems
 
@@ -474,8 +474,8 @@ Finally $S(N)\le S(N)^2/T$ when $`S(N) \gt  T`$, so those targets cost $O(Y^2/(T
 
 ## Human and AI Contributions
 
-ZougeKanade initiated and directed the project, chose its scope and decided to release the paper. AI agents working in OpenAI Codex developed mathematical arguments, compared sources, drafted and revised the text, wrote code and carried out internal checks. Gemini Hydrogen read an earlier draft and had access to the project's own assessments. This manuscript has not undergone human peer review.
+ZougeKanade directed the project and decided to publish the results. OpenAI Codex assisted with the proofs, writing, formalization and internal review. DeepSeek completed the Lean build and ran the first kernel replay. A separate Codex review checked the statements and rebuilt the local proof files. Gemini Hydrogen read an earlier draft.
 
 Earlier project discussions presented the [three- and four-layer cases](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/8238#discussioncomment-20165160) and a [summary for general fixed layers](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/8238#discussioncomment-20165622). We make no claim of priority.
 
-The proofs use the classical inputs specified above and standard analysis and probability. The Python example checks one finite assignment. This edition contains no Lean development. For the scope of the partial formal work and the checks accompanying this revision see [Evidence and scope](Evidence.md).
+The Python example checks one finite assignment. The Lean proof of Theorem 2 obtains (20) from a formalized exceptional-set bound and uses the finite tests in the appendix. The [verification record](lean/Verification.md) identifies the external sources, the checks performed and their limits.

@@ -22,6 +22,6 @@ ZougeKanade is the sole named author. Zouge Mathematics is the project name. Zou
 
 The [Chen paper](preprints/002-chen-windows/Manuscript.md) draws on the sieve and dispersion literature, particularly Lichtman's distribution results and the work cited on roughness in Chen representations. The [fixed-layer paper](preprints/003-fixed-layers/Manuscript.md) discusses the relation to Ford and Maynard and the return from continuous projections to weights on actual primes. Citations imply no endorsement.
 
-The two preprints include original Python checks. Neither includes a Lean proof. Their evidence notes distinguish numerical checks, paper arguments and partial local formalization. See [002](preprints/002-chen-windows/Evidence.md) and [003](preprints/003-fixed-layers/Evidence.md).
+Both papers include original Python checks. The [003 supplement](preprints/003-fixed-layers/lean/README.md) supplies Lean proofs of both main theorems. OpenAI Codex assisted with formalization, statement comparison and the separate internal rebuild. DeepSeek completed the dependency integration, compilation and initial kernel replay. The [source notes](preprints/003-fixed-layers/lean/NOTICE.md) credit the external proof authors. See [002 evidence](preprints/002-chen-windows/Evidence.md) and the [003 verification record](preprints/003-fixed-layers/lean/Verification.md) for the scope of each check.
 
 ZougeKanade releases original prose under CC BY 4.0 and original code under Apache 2.0. See [licenses and third-party notices](LICENSE.md).

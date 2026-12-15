@@ -1,0 +1,24 @@
+Third-party analytic proofs
+
+The files named MajorUp* and MinorUp* that carry an adaptation notice
+use portions of the following Apache License 2.0 source.
+
+CGandGameEngineLearner/goldbach-proofs, PR #3526
+lean/Conjectures/Goldbach/VinogradovPolylogMinorSaving.lean
+Pinned revision 7ff1f73a8d6b9089013ddb1ccc56f57ffdef4d96
+Git blob 54dd54e9d8fd59100c5bb3825ed6c3c4f7c74534
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/7ff1f73a8d6b9089013ddb1ccc56f57ffdef4d96/lean/Conjectures/Goldbach/VinogradovPolylogMinorSaving.lean
+
+The prime progression proof credits DFQDZZ, goldbach-proofs PR #316,
+revision e4ab24712555ae8c2c926adf19d368a9fb392c35. The analytic material
+in OAI.LargePrimeGaps was selected and adapted upstream from OpenAI,
+openai/math, lean/OAI/NumberTheory/PrimeGaps, at revision
+f5702854040e97fa7675c21ba37a9608f5f92dd3. Both are under Apache 2.0.
+
+The Vaughan estimate and supporting material were adapted upstream from
+OpenAI, openai/math, lean/OAI/NumberTheory/EgyptianFractions, at revision
+3344da59991ed94f9ba711217b29c1d760badfa6, under Apache 2.0.
+
+The fixed-layer project selects portions, changes imports and module
+boundaries and adapts proofs and interfaces as indicated in the files.
+See LICENSE.upstream for the license. No endorsement is implied.

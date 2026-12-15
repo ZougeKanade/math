@@ -45,8 +45,10 @@ Analytic number theory · Chen representations in fixed intervals. Three explici
 
 ## 003 · Three Characterizations of the Divisibility Level for Prime Reweighting on Finitely Many Factor Layers
 
-ZougeKanade · Revision 1 · Paper preprint · Full Lean verification pending
+ZougeKanade · Revision 1 · Both main theorems formalized in Lean · [v1.2.3](https://github.com/ZougeKanade/math/releases/tag/v1.2.3)
 
 Sieve theory · A threshold for bounded changes on finitely many factor layers. Two theorems and an exact grid example.
+
+[Lean statements](preprints/003-fixed-layers/lean/Paper003.lean) · [Verification](preprints/003-fixed-layers/lean/Verification.md) · [Reproduction](preprints/003-fixed-layers/lean/README.md) · [Input hashes](preprints/003-fixed-layers/lean/SHA256SUMS)
 
 [PDF](preprints/003-fixed-layers/Manuscript.pdf) · [LaTeX](preprints/003-fixed-layers/Manuscript.tex) · [Web](preprints/003-fixed-layers/Manuscript.md) · [中文摘要](preprints/003-fixed-layers/摘要.md) · [Evidence](preprints/003-fixed-layers/Evidence.md) · [Reproduction and citation](preprints/003-fixed-layers/README.md#suggested-citation) · [File hashes](preprints/003-fixed-layers/SHA256SUMS)

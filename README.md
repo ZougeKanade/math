@@ -32,12 +32,12 @@ Parts II–V give paper proofs. The Lean evidence for family 001 covers Part I o
 
 ## Preprints on Goldbach representations
 
-The two December preprints give paper proofs and reproducible numerical checks. Full Lean verification is pending for both. The binary Goldbach conjecture remains open in this work.
+Both preprints include paper proofs and reproducible numerical checks. [Release v1.2.3](https://github.com/ZougeKanade/math/releases/tag/v1.2.3) adds Lean proofs of both main theorems of 003. Formal verification of 002 remains incomplete. The binary Goldbach conjecture remains open in this work.
 
 | Preprint | Question and result | Checks |
 |---|---|---|
 | [002 · Chen representations](preprints/002-chen-windows/README.md) | For every sufficiently large even target, how large can we require the factors of the complementary summand to be? A fixed interval admits a quantitative lower bound at exponent $0.27$. | [Rational bounds and analytic inputs](preprints/002-chen-windows/Evidence.md) |
-| [003 · Prime reweighting](preprints/003-fixed-layers/README.md) | Can divisibility tests detect deletion of every prime partner? For any fixed number of adjustable factor layers, three problems give the same threshold. | [Proof map and finite example](preprints/003-fixed-layers/Evidence.md) |
+| [003 · Prime reweighting](preprints/003-fixed-layers/README.md) | Can divisibility tests detect deletion of every prime partner? For any fixed number of adjustable factor layers, three problems give the same threshold. | [Proof map](preprints/003-fixed-layers/Evidence.md) · [Lean](preprints/003-fixed-layers/lean/README.md) · [Verification](preprints/003-fixed-layers/lean/Verification.md) |
 
 ## Part I · How closely can reciprocal subsums approach one?
 
