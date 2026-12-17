@@ -2,7 +2,9 @@
 
 **Revised draft · 12 December 2026** · [Paper](Manuscript.md) · [PDF](Manuscript.pdf) · [Source](Manuscript.tex) · [中文摘要](摘要.md)
 
-The paper gives mathematical arguments for the following statements. No new Lean proofs accompany this draft. The earlier [001 release](https://github.com/ZougeKanade/math/tree/v1.0.0/preprints/001-reciprocal-subsums) documents its own verification scope.
+**Lean supplement · 17 December 2026.** The [Lean proofs](lean/README.md) cover all three statements below, including the failure-sequence equivalence in Corollary 1.2. See the [verification record](../Verification.md). References in the paper to the status of formalization describe the 12 December draft.
+
+The table maps the paper proofs to their precise scope. The earlier [001 release](https://github.com/ZougeKanade/math/tree/v1.0.0/preprints/001-reciprocal-subsums) documents its own verification scope.
 
 | Statement | Where to check the proof | Scope |
 |---|---|---|
@@ -20,7 +22,7 @@ The remaining question is a linear bound on the restricted range of primes in Co
 
 ## What was checked
 
-An external AI system reviewed the previous draft in two stages. It first saw the unsigned mathematical text and supporting material from Part I. It then received the attributed source, selected earlier arguments, internal comments and literature comparisons. One combined report was returned. The original drafting team rechecked the disputed points and prepared this revision. The report concerns the earlier draft. Human peer review remains outstanding. No new Lean proof is included.
+An external AI system reviewed the previous draft in two stages. It first saw the unsigned mathematical text and supporting material from Part I. It then received the attributed source, selected earlier arguments, internal comments and literature comparisons. One combined report was returned. The original drafting team rechecked the disputed points and prepared this revision. The report concerns the earlier draft. Human peer review remains outstanding.
 
 The [revision record](../Changes.md) describes the changes. This file records document checks separately from the mathematical review.
 

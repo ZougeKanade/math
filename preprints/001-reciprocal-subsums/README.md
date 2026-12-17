@@ -4,7 +4,7 @@
 
 [Part IV · A power improvement](companions/Part-IV/Manuscript.pdf) · [Part V · Short samples](companions/Part-V/Manuscript.pdf) · [Review and scope](companions/Review-IV-V.md) · [Continue the discussion](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217)
 
-The citation, mathematical results and Lean evidence below refer to Part I. The companions are separate paper preprints.
+The citation, mathematical results and Lean evidence below refer to Part I. See the separate Lean supplements for [Part II](companions/Part-II/lean/README.md) and [Part III](companions/Part-III/lean/README.md) and their [verification record](companions/Verification.md).
 
 **Author**  ZougeKanade
 

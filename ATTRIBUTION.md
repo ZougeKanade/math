@@ -8,7 +8,9 @@ Family 001 builds on Samuel Korsky’s compression, grouping and Fourier methods
 
 ### Family 001 · Companion papers
 
-ZougeKanade is the sole named author of Parts II and III. OpenAI Codex agents developed the arguments, examined counterexamples, compared sources, and drafted and revised both texts. A separate two-stage external AI reading of the preceding companion drafts informed these revisions. See the [review disclosure](preprints/001-reciprocal-subsums/companions/Changes.md) and the scope records for [Part II](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) and [Part III](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md). The existing Lean snapshot applies to Part I.
+ZougeKanade is the sole named author of Parts II and III. OpenAI Codex agents developed the arguments, examined counterexamples, compared sources, and drafted and revised both texts. A separate two-stage external AI reading of the preceding companion drafts informed these revisions. See the [review disclosure](preprints/001-reciprocal-subsums/companions/Changes.md) and the scope records for [Part II](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) and [Part III](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md).
+
+DeepSeek developed the [Lean supplement for Part II](preprints/001-reciprocal-subsums/companions/Part-II/lean/README.md) through DeepSeek Harness. DeepSeek V4.1 Flash 1214 developed the [Part III supplement](preprints/001-reciprocal-subsums/companions/Part-III/lean/README.md) through OpenCode Go. OpenAI Codex coordinated the work, checked the scope and prepared the [verification materials](preprints/001-reciprocal-subsums/companions/Verification.md). Both supplements use the original Part I snapshot.
 
 ### Family 001 · Parts IV and V
 

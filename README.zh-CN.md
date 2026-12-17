@@ -19,8 +19,8 @@
 | 论文 | 阅读与下载 |
 |---|---|
 | [001 · I · 单位分数子集和](preprints/001-reciprocal-subsums/README.md) | [PDF](preprints/001-reciprocal-subsums/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/Manuscript.md) |
-| [001 · II · 更窄的素数分母归约](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-II/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) |
-| [001 · III · 允许删列的逼近与分离](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-III/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md) |
+| [001 · II · 更窄的素数分母归约](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-II/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-II/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-II/Evidence.md) · [Lean](preprints/001-reciprocal-subsums/companions/Part-II/lean/README.md) |
+| [001 · III · 允许删列的逼近与分离](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-III/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md) · [Lean](preprints/001-reciprocal-subsums/companions/Part-III/lean/README.md) |
 | [001 · IV · 一般误差界的幂次改进](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-IV/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-IV/Evidence.md) |
 | [001 · V · 素数短样本的覆盖与分离](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-V/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-V/Evidence.md) |
 | [002 · 陈氏表示](preprints/002-chen-windows/README.md) | [PDF](preprints/002-chen-windows/Manuscript.pdf) · [LaTeX](preprints/002-chen-windows/Manuscript.tex) · [网页版](preprints/002-chen-windows/Manuscript.md) |
@@ -32,7 +32,7 @@
 
 [系列导读](preprints/001-reciprocal-subsums/companions/README.md) · [中文研究说明](preprints/001-reciprocal-subsums/companions/研究说明.md) · [本次修订与核验](preprints/001-reciprocal-subsums/companions/Review-IV-V.md) · [前两篇续稿的修订](preprints/001-reciprocal-subsums/companions/Changes.md)
 
-第二至五篇提供纸面证明。第一篇的 Lean 核验只覆盖原有声明。
+[新增的 Lean 证明与核验记录](preprints/001-reciprocal-subsums/companions/Verification.md)覆盖第二篇的定理 1.1、推论 1.2、定理 1.3，以及第三篇的定理 1–4。第三篇命题 7.1 的几何估计（7.2）和（7.3）仍待形式化。第四、五篇有纸面证明。
 
 ## 两篇哥德巴赫相关预印本
 

@@ -22,4 +22,4 @@ The two papers circulated together for an external AI reading in two stages. A s
 
 ## Earlier version and formal evidence
 
-The [first paper and its Lean snapshot](https://github.com/ZougeKanade/math/tree/v1.0.0/preprints/001-reciprocal-subsums) remain unchanged. The present revision contains no new formalization. The external report assessed the preceding drafts. It supplies no priority certification or proof of the original problem.
+The [first paper and its Lean snapshot](https://github.com/ZougeKanade/math/tree/v1.0.0/preprints/001-reciprocal-subsums) remain unchanged. The 12 December manuscripts predate the [Lean supplements](Verification.md). The external report assessed the preceding drafts. It supplies no priority certification or proof of the original problem.

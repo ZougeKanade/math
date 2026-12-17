@@ -10,13 +10,13 @@
 
 A linear mass bound for a prime tail narrows the interval left by Part I, Theorem B. The reduction works in both directions and preserves failure witnesses whose mass divided by the scale tends to infinity. A separate theorem treats a fixed number of iterations on a range of cutoffs.
 
-[Paper](Part-II/Manuscript.md) · [PDF](Part-II/Manuscript.pdf) · [Source](Part-II/Manuscript.tex) · [中文摘要](Part-II/摘要.md) · [Proof scope](Part-II/Evidence.md)
+[Paper](Part-II/Manuscript.md) · [PDF](Part-II/Manuscript.pdf) · [Source](Part-II/Manuscript.tex) · [中文摘要](Part-II/摘要.md) · [Proof scope](Part-II/Evidence.md) · [Lean](Part-II/lean/README.md)
 
 ## Part III · Robust Approximation and Separation of Reciprocal Subsums over Primes
 
 One ordering works simultaneously for a range of prefix lengths, every allowed deletion set and every target in a compact interval. The paper also gives a uniform concentration bound, a separated product of arithmetic progressions and a simultaneous guarantee on small subsets of coordinates with consecutive coefficients. Section 7 posed the counting problem (7.6). Part V gives a proof under the original coordinate restriction.
 
-[Paper](Part-III/Manuscript.md) · [PDF](Part-III/Manuscript.pdf) · [Source](Part-III/Manuscript.tex) · [中文摘要](Part-III/摘要.md) · [Proof scope](Part-III/Evidence.md)
+[Paper](Part-III/Manuscript.md) · [PDF](Part-III/Manuscript.pdf) · [Source](Part-III/Manuscript.tex) · [中文摘要](Part-III/摘要.md) · [Proof scope](Part-III/Evidence.md) · [Lean](Part-III/lean/README.md)
 
 ## Part IV · A Power Improvement for Reciprocal Subsums Approaching One from Below
 
@@ -36,4 +36,4 @@ The full conjecture asks for a linear exponent in the total mass. Parts I–II r
 
 We welcome independent checks and further results from individuals and teams in [our discussion of problem 312](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217). Please give the part, theorem or step and [release](https://github.com/ZougeKanade/math/releases/tag/v1.2.2) that your work builds on. See [citation and reuse](../../../LICENSE.md).
 
-Each companion has its own bibliography and local numbering. Compile its source with `tectonic Manuscript.tex`. Parts II–V have paper proofs without Lean formalizations or human peer review. See the [original verification record for Part I](../lean/Verification.md).
+Each companion has its own bibliography and local numbering. Compile its source with `tectonic Manuscript.tex`. The [Lean supplements](Verification.md) cover the main results of Parts II and III. The geometric input to Part III, Proposition 7.1 remains to be formalized. Parts IV and V have paper proofs. Human peer review remains outstanding for all four papers. See the [original verification record for Part I](../lean/Verification.md).

@@ -1,5 +1,9 @@
 # Revision history
 
+## 2026-12-17 · Lean supplements for 001 Parts II and III
+
+[Part II](preprints/001-reciprocal-subsums/companions/Part-II/lean/README.md) adds Lean proofs of Theorem 1.1, Corollary 1.2 and Theorem 1.3. [Part III](preprints/001-reciprocal-subsums/companions/Part-III/lean/README.md) adds proofs of Theorems 1–4 and the conditional steps in Section 7. The geometric input to Proposition 7.1 remains open in Lean. The [verification record](preprints/001-reciprocal-subsums/companions/Verification.md) covers the two supplements and their shared Part I dependency. The manuscripts and the Part I proof snapshot are unchanged.
+
 ## 2026-12-15 · v1.2.3
 
 Preprint 003 adds [Lean proofs of both main theorems](preprints/003-fixed-layers/lean/Paper003.lean), the [explicit reference bound](preprints/003-fixed-layers/lean/ReferenceCount.lean) and a [verification record](preprints/003-fixed-layers/lean/Verification.md). The web edition, PDF and Chinese summary update the verification notes and credits. The mathematical text remains at revision 1. Families 001 and 002 are unchanged.
