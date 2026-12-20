@@ -4,6 +4,8 @@
 
 [Part IV · A power improvement](companions/Part-IV/Manuscript.pdf) · [Part V · Short samples](companions/Part-V/Manuscript.pdf) · [Review and scope](companions/Review-IV-V.md) · [Continue the discussion](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217)
 
+[Part VI · Local rank growth (conditional)](companions/Part-VI/Manuscript.pdf) · [Hypotheses and numerical checks](companions/Part-VI/Evidence.md) · [中文摘要](companions/Part-VI/摘要.md)
+
 The citation, mathematical results and Lean evidence below refer to Part I. See the separate Lean supplements for [Part II](companions/Part-II/lean/README.md) and [Part III](companions/Part-III/lean/README.md) and their [verification record](companions/Verification.md).
 
 **Author**  ZougeKanade

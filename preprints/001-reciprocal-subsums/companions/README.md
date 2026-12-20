@@ -1,4 +1,4 @@
-# Erdős problem 312 · Companion papers II–V
+# Erdős problem 312 · Companion papers II–VI
 
 **ZougeKanade · Zouge Mathematics**
 
@@ -30,10 +30,16 @@ For every eligible pool of primes, a single successful sample supports simultane
 
 [Paper](Part-V/Manuscript.md) · [PDF](Part-V/Manuscript.pdf) · [Source](Part-V/Manuscript.tex) · [中文摘要](Part-V/摘要.md) · [Proof scope](Part-V/Evidence.md)
 
+## Part VI · Local rank growth and reciprocal subsums near one
+
+Theorem 1.1 gives a **conditional** exponent of $`0.5295`$. Inputs 4.1, 4.2 and 4.4 remain hypotheses at the new parameters. Theorem 2.1 treats high-dimensional common-label tables under separate algebraic and lattice inputs. Appendix A examines the limits of reconstruction at one centre.
+
+[Paper](Part-VI/Manuscript.md) · [PDF](Part-VI/Manuscript.pdf) · [Source](Part-VI/Manuscript.tex) · [中文摘要](Part-VI/摘要.md) · [Proof scope and checks](Part-VI/Evidence.md) · [Release v1.2.4](https://github.com/ZougeKanade/math/releases/tag/v1.2.4)
+
 ## What remains open
 
 The full conjecture asks for a linear exponent in the total mass. Parts I–II reduce it to a uniform linear mass bound for avoiding families of prime reciprocals. Part IV still gives a superlinear mass bound. Part V needs enough distinct primes of sufficient size. Large mass by itself does not give the needed sample.
 
-We welcome independent checks and further results from individuals and teams in [our discussion of problem 312](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217). Please give the part, theorem or step and [release](https://github.com/ZougeKanade/math/releases/tag/v1.2.2) that your work builds on. See [citation and reuse](../../../LICENSE.md).
+We welcome independent checks and further results from individuals and teams in [our discussion of problem 312](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217). Please give the part, theorem or step and [release](https://github.com/ZougeKanade/math/releases) that your work builds on. See [citation and reuse](../../../LICENSE.md).
 
-Each companion has its own bibliography and local numbering. Compile its source with `tectonic Manuscript.tex`. The [Lean supplements](Verification.md) cover the main results of Parts II and III. The geometric input to Part III, Proposition 7.1 remains to be formalized. Parts IV and V have paper proofs. Human peer review remains outstanding for all four papers. See the [original verification record for Part I](../lean/Verification.md).
+Each companion has its own bibliography and local numbering. Compile its source with `tectonic Manuscript.tex`. The [Lean supplements](Verification.md) cover the main results of Parts II and III. The geometric input to Part III, Proposition 7.1 remains to be formalized. Parts IV and V have paper proofs. Human peer review remains outstanding for all five papers. See the [original verification record for Part I](../lean/Verification.md).

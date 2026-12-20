@@ -1,5 +1,9 @@
 # Revision history
 
+## 2026-12-21 · [v1.2.4](https://github.com/ZougeKanade/math/releases/tag/v1.2.4)
+
+[Part VI of 001](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.md) presents a conditional subsum bound, a separate bound for tables with a common integral label, and two examples about reconstruction at one centre. [Proof scope and checks](preprints/001-reciprocal-subsums/companions/Part-VI/Evidence.md) lists the three outstanding hypotheses in Section 4, the earlier inputs and the limits of the numerical verification. The release adds the PDF, source, web edition, Chinese summary and two rational checkers. Earlier manuscripts and Lean files are unchanged.
+
 ## 2026-12-17 · Lean supplements for 001 Parts II and III
 
 [Part II](preprints/001-reciprocal-subsums/companions/Part-II/lean/README.md) adds Lean proofs of Theorem 1.1, Corollary 1.2 and Theorem 1.3. [Part III](preprints/001-reciprocal-subsums/companions/Part-III/lean/README.md) adds proofs of Theorems 1–4 and the conditional steps in Section 7. The geometric input to Proposition 7.1 remains open in Lean. The [verification record](preprints/001-reciprocal-subsums/companions/Verification.md) covers the two supplements and their shared Part I dependency. The manuscripts and the Part I proof snapshot are unchanged.

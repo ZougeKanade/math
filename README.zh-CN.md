@@ -23,8 +23,15 @@
 | [001 · III · 允许删列的逼近与分离](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-III/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-III/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-III/Evidence.md) · [Lean](preprints/001-reciprocal-subsums/companions/Part-III/lean/README.md) |
 | [001 · IV · 一般误差界的幂次改进](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-IV/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-IV/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-IV/Evidence.md) |
 | [001 · V · 素数短样本的覆盖与分离](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-V/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-V/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-V/Evidence.md) |
+| [001 · VI · 局部秩增长与逼近 1 的倒数子和（条件性结果）](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-VI/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-VI/Evidence.md) |
 | [002 · 陈氏表示](preprints/002-chen-windows/README.md) | [PDF](preprints/002-chen-windows/Manuscript.pdf) · [LaTeX](preprints/002-chen-windows/Manuscript.tex) · [网页版](preprints/002-chen-windows/Manuscript.md) |
 | [003 · 素数改权](preprints/003-fixed-layers/README.md) | [PDF](preprints/003-fixed-layers/Manuscript.pdf) · [LaTeX](preprints/003-fixed-layers/Manuscript.tex) · [网页版](preprints/003-fixed-layers/Manuscript.md) |
+
+## Erdős 第 312 题 · 第六篇 · [v1.2.4](https://github.com/ZougeKanade/math/releases/tag/v1.2.4)
+
+**条件性结果。** [定理 1.1](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.md) 在所列输入下允许取 $`\gamma=0.5295`$。输入 4.1、4.2 和 4.4 仍是假设，尤其需要在同一批保留列上证明初始四次矩估计。第 2 节的共同整数标签列数界可以在自身的代数与格论条件下单独检查。原题的 $`\gamma=1`$ 仍未解决。
+
+[中文摘要](preprints/001-reciprocal-subsums/companions/Part-VI/摘要.md) · [证明范围与复算](preprints/001-reciprocal-subsums/companions/Part-VI/Evidence.md) · [原讨论帖](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217)
 
 ## Erdős 第 312 题 · 第四、第五篇 · [v1.2.2](https://github.com/ZougeKanade/math/releases/tag/v1.2.2)
 

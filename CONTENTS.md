@@ -35,6 +35,12 @@ Part II sharpens the prime tail estimate and the equivalent reduction. Part III 
 
 Part IV gives a power improvement for arbitrary lists. Part V proves the counting statement in Part III, (7.6), by first choosing a suitable sample and then varying the target. Cite each paper by its title, part, theorem number and [release v1.2.2](https://github.com/ZougeKanade/math/releases/tag/v1.2.2). [Scope, review and changes](preprints/001-reciprocal-subsums/companions/Review-IV-V.md) · [File hashes](preprints/001-reciprocal-subsums/companions/SHA256SUMS)
 
+### 001 · Part VI · 21 December 2026
+
+ZougeKanade. *[Local rank growth and reciprocal subsums near one](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.md)*. Zouge Mathematics 001-VI, [v1.2.4](https://github.com/ZougeKanade/math/releases/tag/v1.2.4). Cite Theorem 1.1 as **conditional** on the specified inputs. Its range includes $`\gamma=0.5295`$. Theorem 2.1 isolates a high-dimensional column bound, independent of Inputs 4.1, 4.2 and 4.4.
+
+[PDF](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.tex) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-VI/摘要.md) · [Scope and checks](preprints/001-reciprocal-subsums/companions/Part-VI/Evidence.md)
+
 ## 002 · A roughness exponent of 0.27 in Chen’s theorem for fixed proportional intervals
 
 ZougeKanade · Revision 1 · Paper preprint · Full Lean verification pending
