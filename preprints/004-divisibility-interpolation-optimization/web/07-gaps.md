@@ -101,85 +101,85 @@ verification is made.
 
 ## References
 
-<a name="ref-Shorted"></a>
+<a name="ref-shorted"></a>
 
 **[1]** W. N. Anderson, Jr. and G. E. Trapp.
 [Shorted operators. II](https://doi.org/10.1137/0128007).
 *SIAM J. Appl. Math.* **28** (1975), 60–71.
 
-<a name="ref-BallicoCossidente"></a>
+<a name="ref-ballicocossidente"></a>
 
 **[2]** E. Ballico and A. Cossidente.
 [On the homogeneous ideal of unreduced projective schemes](https://mathematica-pannonica.ttk.pte.hu/articles/mp07-1/mp07-1-131-146.pdf).
 *Mathematica Pannonica* **7** (1996), 131–146.
 
-<a name="ref-BTV"></a>
+<a name="ref-btv"></a>
 
 **[3]** A. Barg, I. Tamo and S. Vlăduţ.
 *Locally recoverable codes on algebraic curves*.
 [arXiv:1603.08876](https://arxiv.org/abs/1603.08876).
 
-<a name="ref-Bober"></a>
+<a name="ref-bober"></a>
 
 **[4]** J. Bober, D. Fretwell, G. Martin and T. D. Wooley.
 *Smooth values of polynomials*.
 [arXiv:1710.01970](https://arxiv.org/abs/1710.01970).
 
-<a name="ref-BGW"></a>
+<a name="ref-bgw"></a>
 
 **[5]** T. Bogart, J. Goodrick and K. Woods.
 *Parametric Presburger arithmetic: logic, combinatorics, and quasi-polynomial behavior*.
 [arXiv:1608.08520](https://arxiv.org/abs/1608.08520).
 
-<a name="ref-AH"></a>
+<a name="ref-ah"></a>
 
 **[6]** M. C. Brambilla and G. Ottaviani.
 *On the Alexander–Hirschowitz theorem*.
 [arXiv:math/0701409](https://arxiv.org/abs/math/0701409).
 
-<a name="ref-DuursmaPark"></a>
+<a name="ref-duursmapark"></a>
 
 **[7]** I. M. Duursma and S. Park.
 *Coset bounds for algebraic geometric codes*.
 [arXiv:0810.2789](https://arxiv.org/abs/0810.2789).
 
-<a name="ref-Friedland"></a>
+<a name="ref-friedland"></a>
 
 **[8]** S. Friedland.
 *The Collatz–Wielandt quotient for pairs of nonnegative operators*.
 [arXiv:1710.07402](https://arxiv.org/abs/1710.07402).
 
-<a name="ref-Hu"></a>
+<a name="ref-hu"></a>
 
 **[9]** Y. Hu.
 *Stable configurations of linear subspaces and quotient coherent sheaves*.
 [arXiv:math/0401260](https://arxiv.org/abs/math/0401260).
 
-<a name="ref-Mumford"></a>
+<a name="ref-mumford"></a>
 
 **[10]** D. Mumford. *Abelian Varieties*.
 Tata Institute of Fundamental Research Studies in Mathematics, vol. 5.
 Oxford University Press, 1970.
 
-<a name="ref-NagelTrok"></a>
+<a name="ref-nageltrok"></a>
 
 **[11]** U. Nagel and B. Trok.
 *Segre's regularity bound for fat point schemes*.
 [arXiv:1611.06279](https://arxiv.org/abs/1611.06279).
 
-<a name="ref-Shen"></a>
+<a name="ref-shen"></a>
 
 **[12]** B. Shen.
 *Parametrizing an integer linear program by an integer*.
 [arXiv:1510.01343](https://arxiv.org/abs/1510.01343).
 
-<a name="ref-SilvermanAEC"></a>
+<a name="ref-silvermanaec"></a>
 
 **[13]** J. H. Silverman.
 [*The Arithmetic of Elliptic Curves*](https://doi.org/10.1007/978-0-387-09494-6).
 Second edition, Graduate Texts in Mathematics 106. Springer, 2009.
 
-<a name="ref-Streng"></a>
+<a name="ref-streng"></a>
 
 **[14]** M. Streng.
 [Divisibility sequences for elliptic curves with complex multiplication](https://msp.org/ant/2008/2-2/ant-v2-n2-p04-p.pdf).

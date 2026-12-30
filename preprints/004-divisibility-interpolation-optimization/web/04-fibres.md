@@ -8,7 +8,7 @@ Instead of prescribing independent jets in the ambient projective
 space, prescribe a small space of functions on each entire fibre of
 a map to the line. For instance, one may require a value to be constant
 on each fibre. Such spaces occur in constructions of locally
-recoverable codes [[3](07-gaps.md#ref-BTV)]. We ask how many of the allowed data
+recoverable codes [[3](07-gaps.md#ref-btv)]. We ask how many of the allowed data
 can be realized as we increase the permitted pole order at one point.
 
 ### 4.1. A formula independent of the finite fibres
@@ -182,7 +182,7 @@ for $`s=1`$. Such a choice of $`y`$ always exists for
 $`W\ge\max(1,2g)`$. By Riemann–Roch, lowering either multiplicity
 in $`WP+Q`$ gives a proper subspace, and the union of two proper
 subspaces cannot fill a vector space. For the divisor theory of
-two-point codes see [[7](07-gaps.md#ref-DuursmaPark)].
+two-point codes see [[7](07-gaps.md#ref-duursmapark)].
 
 On an elliptic curve, put $`\xi=[P-Q]`$ in the degree-zero Picard
 group. Substitution into [(4.3)](#fi-two) gives the positive jumps

@@ -67,7 +67,7 @@ The exponent $`2r-2`$ is sharp.
 The right side of [(6.1)](#ch-opt) is the reciprocal of the weak
 Collatz–Wielandt quotient for the ordered pair
 $`X\mapsto (Y_iX_iY_i^*)_i,\ X\mapsto(C_i(X))_i`$, with the extended
-value convention of [[8](07-gaps.md#ref-Friedland)]. The main issue in passing to the
+value convention of [[8](07-gaps.md#ref-friedland)]. The main issue in passing to the
 left side is attainment when the limiting quadratic forms are singular.
 
 *Proof.* Denote the maximum on the right by $`\lambda`$. It exists since $`0`$
@@ -231,7 +231,7 @@ their images are specified. For nonzero subspaces $`U_i\subseteq E`$, set
 
 There are only finitely many dimension tuples. Such intersection ratios
 also occur in stability questions for subspace configurations
-[[9](07-gaps.md#ref-Hu)]. Choose isomorphisms $`Y_i:F_i\to U_i`$, viewed as
+[[9](07-gaps.md#ref-hu)]. Choose isomorphisms $`Y_i:F_i\to U_i`$, viewed as
 injections into $`E`$. Use one incoming map $`B_{ij}=Y_j`$ for each
 $`j\ne i`$ and no loops.
 
@@ -290,7 +290,7 @@ S_Y(C)=\max\{Q\succeq0:YQY^*\preceq C\}=\min_{DY=I}DCD^* .
 ```
 
 The extrema are in the semidefinite order. This is the shorted
-operator in coordinates [[1](07-gaps.md#ref-Shorted)]. By a change of basis put
+operator in coordinates [[1](07-gaps.md#ref-shorted)]. By a change of basis put
 $`Y=(I,0)^t`$ and write $`C=\left(\begin{smallmatrix} A&B\\B^*&L\end{smallmatrix}\right)`$.
 Since $`\ker L\subseteq\ker B`$, elimination gives
 $`Q=A-BL^\dagger B^*`$ and $`D=(I,-BL^\dagger)`$, with $`\dagger`$

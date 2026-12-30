@@ -70,7 +70,7 @@ polynomial degrees from one truncated quotient.
 
 **Periods.**
 Eventual polynomial vertex lists for fixed data are known
-[[12](web/07-gaps.md#ref-Shen), [5](web/07-gaps.md#ref-BGW)]. Theorem [5.1](web/05-period.md#thm-period) makes the period uniform
+[[12](web/07-gaps.md#ref-shen), [5](web/07-gaps.md#ref-bgw)]. Theorem [5.1](web/05-period.md#thm-period) makes the period uniform
 over the right-hand sides and proves minimality via actual vertices.
 It gives an evaluation formula when the right-hand degree bound is at
 least the matrix degree. Proposition [5.7](web/05-period.md#pr-algorithm) treats every

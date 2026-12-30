@@ -14,9 +14,9 @@ total multiplicity, and at most one comparison in $`\mathrm{Pic}^0(C)`$.
 There is one further obstruction for cubics in $`\mathbb P^4`$.
 
 For general bounds on the regularity of fat points see
-[[11](07-gaps.md#ref-NagelTrok)].  A related restriction theorem for thickenings of
+[[11](07-gaps.md#ref-nageltrok)].  A related restriction theorem for thickenings of
 elliptic curves with general moduli in characteristic zero appears in
-[[2](07-gaps.md#ref-BallicoCossidente), Proposition 4.10].
+[[2](07-gaps.md#ref-ballicocossidente), Proposition 4.10].
 We give a lifting argument using products of quadrics, then apply it
 to finite schemes with prescribed multiplicities along $`C`$.
 The criterion concerns surjectivity.  It does not compute the rank in
@@ -185,7 +185,7 @@ Its source has dimension $`Dd`$, and when $`S=Dd`$ the kernel is
 nonzero exactly for $`Z_0\sim dH`$.  This proves condition $`2`$.
 
 For the classical cubic exception in characteristic zero see
-[[6](07-gaps.md#ref-AH)]. We prove the obstruction directly in arbitrary characteristic.
+[[6](07-gaps.md#ref-ah)]. We prove the obstruction directly in arbitrary characteristic.
 Consider ordered septuples in $`\mathbb P^4`$ for which every five
 points span the space. This is a dense open condition. Indeed, send
 the first five points to the coordinate points and scale the coordinates
@@ -346,7 +346,7 @@ on $`C`$, $`\tau_Q`$ for translation by $`Q`$, and $`\sigma(L)`$
 for the point representing $`L-(\deg L)(O)`$ in
 $`\mathrm{Pic}^0(C)\simeq C`$.  Thus
 $`\sigma(\tau_Q^*L)=\sigma(L)-(\deg L)Q`$.
-We use the see-saw principle [[10](07-gaps.md#ref-Mumford)] in the following form.
+We use the see-saw principle [[10](07-gaps.md#ref-mumford)] in the following form.
 A line bundle on $`C\times C`$ trivial on every fibre of $`p_2`$
 comes from the second factor.  Indeed, its direct image is a line
 bundle by cohomology and base change, and the evaluation map from

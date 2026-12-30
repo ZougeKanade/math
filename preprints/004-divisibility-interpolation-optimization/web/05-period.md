@@ -30,7 +30,7 @@ of a fixed finite set of vectors in $`\mathbb Q[T]^s`$. We allow the
 empty set and always use the original parameter $`T`$.
 
 For fixed data such descriptions are known from one-parameter integer
-programming and parametric Presburger arithmetic [[12](07-gaps.md#ref-Shen), [5](07-gaps.md#ref-BGW)].
+programming and parametric Presburger arithmetic [[12](07-gaps.md#ref-shen), [5](07-gaps.md#ref-bgw)].
 Here we seek the least period $`L_A(E)`$ common to *all* the above
 right-hand sides. Their coefficients are unrestricted and the threshold
 for the description may depend on $`b`$. The formula below uses the

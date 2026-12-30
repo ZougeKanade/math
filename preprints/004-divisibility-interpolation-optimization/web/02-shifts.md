@@ -14,7 +14,7 @@ $`\sqrt{k}`$ are useful for prescribing logarithmic sizes linear in
 $`k`$.  We prescribe the ratios $`h_i^2/k`$ to arbitrary accuracy
 while retaining divisibility conditions on the $`h_i`$.
 For a related problem concerning the degrees of factors after polynomial
-composition, see [[4](07-gaps.md#ref-Bober)].
+composition, see [[4](07-gaps.md#ref-bober)].
 
 <a name="thm-shifts"></a>
 
@@ -76,7 +76,7 @@ are respectively
 The first step selects four shifts.  A second use of the same
 construction will accommodate three other shifts and a large auxiliary
 integer.  We use the standard formal group and local point groups of an
-elliptic curve [[13](07-gaps.md#ref-SilvermanAEC), Chs. IV and VII].
+elliptic curve [[13](07-gaps.md#ref-silvermanaec), Chs. IV and VII].
 
 <a name="sh-four"></a>
 
@@ -487,9 +487,9 @@ We give one application in which a single shift can serve any fixed
 finite number of requests.  We use the ideal indices and local
 annihilators of elliptic divisibility sequences with complex
 multiplication. For the rank of apparition as an annihilator ideal
-see [[14](07-gaps.md#ref-Streng), Section 3]. The selection below fixes the
+see [[14](07-gaps.md#ref-streng), Section 3]. The selection below fixes the
 ideals and varies the point.  The local reduction and canonical height
-facts used here are standard [[13](07-gaps.md#ref-SilvermanAEC), Chs. VII and VIII].
+facts used here are standard [[13](07-gaps.md#ref-silvermanaec), Chs. VII and VIII].
 
 Let $`E/\mathbb Q`$ have one of the integral equations
 
