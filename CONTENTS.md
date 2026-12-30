@@ -41,6 +41,12 @@ ZougeKanade. *[Local rank growth and reciprocal subsums near one](preprints/001-
 
 [PDF](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.tex) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-VI/摘要.md) · [Scope and checks](preprints/001-reciprocal-subsums/companions/Part-VI/Evidence.md)
 
+### 001 · Part VII · 30 December 2026
+
+ZougeKanade. *[Mixed ranks and square projections for reciprocal subsums](preprints/001-reciprocal-subsums/companions/Part-VII/Manuscript.md)*. Zouge Mathematics 001-VII, [v1.3.1](https://github.com/ZougeKanade/math/releases/tag/v1.3.1). Theorem 1.1 gives the **conditional** exponent $`65/118`$ under the joint preparation in Section 2. Sections 3–5 prove the reconstruction, transfer and length estimates. The code checks the stated numerical comparisons.
+
+[PDF](preprints/001-reciprocal-subsums/companions/Part-VII/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-VII/Manuscript.tex) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-VII/摘要.md) · [Scope and checks](preprints/001-reciprocal-subsums/companions/Part-VII/Evidence.md) · [Offline ZIP](https://github.com/ZougeKanade/math/releases/download/v1.3.1/001-VII-v1.3.1.zip)
+
 ## 002 · A roughness exponent of 0.27 in Chen’s theorem for fixed proportional intervals
 
 ZougeKanade · Revision 1 · Paper preprint · Full Lean verification pending

@@ -1,4 +1,4 @@
-# Erdős problem 312 · Companion papers II–VI
+# Erdős problem 312 · Companion papers II–VIIIII
 
 **ZougeKanade · Zouge Mathematics**
 
@@ -36,10 +36,16 @@ Theorem 1.1 gives a **conditional** exponent of $`0.5295`$. Inputs 4.1, 4.2 and 
 
 [Paper](Part-VI/Manuscript.md) · [PDF](Part-VI/Manuscript.pdf) · [Source](Part-VI/Manuscript.tex) · [中文摘要](Part-VI/摘要.md) · [Proof scope and checks](Part-VI/Evidence.md) · [Release v1.2.4](https://github.com/ZougeKanade/math/releases/tag/v1.2.4)
 
+## Part VII · Mixed ranks and square projections for reciprocal subsums
+
+Theorem 1.1 gives a **conditional** exponent of $`65/118`$ for general reciprocal lists. The hypotheses differ from Part VI. A mixed rank bound transfers to estimates for the original square projections. The reduction to compatible arithmetic data is open.
+
+[Paper](Part-VII/Manuscript.md) · [PDF](Part-VII/Manuscript.pdf) · [Source](Part-VII/Manuscript.tex) · [中文摘要](Part-VII/摘要.md) · [Proof scope and checks](Part-VII/Evidence.md) · [Release v1.3.1](https://github.com/ZougeKanade/math/releases/tag/v1.3.1)
+
 ## What remains open
 
 The full conjecture asks for a linear exponent in the total mass. Parts I–II reduce it to a uniform linear mass bound for avoiding families of prime reciprocals. Part IV still gives a superlinear mass bound. Part V needs enough distinct primes of sufficient size. Large mass by itself does not give the needed sample.
 
 We welcome independent checks and further results from individuals and teams in [our discussion of problem 312](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217). Please give the part, theorem or step and [release](https://github.com/ZougeKanade/math/releases) that your work builds on. See [citation and reuse](../../../LICENSE.md).
 
-Each companion has its own bibliography and local numbering. Compile its source with `tectonic Manuscript.tex`. The [Lean supplements](Verification.md) cover the main results of Parts II and III. The geometric input to Part III, Proposition 7.1 remains to be formalized. Parts IV and V have paper proofs. Human peer review remains outstanding for all five papers. See the [original verification record for Part I](../lean/Verification.md).
+Each companion has its own bibliography and local numbering. Compile its source with `tectonic Manuscript.tex`. The [Lean supplements](Verification.md) cover the main results of Parts II and III. The geometric input to Part III, Proposition 7.1 remains to be formalized. Parts IV and V have paper proofs. Human peer review remains outstanding for all six companion papers. See the [original verification record for Part I](../lean/Verification.md).

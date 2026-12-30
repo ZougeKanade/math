@@ -1,0 +1,14 @@
+Coverage: 48 closed intervals, 0 to 6/65
+Middle profiles: {3: 28, 2: 24, 1: 19, 0: 102, 'M': 52, 'steps2': 46, 'steps3': 6}
+Cuts (row, level): [(16, 3), (34, 1), (35, 1), (42, 1)]
+middle min 228717/1300000000 at row 40 level 1 p 69/1000 test 1
+mixed min 3667779/1300000000 at row 27 level 3 p 57/1000 test M
+outer min 89487/32500000 at row 3 level 1 p 39/500 test 1
+A = 118/65 conditional exponent = 65/118
+Finite implications only. Arithmetic preparation is an assumption.
+range 11/250 51/1000 offset 2/25 updates 198 mixed 163 interior roots (relaxed, actual) 20 20 mixed margin x 10^14 floored 33708792
+range 51/1000 7/125 offset 157/2000 updates 1014 mixed 867 interior roots (relaxed, actual) 81 81 mixed margin x 10^14 floored 16708854
+range 27/500 7/125 offset 389/5000 updates 884 mixed 767 interior roots (relaxed, actual) 0 0 mixed margin x 10^14 floored 28686941
+range 7/125 8/125 offset 79/1000 updates 1445 mixed 1423 interior roots (relaxed, actual) 253 197 mixed margin x 10^14 floored 11487920
+range 8/125 71/1000 offset 2/25 updates 718 mixed 682 interior roots (relaxed, actual) 52 52 mixed margin x 10^14 floored 16325289
+Totals (updates, mixed, relaxed roots, actual roots): 4259 3902 406 350

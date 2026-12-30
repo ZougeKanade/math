@@ -1,5 +1,9 @@
 # Revision history
 
+## 2026-12-30 · [v1.3.1](https://github.com/ZougeKanade/math/releases/tag/v1.3.1)
+
+[Part VII of 001](preprints/001-reciprocal-subsums/companions/Part-VII/Manuscript.md) proves mixed rank and projection estimates and gives a conditional reciprocal subsum bound with exponent $`65/118`$. The [evidence notes](preprints/001-reciprocal-subsums/companions/Part-VII/Evidence.md) separate the finite exclusion on 48 intervals from the arithmetic hypotheses. This release includes the PDF, LaTeX, web edition, Chinese summary, the two rational checks and their data. Earlier papers and Lean files are unchanged.
+
 ## 2026-12-30 · [v1.3.0](https://github.com/ZougeKanade/math/releases/tag/v1.3.0)
 
 [Preprint 004](preprints/004-divisibility-interpolation-optimization/README.md) presents five results on divisibility, interpolation and linear optimization. Section 7 applies two of them to structured families of reciprocal sums. The release includes a web edition, standalone TeX source, offline MathML edition, Chinese guide and [two sets of finite tests](preprints/004-divisibility-interpolation-optimization/Evidence.md). The statements and verification status of 001–003 are unchanged.

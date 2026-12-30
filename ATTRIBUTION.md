@@ -22,6 +22,10 @@ ZougeKanade is the sole named author. Zouge Mathematics is the project name. Zou
 
 ZougeKanade is the sole named author and directed the project. OpenAI Codex agents developed the arguments, examples and checkers, drafted the manuscript and carried out internal reviews. How-Tze's public comments on [varying widths](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217#discussioncomment-20362391) and [local reconstruction](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/10217#discussioncomment-20363018) informed this paper. MiniMax M4 provided a two-stage reading of an earlier version. See [contributions, dependencies and review scope](preprints/001-reciprocal-subsums/companions/Part-VI/Evidence.md). The paper is conditional and has no human peer review or formal verification.
 
+### Family 001 · Part VII
+
+ZougeKanade initiated and directed the project and is the sole named author. OpenAI Codex agents developed the mixed rank argument and the scalar schedules, drafted the paper and checked the calculations. How-Tze's earlier public notes are cited in the paper. DeepSeek V4.1 Flash 1214 via OpenCode Go reviewed an earlier draft in two stages in one session. The [conditional result and verification scope](preprints/001-reciprocal-subsums/companions/Part-VII/Evidence.md) distinguish the finite exclusion from the unproved arithmetic construction. Human peer review and formal verification remain outstanding.
+
 ## Families 002 and 003
 
 ZougeKanade is the sole named author. Zouge Mathematics is the project name. ZougeKanade initiated the research, set the questions and resources, directed the work and decided the publication policy. AI agents in OpenAI Codex developed arguments, wrote and revised the manuscripts and programs, compared sources, and conducted internal mathematical and computational checks. Gemini Hydrogen provided an external AI reading of earlier drafts. Its assessment informed revisions. No human peer review is claimed.
