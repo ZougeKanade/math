@@ -4,7 +4,7 @@
 
 Zouge Mathematics 004 · Revision 1 · 30 December 2026
 
-[LaTeX source](Manuscript.tex) · [Web edition](README.md#abstract) · [Offline reading package](https://github.com/ZougeKanade/math/releases/download/v1.3.0/004-v1.3.0.zip) · [Examples](examples.py) · [Further checks](additional.py) · [Recorded output](results.txt)
+[PDF](Manuscript.pdf) · [LaTeX source](Manuscript.tex) · [Web edition](Manuscript.md#abstract) · [Offline reading package](https://github.com/ZougeKanade/math/releases/download/v1.3.0/004-v1.3.0.zip) · [Examples](examples.py) · [Further checks](additional.py) · [Recorded output](results.txt)
 
 ## Review history
 

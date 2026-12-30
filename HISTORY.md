@@ -4,6 +4,8 @@
 
 [Preprint 004](preprints/004-divisibility-interpolation-optimization/README.md) presents five results on divisibility, interpolation and linear optimization. Section 7 applies two of them to structured families of reciprocal sums. The release includes a web edition, standalone TeX source, offline MathML edition, Chinese guide and [two sets of finite tests](preprints/004-divisibility-interpolation-optimization/Evidence.md). The statements and verification status of 001–003 are unchanged.
 
+A [30-page PDF](preprints/004-divisibility-interpolation-optimization/Manuscript.pdf) and a [section-by-section web edition](preprints/004-divisibility-interpolation-optimization/Manuscript.md) were added on 30 December. Both use the original revision 1 manuscript. The v1.3.0 tag and its original files are unchanged.
+
 ## 2026-12-21 · [v1.2.4](https://github.com/ZougeKanade/math/releases/tag/v1.2.4)
 
 [Part VI of 001](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.md) presents a conditional subsum bound, a separate bound for tables with a common integral label, and two examples about reconstruction at one centre. [Proof scope and checks](preprints/001-reciprocal-subsums/companions/Part-VI/Evidence.md) lists the three outstanding hypotheses in Section 4, the earlier inputs and the limits of the numerical verification. The release adds the PDF, source, web edition, Chinese summary and two rational checkers. Earlier manuscripts and Lean files are unchanged.
