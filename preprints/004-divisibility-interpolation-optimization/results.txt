@@ -1,0 +1,24 @@
+examples.py
+Seven shifts: 30 simultaneous factorizations checked.
+Ambient interpolation: 82 matrices including successive centres.
+Complete fibres: degrees {0,7,8} over the rationals for both cubics.
+Triangular examples: 108 evaluation-denominator checks.
+Left inverses: optimal successive choices 1/2 and 2/11.
+Gap transfer: 418 pairs of rows including 56 four-column pairs, 1302 interior and 527 boundary representations.
+
+additional.py
+First group: weak choice gives 755, prescribed choice gives 1280.
+Seven shifts: simultaneous Pell terms 30 divisor moduli [4, 3, 2, 1, 1, 3, 4]
+Interpolation: direct cubic jet matrices 990 seven doubles on a quintic: 90 square and 90 oversized targets, boundary pass/fail excluding exception 421 29
+Left inverses: lower inequality on 121 grid points, Jordan formula through step 15.
+Triangular example: tested parity classes of coefficients and divisibility modulo 4.
+One-row tests against direct enumeration: 8500
+Fibres genus 1, s 2 dim U 1 jumps (0, 7)
+Fibres genus 1, s 2 dim U 2 jumps (0, 2, 3, 7)
+Fibres genus 1, s 3 dim U 1 jumps (0, 7, 10)
+Fibres genus 1, s 3 dim U 2 jumps (0, 2, 3, 7, 8, 10)
+Fibres genus 1, s 4 dim U 1 jumps (0, 10, 11, 13)
+Fibres genus 1, s 4 dim U 2 jumps (0, 2, 3, 8, 9, 10, 11, 13)
+Fibres genus 1, s 5 dim U 1 jumps (0, 11, 12, 13, 16)
+Fibres genus 1, s 5 dim U 2 jumps (0, 2, 3, 9, 10, 11, 12, 13, 14, 16)
+Fibres restrictions 32

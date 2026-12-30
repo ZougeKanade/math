@@ -26,6 +26,11 @@
 | [001 · VI · 局部秩增长与逼近 1 的倒数子和（条件性结果）](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.md) | [PDF](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.pdf) · [LaTeX](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.tex) · [网页版](preprints/001-reciprocal-subsums/companions/Part-VI/Manuscript.md) · [中文摘要](preprints/001-reciprocal-subsums/companions/Part-VI/摘要.md) · [核验范围](preprints/001-reciprocal-subsums/companions/Part-VI/Evidence.md) |
 | [002 · 陈氏表示](preprints/002-chen-windows/README.md) | [PDF](preprints/002-chen-windows/Manuscript.pdf) · [LaTeX](preprints/002-chen-windows/Manuscript.tex) · [网页版](preprints/002-chen-windows/Manuscript.md) |
 | [003 · 素数改权](preprints/003-fixed-layers/README.md) | [PDF](preprints/003-fixed-layers/Manuscript.pdf) · [LaTeX](preprints/003-fixed-layers/Manuscript.tex) · [网页版](preprints/003-fixed-layers/Manuscript.md) |
+| [004 · 整除、插值与线性优化的五项结果](preprints/004-divisibility-interpolation-optimization/README.md) | [中文导读](preprints/004-divisibility-interpolation-optimization/中文导读.md) · [英文全文](preprints/004-divisibility-interpolation-optimization/README.md#abstract) · [LaTeX](preprints/004-divisibility-interpolation-optimization/Manuscript.tex) · [离线阅读包](https://github.com/ZougeKanade/math/releases/download/v1.3.0/004-v1.3.0.zip) · [核验范围](preprints/004-divisibility-interpolation-optimization/Evidence.md) |
+
+## 整除、插值与线性优化的五项结果 · [v1.3.0](https://github.com/ZougeKanade/math/releases/tag/v1.3.0)
+
+[预印本 004](preprints/004-divisibility-interpolation-optimization/中文导读.md)讨论至多七个平移的因子、两类曲线插值、整数凸包的周期和共用左逆。关心 Erdős 第 312 题的读者可以先看[第 7 节](preprints/004-divisibility-interpolation-optimization/README.md#sec-gap)。对有特定结构的两组分母，给定小正缺口分子的全部表示可以一一对应。原题的一般指数仍待突破。
 
 ## Erdős 第 312 题 · 第六篇 · [v1.2.4](https://github.com/ZougeKanade/math/releases/tag/v1.2.4)
 

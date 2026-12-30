@@ -58,3 +58,11 @@ Sieve theory · A threshold for bounded changes on finitely many factor layers. 
 [Lean statements](preprints/003-fixed-layers/lean/Paper003.lean) · [Verification](preprints/003-fixed-layers/lean/Verification.md) · [Reproduction](preprints/003-fixed-layers/lean/README.md) · [Input hashes](preprints/003-fixed-layers/lean/SHA256SUMS)
 
 [PDF](preprints/003-fixed-layers/Manuscript.pdf) · [LaTeX](preprints/003-fixed-layers/Manuscript.tex) · [Web](preprints/003-fixed-layers/Manuscript.md) · [中文摘要](preprints/003-fixed-layers/摘要.md) · [Evidence](preprints/003-fixed-layers/Evidence.md) · [Reproduction and citation](preprints/003-fixed-layers/README.md#suggested-citation) · [File hashes](preprints/003-fixed-layers/SHA256SUMS)
+
+## 004 · Five results on divisibility, interpolation and linear optimization
+
+ZougeKanade. *[Five results on divisibility, interpolation and linear optimization](preprints/004-divisibility-interpolation-optimization/README.md)*. Zouge Mathematics 004, revision 1, 30 December 2026. [v1.3.0](https://github.com/ZougeKanade/math/releases/tag/v1.3.0)
+
+Five theorems address shifted divisors, ambient interpolation along elliptic normal curves, interpolation on complete fibres, common vertex periods and optimal shared left inverses. [Proposition 7.1](preprints/004-divisibility-interpolation-optimization/README.md#gap-transfer) applies to reciprocal sums strictly below one.
+
+[Web](preprints/004-divisibility-interpolation-optimization/README.md#abstract) · [LaTeX](preprints/004-divisibility-interpolation-optimization/Manuscript.tex) · [中文导读](preprints/004-divisibility-interpolation-optimization/中文导读.md) · [Offline package](https://github.com/ZougeKanade/math/releases/download/v1.3.0/004-v1.3.0.zip) · [Review and reproducibility](preprints/004-divisibility-interpolation-optimization/Evidence.md) · [File hashes](preprints/004-divisibility-interpolation-optimization/SHA256SUMS)

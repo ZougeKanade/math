@@ -30,4 +30,8 @@ The [Chen paper](preprints/002-chen-windows/Manuscript.md) draws on the sieve an
 
 Both papers include original Python checks. The [003 supplement](preprints/003-fixed-layers/lean/README.md) supplies Lean proofs of both main theorems. OpenAI Codex assisted with formalization, statement comparison and the separate internal rebuild. DeepSeek completed the dependency integration, compilation and initial kernel replay. The [source notes](preprints/003-fixed-layers/lean/NOTICE.md) credit the external proof authors. See [002 evidence](preprints/002-chen-windows/Evidence.md) and the [003 verification record](preprints/003-fixed-layers/lean/Verification.md) for the scope of each check.
 
+## Family 004
+
+ZougeKanade initiated and directed [the project](preprints/004-divisibility-interpolation-optimization/README.md) and is the sole named author. AI agents in OpenAI Codex developed the arguments, prepared the paper and performed internal checks. Kimi K3.2 Flash through OpenCode Go read the same earlier manuscript twice in one session. The [review record](preprints/004-divisibility-interpolation-optimization/Evidence.md) describes the resulting revisions and the limits of the checks. No independent human peer review, formal verification or priority determination is claimed.
+
 ZougeKanade releases original prose under CC BY 4.0 and original code under Apache 2.0. See [licenses and third-party notices](LICENSE.md).
